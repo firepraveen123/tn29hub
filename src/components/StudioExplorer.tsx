@@ -37,21 +37,21 @@ export default function StudioExplorer() {
     {
       id: 1,
       name: "CAM 01: 4-ROAD JUNCTION",
-      img: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1000&q=80",
+      img: "https://images.openai.com/static-rsc-4/SMbhe8UEu7DCzm24UhAODMcazLSMy1_VZiSGJUq91b3Zd0qcl8LxOpKIEkcRVxpXwJQtuZ5g_TwVouC1K32C8H375BpFpJPFXGGqI2JcJmfqYFaA4yAdl7KHcGGooO-HrdyTUpW22m-wqtmjCkbM4cRItG8Ypvf2MmOSLxgTIvw?purpose=inline",
       fps: "30 FPS",
       bitrate: "4.2 Mbps",
     },
     {
       id: 2,
       name: "CAM 02: CUSTOMER DESK",
-      img: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80",
+      img: "https://images.openai.com/static-rsc-4/tm1U0GlnbsKS1WYmrqSxxQtmtF2gWvcehpCA17o6QGQ6cXqTJ67SGX80c3LxhECwnJEeHsTiMTd_rMd3cqdO9qpKPvvS73QB4F48PO6sXGnW1P3M72Og7u2Cda1WKae4XgLR4Ov8NbjX0Whs-3cldTCpr4DTJtOtMk0_ZfpAq8c?purpose=inline",
       fps: "30 FPS",
       bitrate: "3.8 Mbps",
     },
     {
       id: 3,
-      name: "CAM 03: TATTOO & FRAME LAB",
-      img: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1000&q=80",
+      name: "CAM 03: HOME EXTERIOR",
+      img: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80",
       fps: "25 FPS",
       bitrate: "3.5 Mbps",
     },
@@ -137,11 +137,11 @@ export default function StudioExplorer() {
                 </div>
 
                 {/* Main Video Screen with Filters */}
-                <div className={`relative h-72 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-inner ${nightVision ? "brightness-125 contrast-150 grayscale sepia hue-rotate-[90deg]" : ""}`}>
+                <div className={`relative h-80 sm:h-[420px] lg:h-[460px] bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-inner ${nightVision ? "brightness-125 contrast-150 grayscale sepia hue-rotate-[90deg]" : ""}`}>
                   <img
                     src={camFeeds[activeCam - 1].img}
                     alt="Active Camera Feed"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain p-3"
                   />
 
                   {/* Scanline Overlay */}

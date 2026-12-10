@@ -1,11 +1,39 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
+import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "Impressive Tattoo Studioz | Custom Body Art & Piercing in Marandahalli",
-  description: "Professional custom tattooing, portrait tattoos, cover-ups, and sterile body art studio led by artist Vijay in Marandahalli, Tamil Nadu.",
+  title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
+  description:
+    "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+  keywords: [
+    "Best Tattoo Studio in Marandahalli",
+    "Tattoo Artist in Marandahalli",
+    "Tattoo Shop in Marandahalli",
+    "Custom Tattoo Design",
+    "Tattoo Studio Near Me",
+    "Professional Tattoo Studio",
+    "Best Tattoo Artist in Marandahalli",
+    "Tattoo Design Services",
+  ],
+  openGraph: {
+    type: "website",
+    siteName: "TN29 Computers & Multi-Studio Hub",
+    title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
+    description:
+      "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+    url: "/tattoo",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1200&q=80",
+        width: 1200,
+        height: 630,
+        alt: "Impressive Tattoo Studioz Marandahalli",
+      },
+    ],
+  },
 };
 
 export default function TattooPage() {
@@ -493,6 +521,98 @@ export default function TattooPage() {
             </div>
         </div>
       </section>
+
+      {/* Tattoo Design & Customer Consent */}
+      <section className="relative w-full bg-[#0B0B0F] text-white py-16 sm:py-24 overflow-hidden border-t border-white/10" id="customer-consent">
+        <div className="w-full max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="max-w-4xl mx-auto">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-label-code font-bold uppercase tracking-wider text-[#00A3FE] mb-4">
+              <span>Safety • Quality • Transparency</span>
+            </div>
+            <h2 className="font-heading-h2 text-2xl sm:text-4xl font-extrabold tracking-tight mb-4">
+              Tattoo Design &amp; Customer Consent
+            </h2>
+            <p className="text-sm sm:text-base text-gray-300 leading-relaxed mb-3">
+              We offer a wide range of tattoo designs and styles, including traditional, modern, custom and personalized tattoos.
+            </p>
+            <p className="text-sm sm:text-base text-gray-300 leading-relaxed mb-8">
+              Customers can browse our tattoo designs, select their preferred artwork, and discuss any modifications with our tattoo artist.
+            </p>
+
+            <h3 className="font-heading-h3 text-lg sm:text-xl font-bold text-white mb-4">
+              Customer Approval Process
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 mb-8">
+              {[
+                "Browse and select your preferred tattoo design.",
+                "Discuss the design, size, colour and placement with our tattoo artist.",
+                "We will show you the final tattoo design before starting.",
+                "Review and approve the final design.",
+                "Tattooing will begin only after receiving your confirmation and consent.",
+              ].map((step, idx) => (
+                <div
+                  key={idx}
+                  className="rounded-2xl bg-white/5 border border-white/10 p-4 flex flex-col gap-2"
+                >
+                  <span className="w-7 h-7 rounded-lg bg-[#FC1D95] text-white font-label-code text-xs font-bold flex items-center justify-center">
+                    0{idx + 1}
+                  </span>
+                  <p className="text-xs sm:text-sm text-gray-200 leading-relaxed">{step}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="rounded-2xl bg-[#FC1D95]/15 border border-[#FC1D95]/40 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p className="text-xs sm:text-sm text-white font-medium">
+                <strong className="text-[#FC1D95] uppercase font-label-code mr-1.5">Important:</strong>
+                We will not proceed with tattooing until the customer has reviewed and approved the final design.
+              </p>
+              <span className="text-xs font-label-code text-[#00A3FE] font-bold shrink-0">
+                Customer satisfaction, safety &amp; quality first
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <FaqSection
+        title="Tattoo & Piercing Studio FAQs"
+        subtitle="Safety, hygiene, custom designs, and booking details for Impressive Tattoo Studioz by Vijay."
+        faqs={[
+          {
+            question: "Are your tattoo needles and equipment 100% sterile?",
+            answer: "Yes. We use single-use, sealed sterile needles for every client, medical-grade autoclave sterilization, and certified vegan-friendly inks.",
+          },
+          {
+            question: "Can I bring my own custom tattoo design or get a cover-up?",
+            answer: "Absolutely! Artist Vijay specializes in custom portrait, geometric, minimalist, and cover-up tattoos tailored to your skin tone and placement.",
+          },
+          {
+            question: "How do I book a tattoo or piercing session?",
+            answer: "You can message us on WhatsApp at +91 87606 61182 or walk in at Vellichandai Road, 4-Road Junction, Marandahalli.",
+          },
+          {
+            question: "Do you provide aftercare instructions?",
+            answer: "Yes, every client receives a complete aftercare guide and healing balm recommendations to keep your tattoo crisp and vibrant.",
+          },
+          {
+            question: "Can you cover up an old or faded tattoo?",
+            answer: "Yes, artist Vijay specializes in designing custom cover-up tattoos that seamlessly transform old ink into new artwork.",
+          },
+          {
+            question: "What tattoo styles do you specialize in?",
+            answer: "We do realism portraits, geometric & mandala art, minimalist fine-line tattoos, script lettering, and traditional sleeve work.",
+          },
+          {
+            question: "How is tattoo pricing calculated?",
+            answer: "Pricing depends on size, detail, and placement. Share your reference image on WhatsApp for a free, transparent estimate.",
+          },
+          {
+            question: "Do you offer ear and nose piercings?",
+            answer: "Yes, we perform hygienic, sterile ear, nose, and body piercings using medical-grade studs.",
+          },
+        ]}
+      />
     </div >
       </main >
       <WhatsAppButton />

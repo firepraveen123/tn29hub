@@ -3,10 +3,41 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ImageCompareSlider from "@/components/ImageCompareSlider";
+import PhotographyCatalogSection from "@/components/PhotographyCatalogSection";
+import FaqSection from "@/components/FaqSection";
 
 export const metadata: Metadata = {
-  title: "Happy Frame Photography & Custom Framing | TN29 Marandahalli",
-  description: "Museum-grade archival photo framing, traditional wedding portraits, custom canvas mounts, and restoration framing in Marandahalli, Tamil Nadu.",
+  title: "Best Photo Studio in Marandahalli | Wedding & Event Photography",
+  description:
+    "Looking for the best photo studio in Marandahalli? Book professional wedding photography, pre-wedding shoots, birthday photography, event videography and customized photo frames.",
+  keywords: [
+    "Best Photo Studio in Marandahalli",
+    "Photography Studio in Marandahalli",
+    "Photo Studio in Marandahalli",
+    "Best Photographer in Marandahalli",
+    "Wedding Photography Marandahalli",
+    "Pre-Wedding Shoot Marandahalli",
+    "Photo Frame Shop Marandahalli",
+    "Birthday Photography Marandahalli",
+    "Event Photography Marandahalli",
+    "Video Shooting Marandahalli",
+  ],
+  openGraph: {
+    type: "website",
+    siteName: "TN29 Computers & Multi-Studio Hub",
+    title: "Best Photo Studio in Marandahalli | Wedding & Event Photography",
+    description:
+      "Looking for the best photo studio in Marandahalli? Book professional wedding photography, pre-wedding shoots, birthday photography, event videography and customized photo frames.",
+    url: "/photography",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1513519245088-02929401502f?auto=format&fit=crop&w=1200&q=80",
+        width: 1200,
+        height: 630,
+        alt: "Happy Frame Photography & Custom Framing",
+      },
+    ],
+  },
 };
 
 export default function PhotographyPage() {
@@ -531,7 +562,47 @@ export default function PhotographyPage() {
 </div>
 </div>
 </section>
-{/*  Interactive Slider Script for Section 5  */}
+
+        <PhotographyCatalogSection />
+
+        <FaqSection
+          title="Photo Framing & Restoration FAQs"
+          subtitle="Everything you need to know about Happy Frame Photography's archival framing and photo restoration."
+          faqs={[
+            {
+              question: "What types of photo frames do you offer?",
+              answer: "We craft custom wooden frames, synthetic museum-grade frames, matte-laminated wedding frames, canvas mounts, and LED backlit gift frames.",
+            },
+            {
+              question: "Can you restore old, torn, or faded family photographs?",
+              answer: "Yes! Our digital restoration lab repairs scratches, tears, water damage, and color fading, then prints on archival-grade paper that lasts for decades.",
+            },
+            {
+              question: "Do you deliver framed photos outside Marandahalli?",
+              answer: "Yes, we ship across Tamil Nadu in cushioned wooden crates to ensure zero glass or frame damage during transit.",
+            },
+            {
+              question: "What paper and lamination quality do you use?",
+              answer: "We use museum-grade archival matte and lustre photo papers with UV-protective lamination so colors never fade.",
+            },
+            {
+              question: "Can I order custom sizes for wedding or temple portraits?",
+              answer: "Yes, we custom-cut frames to any dimension, from tabletop sizes up to large 36x48 inch wall portraits.",
+            },
+            {
+              question: "Do you offer LED backlit and gift frames?",
+              answer: "Yes, we create custom LED backlit frames, collage frames, and wooden-engraved gift frames for birthdays, weddings, and anniversaries.",
+            },
+            {
+              question: "How long does custom framing or restoration take?",
+              answer: "Standard custom framing is ready within 24–48 hours, while detailed photo restoration takes 2–3 days depending on damage.",
+            },
+            {
+              question: "Can I send my photos via WhatsApp for printing?",
+              answer: "Yes! Send your high-resolution photos to +91 87606 61182 on WhatsApp and we will share frame previews before printing.",
+            },
+          ]}
+        />
 
 </div>
       </main>

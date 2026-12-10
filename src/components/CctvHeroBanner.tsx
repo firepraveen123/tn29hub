@@ -7,7 +7,20 @@ import { ChevronLeft, ChevronRight, ShieldCheck, Video, Phone, Send, Eye, Radio,
 
 export default function CctvHeroBanner() {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [selectedCamType, setSelectedCamType] = useState<string | null>(null);
   const [nightVision, setNightVision] = useState(false);
+
+  const camTypeImages: Record<string, string> = {
+    "Solar Camera": "https://images.openai.com/static-rsc-4/k0DXFReRKprFYamcfNqs0yxMXNJDL7dvclRQuV16M_xrz97IuTMHd1niid9UGbEJk_cpXyoKmylFzlC-J8R6SqL2aOO6AbbyExhgaY-uGsMBMxm7aq8jzphybAspP1IN-3DamIbKDXuq7gTbG-c_XGe_I3xD0IJGmuC-4XHpyv0?purpose=inline",
+    "Wi-Fi Camera": "https://images.openai.com/static-rsc-4/f7oHbedF4qa3x5O_zylDMC7OgYwEkhaRHurukh-wiHxGvYygGVE8FrnQFWz6OljFieYTK2byRAR8GDqTnFk5p1dvNcW__ytx7kHuHJ_yQkwjWPDfEODPBhyKpwOXYzMGkfULtWzz4xTutlZCx3UJFRPc-bVX_oQ4QXiUR72T3Xc?purpose=inline",
+    "Bullet Camera": "https://images.openai.com/static-rsc-4/SMbhe8UEu7DCzm24UhAODMcazLSMy1_VZiSGJUq91b3Zd0qcl8LxOpKIEkcRVxpXwJQtuZ5g_TwVouC1K32C8H375BpFpJPFXGGqI2JcJmfqYFaA4yAdl7KHcGGooO-HrdyTUpW22m-wqtmjCkbM4cRItG8Ypvf2MmOSLxgTIvw?purpose=inline",
+    "Dome Camera": "https://images.openai.com/static-rsc-4/tm1U0GlnbsKS1WYmrqSxxQtmtF2gWvcehpCA17o6QGQ6cXqTJ67SGX80c3LxhECwnJEeHsTiMTd_rMd3cqdO9qpKPvvS73QB4F48PO6sXGnW1P3M72Og7u2Cda1WKae4XgLR4Ov8NbjX0Whs-3cldTCpr4DTJtOtMk0_ZfpAq8c?purpose=inline",
+    "PTZ Camera": "https://images.openai.com/static-rsc-4/KxSHFDMx7T4PxvtLWipiSF207hxHUNADW7uUiBJbNxmcttuyEgX_qMpurW6dCiduefouGxxdxdj9yLVRWCYSn1VDcWdnzSCmw3LXWPMfsF-k0jl_cIyM2zTM-W32cjnYA7DwwbkTNEmRdO7UtYvdGmqQpHsIfW7TOE1aHR39zAE?purpose=inline",
+    "4G SIM Camera": "https://images.openai.com/static-rsc-4/2vuW5igiU1ZEURD6YP8Orn-blCB7w7l2JAl6ZyMukXC_JbNS40-kDN65qOi1_C_xB2GmZbfeYXko2Cq360QvVb23L3u_wpPy_vUBWiOxs61xMXVJbR0DjKWaV8ZDEyfqk_DdihsvpxrM4Gg0GzlAk2Weqna66KiYvXT1I7--fko?purpose=inline",
+    "360° Camera": "https://images.openai.com/static-rsc-4/_c9ZGq3SbDkZEqLCcqfvu3GtunDmVk3HJJMd-2ThwkCa5jd9rxyolr9-a5T9Zke57aD3d_qwq2l-A7e6gwNpwzIfXlUpcYLdFvX5iq1LeXSJ3mZoS2KnWwT5mNVxdrs_tuKmYYkjXI3FpKWPqd51qJhJHdF96vyNSKDYcJro7zI?purpose=inline",
+    "Night Vision Camera": "https://images.openai.com/static-rsc-4/WA4dU7N5fyiPq39JgrVHhi42cZdhicJ4ibMSshsHeI-9HQQPSpLcI28RhXAFXa4WH0HT4YapmValKr8sQH2YrfoFERrYMQJWdd03NLeWKLUcvmLGEt_VicPgnThu_N5_8derK6bcM0ldPuys582rS7NMP_rGFSMXY2nINY9k6UI?purpose=inline",
+    "IP PoE Camera": "https://images.openai.com/static-rsc-4/ZYHr2W_vvF1Q4ednioH0SlrQ66sKxo797QxeTOeaZ_i3rHTYvT1xTLAinChfQSESdXiF3fgYuiKbVDkkiE2uKxblarKepXS40RA3985A4f7-Ir9l_ZwN5gGzCIxj4u3PixMzSjABE6OlemChDmYTHdTVOMVIy2uXyXvvcgUgwfY?purpose=inline",
+  };
   const [isPlaying, setIsPlaying] = useState(true);
   const [time, setTime] = useState("");
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -19,7 +32,7 @@ export default function CctvHeroBanner() {
       title: "Innovative Solutions For Security Systems",
       highlight: "In Marandahalli",
       desc: "Protect your property with enterprise-grade 4K surveillance, AI human & vehicle detection, crystal-clear color night vision, and instant smartphone streaming anywhere in the world.",
-      img: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1920&q=80",
+      img: "https://images.openai.com/static-rsc-4/1rBI-uZ2j2-RpXQuDBIf9fBLb4aVdYx1CQjqq6mntlGA-dj_8l7iIsGErdyZaYiKXyAq4EZzg5mOiEumMkl530QutRW8Zao24QN10ErNL-WPzhIiQC4a0B-n3Nw6pMqcKUAMnWWJprg6PSTahbzk_bjnbKM9V1fmW6-lR4WvABM?purpose=inline",
       cta1Text: "Get Free Quote",
       cta1Link: "https://wa.me/916374904387?text=Hi%20TN29,%20I%20would%20like%20a%20free%20CCTV%20quote%20for%20my%20property.",
       cta2Text: "Explore Packages",
@@ -33,7 +46,7 @@ export default function CctvHeroBanner() {
       title: "Intelligent AI Detection & Mobile Alerts",
       highlight: "Zero False Alarms",
       desc: "Advanced smart analytics distinguish humans and vehicles from animals or rain. Get notified instantly on your phone with live snapshots the moment boundary crossing occurs.",
-      img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80",
+      img: "https://images.openai.com/static-rsc-4/Qv3Mhf1dwhTYxDb2-PM7eMZrIQQ_LPyaL9ATDWJPLhdZ2QYwaX_D6Maibc5u93uO4phlJX2UN23hTNsVC2NKNS0MboVZ3pvgjrale27FM13KnKFIX-PkGBPJhpXWFMCyg9VN5UYifnjwnac72c2uor-16L5XQOGb-hhEbYBZ4M4?purpose=inline",
       cta1Text: "Book Site Survey",
       cta1Link: "https://wa.me/916374904387?text=Hi%20TN29,%20I%20would%20like%20to%20book%20a%20free%20CCTV%20site%20survey.",
       cta2Text: "Call Technician",
@@ -47,7 +60,7 @@ export default function CctvHeroBanner() {
       title: "High-Range PTZ & Solar 4G Cameras",
       highlight: "Farmlands & Estates",
       desc: "Heavy-duty 360-degree rotating speed domes with 25x optical zoom, wirefree solar-powered options for farmlands, and rugged weather-resistant alloy bodies designed for extreme conditions.",
-      img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80",
+      img: "https://images.openai.com/static-rsc-4/RUpeNswNdo7BLfYzw3MqvBSuFHm_ZcmlBt9j5Di3EpUdSvimq7_R75glYNYOil4B4bfTNx1bteoKGKFIWhLOXV7466s5MiZHFp1XLtGVs179GZSIRqKBFaHStrnmTpgWzTMRFbXdt89igJT8GwaskYL1cEZ5bM-MNSWVYM4vDPw?purpose=inline",
       cta1Text: "Commercial Inquiry",
       cta1Link: "https://wa.me/916374904387?text=Hi%20TN29,%20I%20need%20commercial%20or%20farmhouse%20CCTV%20installation.",
       cta2Text: "View Completed Work",
@@ -235,11 +248,11 @@ export default function CctvHeroBanner() {
                 transition={{ type: "spring", stiffness: 300 }}
                 className="relative rounded-3xl overflow-hidden bg-white border-4 border-white shadow-2xl group"
               >
-                <div className="relative h-80 sm:h-96 lg:h-[420px] w-full">
+                <div className="relative h-[360px] sm:h-[440px] lg:h-[500px] w-full bg-white">
                   <img
-                    src={slide.img}
-                    alt={slide.title}
-                    className={`w-full h-full object-cover transition-all duration-700 ${
+                    src={selectedCamType ? camTypeImages[selectedCamType] : slide.img}
+                    alt={selectedCamType ?? slide.title}
+                    className={`w-full h-full object-contain p-4 pb-24 transition-all duration-700 ${
                       nightVision ? "brightness-125 contrast-150 grayscale filter invert-[0.15]" : ""
                     }`}
                   />
@@ -251,9 +264,30 @@ export default function CctvHeroBanner() {
                     <span>OPTICAL LENS VIEW</span>
                   </div>
 
-                  <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] font-label-code text-[#3A0F34] bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-[#3A0F34]/15 shadow-md">
-                    <span className="text-[#3A0F34] font-extrabold">HIKVISION ULTRA-HD</span>
-                    <span className="text-emerald-700 font-bold">100% SIGNAL</span>
+                  <div className="absolute bottom-3 left-3 right-3 flex flex-col gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {Object.keys(camTypeImages).map((camType) => {
+                        const isSelected = selectedCamType === camType;
+                        return (
+                          <button
+                            key={camType}
+                            type="button"
+                            onClick={() => setSelectedCamType(isSelected ? null : camType)}
+                            className={`px-2 py-0.5 rounded-lg text-[10px] font-label-code font-bold backdrop-blur-md border transition-all cursor-pointer ${
+                              isSelected
+                                ? "bg-[#EAAA00] text-[#3A0F34] border-[#EAAA00] shadow-sm"
+                                : "bg-[#3A0F34]/85 text-white border-white/15 hover:bg-[#3A0F34]"
+                            }`}
+                          >
+                            {camType}
+                          </button>
+                        );
+                      })}
+                    </div>
+                    <div className="flex items-center justify-between text-[11px] font-label-code text-[#3A0F34] bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-[#3A0F34]/15 shadow-md">
+                      <span className="text-[#3A0F34] font-extrabold">HIKVISION ULTRA-HD</span>
+                      <span className="text-emerald-700 font-bold">100% SIGNAL</span>
+                    </div>
                   </div>
                 </div>
               </motion.div>
