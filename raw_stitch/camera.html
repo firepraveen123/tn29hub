@@ -1,0 +1,558 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Playfair+Display:wght@600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#410093", "border": "#E5E7EB", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary-fixed": "#eaddff", "on-error-container": "#93000a", "primary": "#9d4300", "tertiary-fixed-dim": "#d2bbff", "secondary": "#0051d5", "brand-yellow": "#FBBF24", "accent-frames": "#CA8A04", "tint-frames": "#FEF9E7", "black": "#0B0B0F", "surface-tint": "#9d4300", "primary-container": "#f97316", "on-secondary": "#ffffff", "background": "#f9f9ff", "on-tertiary": "#ffffff", "status-rec": "#EF4444", "primary-fixed": "#ffdbca", "on-primary": "#ffffff", "secondary-container": "#316bf3", "on-tertiary-fixed-variant": "#5a00c6", "error-container": "#ffdad6", "on-surface-variant": "#584237", "tertiary-container": "#ac84ff", "ink-soft": "#6B7280", "bg-soft": "#F7F7FB", "on-primary-fixed": "#341100", "on-primary-container": "#582200", "surface-dim": "#d3daef", "brand-orange": "#F97316", "inverse-surface": "#293040", "on-background": "#141b2b", "surface-bright": "#f9f9ff", "surface-container-high": "#e1e8fd", "on-tertiary-fixed": "#25005a", "primary-fixed-dim": "#ffb690", "surface-container": "#e9edff", "surface": "#FFFFFF", "inverse-primary": "#ffb690", "error": "#ba1a1a", "surface-variant": "#dce2f7", "ink": "#111827", "on-secondary-fixed": "#00174b", "inverse-on-surface": "#edf0ff", "whatsapp-green": "#25D366", "surface-container-low": "#f1f3ff", "tint-camera": "EFF6FF", "secondary-fixed": "#dbe1ff", "tint-tattoo": "#F5F3FF", "secondary-fixed-dim": "#b4c5ff", "bg-cream": "#FBF6EC", "accent-camera": "#2563EB", "on-primary-fixed-variant": "#783200", "tertiary": "#732ee4", "on-surface": "#141b2b", "on-secondary-container": "#fefcff", "outline": "#8c7164", "lens-blue": "#2563EB", "surface-container-highest": "#dce2f7", "accent-tattoo": "#7C3AED", "bg": "#FFFFFF", "outline-variant": "#e0c0b1", "on-secondary-fixed-variant": "#003ea8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "1rem", "space-md": "1.5rem", "margin-tablet": "2rem", "space-xl": "3rem", "space-section-mobile": "3.5rem", "space-section-desktop": "6rem", "space-lg": "2rem", "margin": "1rem", "gutter-desktop": "2rem", "gutter": "1rem", "space-xs": "0.5rem", "space-2xl": "4rem", "margin-desktop": "4rem" }, "fontFamily": { "hero-h1-mobile": [ "Space Grotesk" ], "body-medium-mobile": [ "Inter" ], "display-editorial": [ "Playfair Display" ], "heading-h2": [ "Space Grotesk" ], "label-caps": [ "Space Grotesk" ], "body-medium": [ "Inter" ], "heading-h2-mobile": [ "Space Grotesk" ], "heading-h3-mobile": [ "Space Grotesk" ], "hero-h1": [ "Space Grotesk" ], "label-code": [ "JetBrains Mono" ], "heading-h3": [ "Space Grotesk" ], "body-default": [ "Inter" ], "body-default-mobile": [ "Inter" ] }, "fontSize": { "hero-h1-mobile": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-medium-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "500" } ], "display-editorial": [ "32px", { "lineHeight": "42px", "letterSpacing": "0em", "fontWeight": "600" } ], "heading-h2": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-caps": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-medium": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "500" } ], "heading-h2-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "heading-h3-mobile": [ "22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "hero-h1": [ "72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "label-code": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "500" } ], "heading-h3": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-default": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "400" } ], "body-default-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-bg-soft text-on-surface font-body-default antialiased selection:bg-brand-orange selection:text-surface"><header class="fixed top-0 left-0 right-0 z-50 px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xs"><div class="h-20 max-w-[1200px] mx-auto rounded-full bg-surface/70 backdrop-blur-xl border border-border shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05),0_8px_10px_-6px_rgba(0,0,0,0.03)] px-space-sm sm:px-space-md flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs sm:gap-space-sm"><div class="bg-white border border-border shadow-sm rounded-xl p-1 flex items-center justify-center shrink-0 w-12 h-12"><img alt="TN29 Computers Brand Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1vL0RAuwnPcIRqJ3NoLAWA65VYl8IJkjuyKaKQs0wL-eCLVzK48s7HcfaK8RlUZOivL5YeMEc_xNa9_VZv1zphAQZWxiy5VPE7i1-GIkfWfMvbdG3hIBYq-WLPioslVMqT3-ieFbYsRCMerneMhgw782rkGASoo93I2olPgv4B5Hp330J2qCsgXJlcXFzvYZvrqQP6DJnAXATtBlspC6GJXs0eR9L5Yxmd0eWN_-nFT9uJUjaSUvG"></div><div class="flex flex-col"><span class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold tracking-tight text-black leading-none">TN29<span class="text-brand-orange">.</span></span><span class="font-label-caps text-label-caps text-ink-soft hidden sm:inline uppercase tracking-widest">Computers Hub</span></div></div><nav class="hidden md:flex items-center gap-1.5 lg:gap-2 px-space-xs py-1 rounded-full bg-surface-container-low/70" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-full"><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="home" href="#">Home</a><a aria-current="page" class="px-3.5 py-1.5 transition-all bg-primary-container text-on-primary font-semibold rounded-full" data-path="camera-business" href="#">Camera Business</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="tattoo-studio" href="#">Tattoo Studio</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="photo-frames" href="#">Photo Frames</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-xs sm:gap-space-sm"><a class="h-12 px-5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-yellow text-ink font-heading-h3 text-sm font-semibold flex items-center justify-center shadow-[0_10px_20px_-5px_rgba(249,115,22,0.3)] hover:scale-105 active:scale-95 transition-all animate-pulse" href="tel:+916374904387">Call Now</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-bg-soft min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO - TECH HUD VIEWFINDER -->
+<section class="relative w-full overflow-hidden bg-bg-soft pb-space-2xl pt-space-md sm:pt-space-lg">
+<!-- Grid Paper Background Layer -->
+<div class="absolute inset-0 pointer-events-none opacity-40 [background-image:linear-gradient(to_right,#2563EB15_1px,transparent_1px),linear-gradient(to_bottom,#2563EB15_1px,transparent_1px)] [background-size:32px_32px]"></div>
+<!-- Ambient Lens Flare Glow -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-secondary-container/15 rounded-full blur-[110px] pointer-events-none"></div>
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop relative z-10">
+<!-- Top HUD Telemetry Bar -->
+<div class="flex flex-wrap items-center justify-between gap-y-2 mb-space-md pb-space-xs border-b border-border/80">
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-tint-camera">
+<span class="w-2.5 h-2.5 rounded-full bg-status-rec animate-ping"></span>
+<span class="font-label-code text-label-code text-status-rec font-semibold">REC [ONLINE]</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft hidden sm:inline">CH_01 // SEC_STREAM.4K</span>
+<span class="font-label-code text-label-code text-lens-blue hidden md:inline">LAT: 12.1384° N • LON: 78.0062° E</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded bg-surface border border-border shadow-sm font-label-code text-label-code text-ink font-semibold">
+            STATUS: ACTIVE SURVEILLANCE
+          </span>
+<div class="flex items-center text-lens-blue">
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">hd</span>
+</div>
+</div>
+</div>
+<!-- Main Hero Content: Viewfinder Frame Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left: Text & Action Protocol -->
+<div class="lg:col-span-6 flex flex-col items-start">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tint-camera border border-lens-blue/20 text-lens-blue font-label-caps text-label-caps mb-space-sm uppercase">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+<span>TN29 Computers • CCTV &amp; Security Division</span>
+</div>
+<h1 class="font-hero-h1 text-hero-h1-mobile lg:text-hero-h1 font-bold text-ink tracking-tight mb-space-sm">
+            Complete CCTV Camera Solutions for Your <span class="text-lens-blue relative inline-block">Safety
+              <svg class="absolute -bottom-2 left-0 w-full h-3 text-brand-orange" fill="none" preserveAspectRatio="none" viewBox="0 0 180 12">
+<path d="M2 9C50 2 130 2 178 9" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</span>
+</h1>
+<p class="font-body-default text-body-default-mobile sm:text-body-default text-ink-soft mb-space-lg max-w-xl">
+            Protect your home, business and workplace with reliable security camera solutions. We provide CCTV cameras, accessories, professional installation and technical support to help keep your property secure.
+          </p>
+<!-- Action Protocol Triggers -->
+<div class="flex flex-wrap items-center gap-space-sm w-full sm:w-auto">
+<a class="h-12 px-7 rounded-xl bg-lens-blue text-surface font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-lg shadow-lens-blue/25 hover:shadow-lens-blue/40 hover:-translate-y-0.5 active:scale-95 transition-all" href="#services-terminal">
+<span>Explore Our Services</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="h-12 px-6 rounded-xl border border-ink/20 text-ink bg-surface/80 hover:bg-surface font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-sm hover:-translate-y-0.5 active:scale-95 transition-all" href="tel:+916374904387">
+<span class="material-symbols-outlined text-[18px] text-brand-orange">support_agent</span>
+<span>Request a Quote</span>
+</a>
+</div>
+<!-- Quick Telemetry Badge Row -->
+<div class="mt-space-lg pt-space-sm border-t border-border w-full flex items-center gap-6">
+<div>
+<div class="font-hero-h1 text-2xl font-bold text-ink">500+</div>
+<div class="font-label-code text-label-code text-ink-soft uppercase">Nodes Installed</div>
+</div>
+<div class="w-px h-8 bg-border"></div>
+<div>
+<div class="font-hero-h1 text-2xl font-bold text-lens-blue">24/7</div>
+<div class="font-label-code text-label-code text-ink-soft uppercase">Remote Monitoring</div>
+</div>
+<div class="w-px h-8 bg-border"></div>
+<div>
+<div class="font-hero-h1 text-2xl font-bold text-brand-orange">100%</div>
+<div class="font-label-code text-label-code text-ink-soft uppercase">Onsite Warranty</div>
+</div>
+</div>
+</div>
+<!-- Right: Viewfinder HUD Interactive Simulation Visual -->
+<div class="lg:col-span-6 relative">
+<!-- Outer Viewfinder Canvas -->
+<div class="relative rounded-2xl p-3 bg-surface border border-border shadow-xl overflow-hidden group">
+<!-- Target Viewfinder Camera Image -->
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-black">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="High quality close up of modern dome and bullet CCTV security camera lenses with optical blue reflection, installed on clean corporate architectural wall with sleek shadows, technical sharpness and clean commercial finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQEpReJz0EleDWFmYTpBGADudJ7iOYjeBpMdTTrzRbSJM8Yy0p8_bnMS01aJSqJA09ISRWUAnMA8tKSavOzIWq6wt6m1GoH_JxFNIz827_WAhDomPmsM2H_8_KPjgQWbK6yiXZLRRSaWArlJN8KtoOz3r8mhk2XNsv1CprZyqNwo5fSIT1TFiwo8FCLQejxW27E003A_E1XuZal4NGw_fiPSc0rHoSUIjmm0GJwA4">
+<!-- Scanning Laser Ray (Animated sweep) -->
+<div class="absolute inset-x-0 h-1 bg-gradient-to-r from-transparent via-lens-blue to-transparent shadow-[0_0_15px_#2563EB] animate-[bounce_4s_infinite] pointer-events-none opacity-80"></div>
+<!-- HUD Graphic Elements & Corner Brackets -->
+<div class="absolute inset-0 p-5 flex flex-col justify-between pointer-events-none">
+<!-- Top Brackets & HUD Overlay -->
+<div class="flex justify-between items-start">
+<!-- Top-Left Corner -->
+<div class="w-8 h-8 border-t-2 border-l-2 border-lens-blue"></div>
+<!-- Target Crosshair Monospace telemetry -->
+<div class="px-3 py-1 bg-black/60 backdrop-blur-md rounded text-white font-label-code text-label-code flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-status-rec animate-pulse"></span>
+<span>AI_FACIAL_DETECTION: READY</span>
+</div>
+<!-- Top-Right Corner -->
+<div class="w-8 h-8 border-t-2 border-r-2 border-lens-blue"></div>
+</div>
+<!-- Center Optical Reticle -->
+<div class="self-center flex flex-col items-center">
+<div class="w-20 h-20 rounded-full border border-lens-blue/50 flex items-center justify-center relative">
+<div class="w-3 h-3 rounded-full bg-lens-blue animate-ping"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-white absolute"></div>
+<!-- Cross ticks -->
+<div class="absolute -top-2 w-0.5 h-2 bg-lens-blue"></div>
+<div class="absolute -bottom-2 w-0.5 h-2 bg-lens-blue"></div>
+<div class="absolute -left-2 h-0.5 w-2 bg-lens-blue"></div>
+<div class="absolute -right-2 h-0.5 w-2 bg-lens-blue"></div>
+</div>
+<span class="mt-2 font-label-code text-label-code bg-black/50 text-white/80 px-2 py-0.5 rounded tracking-widest text-[10px]">ZOOM: 4.8X • F1.6</span>
+</div>
+<!-- Bottom Brackets & HUD Coordinate Tags -->
+<div class="flex justify-between items-end">
+<!-- Bottom-Left Corner -->
+<div class="w-8 h-8 border-b-2 border-l-2 border-lens-blue"></div>
+<div class="flex items-center gap-2 font-label-code text-label-code text-white/90 bg-black/70 px-3 py-1 rounded">
+<span class="material-symbols-outlined text-[14px] text-brand-yellow">shield</span>
+<span>TN29_SURVEILLANCE_ENGINE_v4.2</span>
+</div>
+<!-- Bottom-Right Corner -->
+<div class="w-8 h-8 border-b-2 border-r-2 border-lens-blue"></div>
+</div>
+</div>
+</div>
+<!-- Bottom Diagnostic Strip inside the card -->
+<div class="mt-3 px-2 py-1.5 bg-tint-camera rounded-lg flex items-center justify-between font-label-code text-label-code text-lens-blue">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">sensors</span>
+                IR NIGHT VISION: AUTO (850nm)
+              </span>
+<span>FOV: 112° ULTRA-WIDE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: ABOUT OUR CAMERA BUSINESS - GLASS PANEL ON SHIELD -->
+<section class="relative w-full py-space-section-mobile sm:py-space-section-desktop bg-surface overflow-hidden">
+<!-- Architectural Watermark Shield (from TN29 Brand Shield) -->
+<div class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/4 pointer-events-none opacity-[0.06] text-black">
+<svg fill="currentColor" height="780" viewBox="0 0 100 115" width="680">
+<path d="M50 0 L100 20 C100 70, 70 105, 50 115 C30 105, 0 70, 0 20 Z"></path>
+</svg>
+</div>
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left: Image Showcase with Tech Lens Framing -->
+<div class="lg:col-span-5 order-2 lg:order-1 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-tint-camera">
+<img class="w-full h-[420px] object-cover" data-alt="CCTV security system technician wearing professional blue workwear configuring a modern multi-screen video surveillance control wall with camera feeds in a tech hub environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIeBSm9xh9f69_6FfWtR-I-weE8zTvNCxrIINGC1Ys3CYzKcXFc85tuWau96-9Fb0E3qSrDZ4kaFTUStSc9mjUEUBPAjq6Kk6ZYdwOqwwuGz6hgNHlTPiN7UigmrknoKD4zShe7gXI1uMDuZPpilfmd8btTBDe2UVZEDmzaXLkJ6zFK43a0sTjWDo64C2NS0WD_rb4bgj7AU6chuJwlLB7e-1TpDMR957cFSMWvC8">
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-surface/90 backdrop-blur-md border border-border shadow-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-lens-blue/10 text-lens-blue flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div>
+<div class="font-heading-h3 text-base font-bold text-ink">Certified Security Engineers</div>
+<div class="font-body-default text-xs text-ink-soft">Marandahalli &amp; Dharmapuri District Coverage</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Glassmorphism Shield Panel -->
+<div class="lg:col-span-7 order-1 lg:order-2">
+<!-- Glass Card -->
+<div class="relative rounded-2xl bg-surface/85 backdrop-blur-xl border border-border p-space-md sm:p-space-lg shadow-xl relative overflow-hidden">
+<!-- Orange & Blue subtle top accent line -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-orange via-lens-blue to-brand-yellow"></div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-tint-camera font-label-code text-label-code text-lens-blue uppercase mb-space-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">security</span>
+<span>ABOUT TN29 SECURITY DIV.</span>
+</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight mb-space-sm">
+              Engineered Protection for What Matters Most
+            </h2>
+<p class="font-body-default text-body-default-mobile sm:text-body-default text-ink mb-space-md leading-relaxed">
+              At TN29 Computers, we provide CCTV camera solutions designed to make security simple and reliable. From selecting the right cameras to installation and ongoing support, our team is committed to delivering quality service.
+            </p>
+<!-- 4 Structured Feature Points (Technical Grid) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="p-4 rounded-xl bg-tint-camera/60 border border-lens-blue/15 hover:bg-tint-camera transition-all">
+<div class="flex items-center gap-2 text-lens-blue mb-1 font-heading-h3 text-base font-bold">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+<span>HD / IP Surveillance</span>
+</div>
+<p class="font-body-default text-xs text-ink-soft">Crystal-clear 1080p to 4K resolution with robust digital compression and zero latency.</p>
+</div>
+<div class="p-4 rounded-xl bg-tint-camera/60 border border-lens-blue/15 hover:bg-tint-camera transition-all">
+<div class="flex items-center gap-2 text-lens-blue mb-1 font-heading-h3 text-base font-bold">
+<span class="material-symbols-outlined text-[20px]">night_sight_max</span>
+<span>Night Vision &amp; PTZ</span>
+</div>
+<p class="font-body-default text-xs text-ink-soft">Full-color night vision and 360-degree motorized pan-tilt-zoom for wide perimeters.</p>
+</div>
+<div class="p-4 rounded-xl bg-tint-camera/60 border border-lens-blue/15 hover:bg-tint-camera transition-all">
+<div class="flex items-center gap-2 text-lens-blue mb-1 font-heading-h3 text-base font-bold">
+<span class="material-symbols-outlined text-[20px]">phone_iphone</span>
+<span>Mobile Remote Viewing</span>
+</div>
+<p class="font-body-default text-xs text-ink-soft">Live remote camera feed on your Android or iPhone from anywhere across the globe.</p>
+</div>
+<div class="p-4 rounded-xl bg-tint-camera/60 border border-lens-blue/15 hover:bg-tint-camera transition-all">
+<div class="flex items-center gap-2 text-lens-blue mb-1 font-heading-h3 text-base font-bold">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+<span>Warranty &amp; AMC Support</span>
+</div>
+<p class="font-body-default text-xs text-ink-soft">Comprehensive warranty, scheduled maintenance, and priority technician dispatched.</p>
+</div>
+</div>
+<!-- Bottom Assurance Strip -->
+<div class="mt-space-md pt-4 border-t border-border flex items-center justify-between text-xs font-label-code text-ink-soft">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-brand-orange">location_on</span>
+                Marandahalli Vellchandai 4-Road Base
+              </span>
+<span class="text-lens-blue font-semibold">ISO-Standard Deployments</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: OUR SERVICES - TERMINAL PANELS STYLE -->
+<section class="relative w-full py-space-section-mobile sm:py-space-section-desktop bg-bg-soft" id="services-terminal">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm mb-space-xl">
+<div>
+<div class="font-label-code text-label-code text-lens-blue uppercase tracking-widest font-semibold mb-2">
+            // OPERATIONAL PROTOCOLS &amp; SERVICES
+          </div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight">
+            Specialized Security Capabilities
+          </h2>
+</div>
+<p class="font-body-default text-sm text-ink-soft max-w-md">
+          Execute end-to-end optical protection with precision engineering. From hardware supply to turnkey perimeter cabling.
+        </p>
+</div>
+<!-- 4 Monospace Terminal Console Panels -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-desktop">
+<!-- Terminal 01: CCTV Camera Sales -->
+<div class="rounded-xl bg-surface border border-border hover:border-lens-blue shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
+<!-- macOS / Linux Window Header Bar -->
+<div class="px-4 py-3 bg-surface-container-low border-b border-border flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-status-rec/80"></div>
+<div class="w-3 h-3 rounded-full bg-brand-yellow"></div>
+<div class="w-3 h-3 rounded-full bg-whatsapp-green"></div>
+<span class="ml-2 font-label-code text-xs text-ink-soft">terminal_01:~$ sales.init</span>
+</div>
+<span class="font-label-code text-label-code font-bold text-lens-blue px-2 py-0.5 rounded bg-lens-blue/10">01 / SALES</span>
+</div>
+<!-- Terminal Body -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-code text-xs text-ink-soft mb-2">cmd_arg: --category [Dome, Bullet, PTZ, WiFi]</div>
+<h3 class="font-heading-h3 text-xl font-bold text-ink mb-space-xs flex items-center gap-2">
+<span class="text-lens-blue material-symbols-outlined text-[24px]">storefront</span>
+                CCTV Camera Sales
+              </h3>
+<p class="font-body-default text-body-default-mobile text-ink-soft mb-space-md leading-relaxed">
+                Different types of security cameras for homes, shops, offices and commercial spaces. Featuring high-grade Sony sensors, weatherproof metallic chassis, and wide-angle optical zoom.
+              </p>
+<!-- Tag Pills -->
+<div class="flex flex-wrap gap-1.5 mb-space-md font-label-code text-xs">
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Indoor Dome</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Outdoor Bullet IP67</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">360° Smart WiFi</span>
+<span class="px-2.5 py-1 rounded bg-tint-camera text-lens-blue font-medium">4K NVR Bundles</span>
+</div>
+</div>
+<!-- Terminal Output Line -->
+<div class="pt-3 border-t border-border flex items-center justify-between font-label-code text-xs text-lens-blue">
+<span>&gt; stock: AVAILABLE ON DEMAND</span>
+<a class="hover:underline flex items-center gap-1 font-semibold text-brand-orange" href="tel:+916374904387">
+                Inquire Rates <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Terminal 02: New Camera Installation -->
+<div class="rounded-xl bg-surface border border-border hover:border-lens-blue shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
+<!-- macOS / Linux Window Header Bar -->
+<div class="px-4 py-3 bg-surface-container-low border-b border-border flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-status-rec/80"></div>
+<div class="w-3 h-3 rounded-full bg-brand-yellow"></div>
+<div class="w-3 h-3 rounded-full bg-whatsapp-green"></div>
+<span class="ml-2 font-label-code text-xs text-ink-soft">terminal_02:~$ install.exec</span>
+</div>
+<span class="font-label-code text-label-code font-bold text-lens-blue px-2 py-0.5 rounded bg-lens-blue/10">02 / DEPLOY</span>
+</div>
+<!-- Terminal Body -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-code text-xs text-ink-soft mb-2">cmd_arg: --survey [Property-Layout, Angles]</div>
+<h3 class="font-heading-h3 text-xl font-bold text-ink mb-space-xs flex items-center gap-2">
+<span class="text-lens-blue material-symbols-outlined text-[24px]">construction</span>
+                New Camera Installation
+              </h3>
+<p class="font-body-default text-body-default-mobile text-ink-soft mb-space-md leading-relaxed">
+                Professional camera installation and setup based on your property requirements and layout planning. We eliminate blind spots, configure motion triggers, and conceal clean cabling.
+              </p>
+<!-- Tag Pills -->
+<div class="flex flex-wrap gap-1.5 mb-space-md font-label-code text-xs">
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Site Architecture Survey</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Concealed Conduit Cabling</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">App Remote Setup</span>
+</div>
+</div>
+<!-- Terminal Output Line -->
+<div class="pt-3 border-t border-border flex items-center justify-between font-label-code text-xs text-lens-blue">
+<span>&gt; timeline: 24HR DEPLOYMENT</span>
+<a class="hover:underline flex items-center gap-1 font-semibold text-brand-orange" href="tel:+916374904387">
+                Book Site Survey <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Terminal 03: Camera Accessories -->
+<div class="rounded-xl bg-surface border border-border hover:border-lens-blue shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
+<!-- macOS / Linux Window Header Bar -->
+<div class="px-4 py-3 bg-surface-container-low border-b border-border flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-status-rec/80"></div>
+<div class="w-3 h-3 rounded-full bg-brand-yellow"></div>
+<div class="w-3 h-3 rounded-full bg-whatsapp-green"></div>
+<span class="ml-2 font-label-code text-xs text-ink-soft">terminal_03:~$ hardware.link</span>
+</div>
+<span class="font-label-code text-label-code font-bold text-lens-blue px-2 py-0.5 rounded bg-lens-blue/10">03 / HARDWARE</span>
+</div>
+<!-- Terminal Body -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-code text-xs text-ink-soft mb-2">cmd_arg: --components [DVR, NVR, PoE, Storage]</div>
+<h3 class="font-heading-h3 text-xl font-bold text-ink mb-space-xs flex items-center gap-2">
+<span class="text-lens-blue material-symbols-outlined text-[24px]">memory</span>
+                Camera Accessories
+              </h3>
+<p class="font-body-default text-body-default-mobile text-ink-soft mb-space-md leading-relaxed">
+                CCTV cables, DVR, NVR, storage devices, power supplies and related security accessories. High endurance WD Purple hard drives, copper Cat6 cabling, and smart PoE switches.
+              </p>
+<!-- Tag Pills -->
+<div class="flex flex-wrap gap-1.5 mb-space-md font-label-code text-xs">
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Surveillance HDDs (1TB - 8TB)</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">4/8/16-Ch DVR &amp; NVR</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">SMPS Power Hubs</span>
+</div>
+</div>
+<!-- Terminal Output Line -->
+<div class="pt-3 border-t border-border flex items-center justify-between font-label-code text-xs text-lens-blue">
+<span>&gt; tier: GENUINE BRAND GUARANTEED</span>
+<a class="hover:underline flex items-center gap-1 font-semibold text-brand-orange" href="tel:+916374904387">
+                View Parts List <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Terminal 04: Camera Repair & Maintenance -->
+<div class="rounded-xl bg-surface border border-border hover:border-lens-blue shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group">
+<!-- macOS / Linux Window Header Bar -->
+<div class="px-4 py-3 bg-surface-container-low border-b border-border flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-status-rec/80"></div>
+<div class="w-3 h-3 rounded-full bg-brand-yellow"></div>
+<div class="w-3 h-3 rounded-full bg-whatsapp-green"></div>
+<span class="ml-2 font-label-code text-xs text-ink-soft">terminal_04:~$ amc.diagnostics</span>
+</div>
+<span class="font-label-code text-label-code font-bold text-lens-blue px-2 py-0.5 rounded bg-lens-blue/10">04 / SUPPORT</span>
+</div>
+<!-- Terminal Body -->
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<div class="font-label-code text-xs text-ink-soft mb-2">cmd_arg: --mode [Troubleshoot, Replace, AMC]</div>
+<h3 class="font-heading-h3 text-xl font-bold text-ink mb-space-xs flex items-center gap-2">
+<span class="text-lens-blue material-symbols-outlined text-[24px]">build</span>
+                Camera Repair &amp; Maintenance
+              </h3>
+<p class="font-body-default text-body-default-mobile text-ink-soft mb-space-md leading-relaxed">
+                Troubleshooting, maintenance and technical assistance for existing camera systems. We fix flickering feeds, video loss errors, recording corruptions, and network offline status.
+              </p>
+<!-- Tag Pills -->
+<div class="flex flex-wrap gap-1.5 mb-space-md font-label-code text-xs">
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">BNC/Connector Replacement</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Network Offline Resolving</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-low text-ink font-medium">Annual Maintenance Contract</span>
+</div>
+</div>
+<!-- Terminal Output Line -->
+<div class="pt-3 border-t border-border flex items-center justify-between font-label-code text-xs text-lens-blue">
+<span>&gt; support: ONSITE MARANDAHALLI</span>
+<a class="hover:underline flex items-center gap-1 font-semibold text-brand-orange" href="tel:+916374904387">
+                Call Technician <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: MEET OUR TEAM - INTERACTIVE ORG CHART / HIERARCHY -->
+<section class="relative w-full py-space-section-mobile sm:py-space-section-desktop bg-surface overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-tint-camera font-label-code text-label-code text-lens-blue font-semibold uppercase mb-space-xs">
+<span class="material-symbols-outlined text-[15px]">badge</span>
+          SECURITY OPERATIONS CREW
+        </div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight mb-space-xs">
+          Meet Our Team
+        </h2>
+<p class="font-body-default text-body-default-mobile text-ink-soft">
+          Our dedicated team works together to provide quality CCTV installation and customer service.
+        </p>
+</div>
+<!-- Org Chart Layout -->
+<div class="flex flex-col items-center">
+<!-- Business Owner Node (Apex Node) -->
+<div class="relative z-10 w-full max-w-md">
+<div class="p-6 rounded-2xl bg-surface border-2 border-lens-blue shadow-xl shadow-lens-blue/10 flex items-center gap-5 relative group hover:-translate-y-1 transition-transform">
+<!-- Owner Badge Pill -->
+<div class="absolute -top-3.5 left-6 px-3 py-0.5 rounded-full bg-brand-orange text-white font-label-code text-label-code font-bold uppercase tracking-wider shadow-sm">
+              Business Owner &amp; Lead
+            </div>
+<!-- Circular Photo Placeholder with Blue Ring -->
+<div class="relative shrink-0">
+<div class="w-20 h-20 rounded-full border-4 border-lens-blue/30 p-1 group-hover:border-lens-blue transition-colors">
+<img class="w-full h-full rounded-full object-cover" data-alt="Professional studio portrait of Barath M, confident founder of TN29 Computers, clean lighting, tech founder vibe, wearing professional collar shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsGV3wlZ9IkpnLTHVPPBRV1zUKJ4-B0uP7RJQHYKEJvRqyu3FJ2nuXtpO1EKERYxTuFtlQy1NbEuMErmm8vv0mYyOBOFZu5XGMpqIJVj7ElUywdL4Cdvzi0ThD4s5wICWCTfvJfI9Nk3ebjxwAw-oRvbdpAQd8heopJul0CoXG56gXFkJOC8XWhl_XBXeoapOdGYeI-gokPfZ6x3jf25912PRXqGoXWos0lo_crlA">
+</div>
+<span class="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-status-rec border-2 border-surface flex items-center justify-center text-white" title="Active Supervisor">
+<span class="material-symbols-outlined text-[10px]">shield</span>
+</span>
+</div>
+<!-- Meta -->
+<div>
+<div class="font-heading-h3 text-xl font-bold text-ink">Barath M</div>
+<div class="font-label-code text-xs text-lens-blue font-semibold tracking-wide uppercase">Founder &amp; Security Specialist</div>
+<p class="font-body-default text-xs text-ink-soft mt-1 leading-relaxed">
+                Directing system architecture, camera hardware selection, and institutional deployment across Marandahalli.
+              </p>
+</div>
+</div>
+</div>
+<!-- Connecting Tree Vector (Desk & Mobile Compatible) -->
+<div class="w-full max-w-[800px] h-12 flex flex-col items-center justify-start pointer-events-none">
+<!-- Central drop stem -->
+<div class="w-0.5 h-6 bg-lens-blue/40"></div>
+<!-- Horizontal distributor bar -->
+<div class="w-3/4 h-0.5 bg-lens-blue/40 hidden md:block"></div>
+</div>
+<!-- 4 Team Members Node Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter w-full">
+<!-- Member 1: Praveen Kumar -->
+<div class="rounded-xl bg-bg-soft border border-border p-5 text-center flex flex-col items-center hover:border-lens-blue/40 hover:bg-surface shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-full border-2 border-lens-blue/40 p-1 mb-3 group-hover:border-lens-blue transition-colors relative">
+<img class="w-full h-full rounded-full object-cover" data-alt="Portrait photo of Praveen Kumar, senior technician at TN29 Computers, friendly professional expression, clean lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEvQoW9t2_HsL6spyE2UH-44uGoKY1Qbwq8vOLbBIApKvrkObrTjyzCxbX6yx7wUGGlq7Gr06edW1IbVkHwaDjZpHK1H6T60Fl3VVOQ3XMhrI0V5ijcO_-fn0-ALX1PUmLIKrs0q-mv-5lgV_ZKfZSElZ-DUUg1MgW6chbCJ93TgBQYt3NXgmNclPmFIfpB_Fnip371fcS7O-FpiXrEXyxUjUFgXHJbRkUz6N86mA">
+</div>
+<div class="font-heading-h3 text-base font-bold text-ink">Praveen Kumar</div>
+<div class="font-label-code text-xs text-lens-blue font-medium uppercase mt-0.5">Senior Technician</div>
+<p class="font-body-default text-xs text-ink-soft mt-2">
+              Advanced sensor calibrations, PTZ setups, and multi-channel system debugging.
+            </p>
+</div>
+<!-- Member 2: Sivanasan -->
+<div class="rounded-xl bg-bg-soft border border-border p-5 text-center flex flex-col items-center hover:border-lens-blue/40 hover:bg-surface shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-full border-2 border-lens-blue/40 p-1 mb-3 group-hover:border-lens-blue transition-colors relative">
+<img class="w-full h-full rounded-full object-cover" data-alt="Portrait photo of Sivanasan, system engineer at TN29 Computers, technical focus, modern smart casual attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP2taW-itPRcMUfgkFAU-XFlXE0PYMmCP7jj3czzgtW4jP1h73M2xeTPc2wsFKjPd9Rq0jHBrYlZQkWjtz8Z-al70q8poclFPvhH_N8tZSmnA4E4ZPusWKxpABcqo-8BL2uE-4llOqgC--eGAU25R0ZllgKVdiyvWWtazzxOAmv96gczdjqsTz3zgcfbImgBtSiRLhDtHCIskrX5zxmLm49DogozSJeiyE_NG6Epo">
+</div>
+<div class="font-heading-h3 text-base font-bold text-ink">Sivanasan</div>
+<div class="font-label-code text-xs text-lens-blue font-medium uppercase mt-0.5">System Engineer</div>
+<p class="font-body-default text-xs text-ink-soft mt-2">
+              Network switches, cloud DNS configurations, and IP surveillance routing.
+            </p>
+</div>
+<!-- Member 3: Thilak -->
+<div class="rounded-xl bg-bg-soft border border-border p-5 text-center flex flex-col items-center hover:border-lens-blue/40 hover:bg-surface shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-full border-2 border-lens-blue/40 p-1 mb-3 group-hover:border-lens-blue transition-colors relative">
+<img class="w-full h-full rounded-full object-cover" data-alt="Portrait photo of Thilak, installation lead at TN29 Computers, practical engineer demeanor, clean lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMP4irbWj9v7mxvZrDZ-JgIARS_BmepfvOl9GeucqmLhz7J8LlRpNoUJiziHCOncKMMnnU6liKqGusIYFiKs23h4W0ssgrXdE-z0NorFTXTc4_BZvnOzS0CjC-sJ4MN2bnZX_DBHKuX1ZWv9tsLpOPrOZ0O43H7t4re8NzzO1Uq1IB9vjv1M4QaN0idgdFdjtx72Az496aQh2v4ZCAT5otIiSqtjrPMWZeUK-PrdY">
+</div>
+<div class="font-heading-h3 text-base font-bold text-ink">Thilak</div>
+<div class="font-label-code text-xs text-lens-blue font-medium uppercase mt-0.5">Installation Lead</div>
+<p class="font-body-default text-xs text-ink-soft mt-2">
+              Onsite structural mapping, concealed conduit wiring, and weatherproof mounting.
+            </p>
+</div>
+<!-- Member 4: Rishi -->
+<div class="rounded-xl bg-bg-soft border border-border p-5 text-center flex flex-col items-center hover:border-lens-blue/40 hover:bg-surface shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-full border-2 border-lens-blue/40 p-1 mb-3 group-hover:border-lens-blue transition-colors relative">
+<img class="w-full h-full rounded-full object-cover" data-alt="Portrait photo of Rishi, technical support specialist at TN29 Computers, energetic friendly posture, well lit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHgdpWGlPxcoAv9-wpAZ1_uf8Ppnoz07f8FO23fZcjrG_kEP19OjF0DPWuqpRiha6RGrlFuR5SVsLucHzHJj1zKtjj0ODxFFpyR5tOSpJw7lT1yyN2-XmsevEWq700VzsHqVX9Y9lsjeLfDVN54wf0Ehi5Z1XLjNKvZ_M-aenkwcTE0ARoPGtVVrgqHutUxUc0TaWv4wZwpxm3JH08ZJbUHsGz6m1-aKLxSzRz60o">
+</div>
+<div class="font-heading-h3 text-base font-bold text-ink">Rishi</div>
+<div class="font-label-code text-xs text-lens-blue font-medium uppercase mt-0.5">Support Specialist</div>
+<p class="font-body-default text-xs text-ink-soft mt-2">
+              Customer client onboarding, mobile app configuration, and fast-response hotline.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: CONNECT WITH US - BIG TECH LINK STRIP -->
+<section class="relative w-full py-space-xl bg-bg-soft border-t border-border">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Big High-Contrast Link Strip Card -->
+<div class="relative rounded-2xl bg-black text-white p-space-md sm:p-space-lg lg:p-space-xl overflow-hidden shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-space-lg group">
+<!-- Background Tech Grid in Dark Card -->
+<div class="absolute inset-0 pointer-events-none opacity-20 [background-image:linear-gradient(to_right,#2563EB40_1px,transparent_1px),linear-gradient(to_bottom,#2563EB40_1px,transparent_1px)] [background-size:24px_24px]"></div>
+<!-- Glowing Lens Flare Background -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-lens-blue/30 rounded-full blur-[80px] pointer-events-none"></div>
+<!-- Left Context -->
+<div class="relative z-10 flex flex-col items-start max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 font-label-code text-label-code text-brand-yellow font-semibold tracking-wider uppercase mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">contact_support</span>
+            DIRECT SECURITY PROTOCOL
+          </div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h3 lg:text-heading-h2 font-bold text-white tracking-tight mb-2">
+            Secure Your Property Today.
+          </h2>
+<p class="font-body-default text-sm text-ink-soft text-gray-300">
+            Contact us for CCTV camera sales, accessories and installation. Quick survey scheduling and same-day dispatch available in Marandahalli.
+          </p>
+<!-- Telemetry Specs Badges -->
+<div class="flex flex-wrap items-center gap-4 mt-space-sm font-label-code text-xs text-white/70">
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-whatsapp-green"></span> Dispatch Ready</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px] text-lens-blue">call</span> +91 6374904387</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px] text-brand-orange">location_on</span> Vellchandai Road</span>
+</div>
+</div>
+<!-- Right: Action Triggers (Instagram Badge & Call Link) -->
+<div class="relative z-10 flex flex-col sm:flex-row items-center gap-space-sm w-full lg:w-auto shrink-0">
+<!-- Instagram Portal Badge -->
+<a class="w-full sm:w-auto h-14 px-6 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-3 backdrop-blur-md transition-all hover:scale-105 active:scale-95 group/ig" href="https://instagram.com/mr_black__soul_" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-brand-yellow group-hover/ig:rotate-12 transition-transform">photo_camera</span>
+<div class="text-left">
+<div class="font-label-code text-[10px] text-gray-400 uppercase tracking-wider leading-none">Security Portal</div>
+<div class="font-heading-h3 text-sm text-white">@mr_black__soul_</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-brand-yellow ml-1">open_in_new</span>
+</a>
+<!-- Primary Direct Phone Link with Big Arrow -->
+<a class="w-full sm:w-auto h-14 px-7 rounded-xl bg-gradient-to-r from-lens-blue to-secondary-container hover:from-lens-blue hover:to-lens-blue text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-3 shadow-lg shadow-lens-blue/30 transition-all hover:scale-105 active:scale-95 group/call" href="tel:+916374904387">
+<span class="material-symbols-outlined text-[22px] group-hover/call:animate-bounce">phone_in_talk</span>
+<span>Connect With Us</span>
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover/call:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</div></main><div class="fixed bottom-6 right-6 z-50 flex items-center group"><div class="mr-3 px-3 py-1.5 bg-black text-white text-xs font-medium rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-lg whitespace-nowrap">Chat with us</div><a aria-label="Chat on WhatsApp" class="w-[60px] h-[60px] rounded-full bg-whatsapp-green text-white flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all animate-pulse" href="https://wa.me/916374904387" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[32px]">chat</span></a></div><footer class="w-full bg-black text-white relative overflow-hidden mt-space-section-desktop"><div class="w-full h-8 bg-gradient-to-r from-brand-orange via-brand-yellow to-brand-orange relative"><div class="w-full h-full bg-black [clip-path:polygon(0_100%,100%_100%,100%_40%,0_0)]"></div></div><div class="absolute -bottom-10 right-4 pointer-events-none select-none opacity-5 font-hero-h1 text-[180px] font-bold text-transparent [-webkit-text-stroke:2px_#ffffff]">TN29</div><div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg relative z-10"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg pb-space-xl border-b border-white/10"><div><div class="flex items-center gap-3 mb-space-sm"><div class="bg-white border border-border shadow-md rounded-2xl p-2 flex items-center justify-center shrink-0 w-16 h-16"><img alt="TN29 Computers Logo" class="h-14 w-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOD5lWDuMvDkslMousBTraaD7Q9ezH9KIl649YeSUa4GnbOHmozzgqZuGdudXCz98eIXc4R789cBjXWfzxeHlOSuWF3ndx0xqukZrqOcjvr6rWB93PqtsJeivaDr-tbDDDiHC2SpezNd93yxTp7_b5AECJjUFkEF3ydzK6zvDfD4IdkEUgwBY5lC4gvTyECKa1RaK2V7SjigSqYrReSr6-seQvt-YVQGcf3O9WmgpHFk4dOGfqjtYL"></div><div class="flex flex-col"><span class="font-heading-h3 text-xl font-bold tracking-tight text-white leading-none">TN29<span class="text-brand-orange">.</span></span><span class="font-label-caps text-label-code text-ink-soft uppercase tracking-widest text-xs">Computers Hub</span></div></div><p class="font-body-default text-sm text-ink-soft mb-space-sm">Technology • Creativity • Memories. Delivering security engineering, tattoo artistry, and museum-grade archival memories in Marandahalli.</p><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-status-rec animate-ping"></span><span class="font-label-code text-label-code uppercase tracking-wider text-ink-soft">Marandahalli Hub Online</span></div></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Quick Navigation</h4><ul class="space-y-2 text-sm font-body-default text-ink-soft"><li><a class="hover:text-brand-orange transition-colors" href="#">Home Showcase</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Camera &amp; Security Tech</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Impressive Tattoo Studioz</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Happy Frame Photography</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Contact &amp; Support</a></li></ul></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Studio Coordinates</h4><p class="text-sm text-ink-soft font-body-default mb-2 leading-relaxed">Near Impressive Tattoo Studio,<br>Vellchandai Road, 4-Road,<br>Marandahalli, Tamil Nadu</p><div class="text-sm font-body-default text-ink-soft space-y-1 mt-space-xs"><div><span class="text-white font-medium">Phone:</span> <a class="hover:text-brand-orange transition-colors" href="tel:+916374904387">+91 6374904387</a></div><div><span class="text-white font-medium">Email:</span> <a class="hover:text-brand-orange transition-colors" href="mailto:tn29computers@gmail.com">tn29computers@gmail.com</a></div></div></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Instagram Portals</h4><div class="space-y-2.5"><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-brand-yellow transition-colors" href="https://instagram.com/mr_black__soul_" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span><span>@mr_black__soul_</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-tattoo transition-colors" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">draw</span><span>@impressive_tattoo_studioz</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-frames transition-colors" href="https://instagram.com/happy_frame_photography" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">filter_frames</span><span>@happy_frame_photography</span></a></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-xs text-xs text-ink-soft font-body-default"><div>© 2025 TN29 Computers. All rights reserved. Marandahalli, TN.</div><div class="flex items-center gap-space-sm"><span class="hover:text-white cursor-pointer transition-colors">Privacy Policy</span><span class="hover:text-white cursor-pointer transition-colors">Terms of Service</span><span class="hover:text-white cursor-pointer transition-colors">Security Warranty</span></div></div></div></footer>
+
+</body></html>
