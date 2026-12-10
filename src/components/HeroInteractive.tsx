@@ -177,7 +177,7 @@ export default function HeroInteractive() {
               loop
               muted
               playsInline
-              poster="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1920&q=80"
+              poster="https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1920&q=80"
               className="w-full h-full object-cover opacity-55 filter saturate-125 contrast-105"
             >
               <source src="/videos/cctv-loop.mp4" type="video/mp4" />
@@ -633,7 +633,7 @@ export default function HeroInteractive() {
                 </div>
               </div>
               <img
-                src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=200&q=80"
+                src="https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=200&q=80"
                 alt="CCTV"
                 className="w-16 h-14 rounded-xl object-cover shrink-0 border border-white/20"
               />

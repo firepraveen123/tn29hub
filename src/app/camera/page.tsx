@@ -4,11 +4,41 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CctvHeroBanner from "@/components/CctvHeroBanner";
 import CctvProjectsGallery from "@/components/CctvProjectsGallery";
+import CctvCatalogSection from "@/components/CctvCatalogSection";
+import FaqSection from "@/components/FaqSection";
 import CctvAllServicesSector from "@/components/CctvAllServicesSector";
 
 export const metadata: Metadata = {
-  title: "Camera Business & CCTV Solutions | TN29 Computers Marandahalli",
-  description: "Enterprise & residential CCTV security surveillance, IP cameras, biometric access control, and maintenance engineering in Marandahalli, Tamil Nadu.",
+  title: "Best Camera Services in Marandahalli | CCTV & Photography",
+  description:
+    "Looking for camera services in Marandahalli? Get CCTV installation, solar cameras, camera repair, wedding photography, pre-wedding shoots and photo frames.",
+  keywords: [
+    "Best Camera Service in Marandahalli",
+    "CCTV Installation in Marandahalli",
+    "CCTV Repair in Marandahalli",
+    "Camera Shop in Marandahalli",
+    "Solar Camera Installation",
+    "CCTV Camera Shop Near Me",
+    "Best Photographer in Marandahalli",
+    "Wedding Photography Marandahalli",
+    "Camera Rental in Marandahalli",
+  ],
+  openGraph: {
+    type: "website",
+    siteName: "TN29 Computers & Multi-Studio Hub",
+    title: "Best Camera Services in Marandahalli | CCTV & Photography",
+    description:
+      "Looking for camera services in Marandahalli? Get CCTV installation, solar cameras, camera repair, wedding photography, pre-wedding shoots and photo frames.",
+    url: "/camera",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1200&q=80",
+        width: 1200,
+        height: 630,
+        alt: "TN29 Computers CCTV Solutions",
+      },
+    ],
+  },
 };
 
 export default function CameraPage() {
@@ -457,6 +487,47 @@ export default function CameraPage() {
 </div>
 </div>
 </section>
+
+        <CctvCatalogSection />
+
+        <FaqSection
+          title="CCTV & Security Camera FAQs"
+          subtitle="Answers about 4K AI cameras, Solar 4G cameras, NVR/DVR setup, and AMC support in Marandahalli."
+          faqs={[
+            {
+              question: "Which CCTV camera types do you install?",
+              answer: "We supply and install Solar Cameras, 4G SIM Cameras, Wi-Fi Smart Cameras, Bullet Cameras, Dome Cameras, PTZ 360° Cameras, and ColorVu Night Vision Cameras from Hikvision, CP Plus, and Dahua.",
+            },
+            {
+              question: "Do Solar 4G cameras work in farmlands without electricity or Wi-Fi?",
+              answer: "Yes! Our Solar 4G SIM cameras run on a built-in rechargeable battery charged by the solar panel and connect via a 4G SIM card, making them ideal for farmlands, estates, and remote construction sites.",
+            },
+            {
+              question: "Can I view my CCTV cameras live on my mobile phone?",
+              answer: "Yes, every installation includes mobile app configuration so you can watch live HD feeds, receive AI motion alerts, and play back recordings from anywhere.",
+            },
+            {
+              question: "Do you offer warranty and same-day maintenance (AMC)?",
+              answer: "Yes, we provide a 1-Year AMC warranty and same-day technician visits across Marandahalli and Dharmapuri district.",
+            },
+            {
+              question: "How many days of recording can a DVR/NVR store?",
+              answer: "Depending on your hard drive capacity (1TB to 8TB) and camera count, systems typically store 15 to 90 days of continuous or motion-triggered 4K footage.",
+            },
+            {
+              question: "What is ColorVu Night Vision?",
+              answer: "ColorVu cameras capture full-color video even in near-total darkness, unlike traditional black-and-white infrared cameras.",
+            },
+            {
+              question: "Do you install biometric attendance and access control?",
+              answer: "Yes, we install fingerprint, face-recognition, and RFID biometric attendance and door access systems for offices, schools, and factories.",
+            },
+            {
+              question: "How fast can you complete a home or shop installation?",
+              answer: "Most 4-to-8 camera residential or retail installations are completed cleanly within a single day.",
+            },
+          ]}
+        />
 
         </div>
       </main>

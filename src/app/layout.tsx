@@ -35,9 +35,37 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tn29hub.com"),
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
   title: "TN29 Computers & Multi-Studio Hub | Technology • Creativity • Memories",
   description:
     "Delivering security engineering, tattoo artistry, and museum-grade archival memories in Marandahalli, Tamil Nadu.",
+  openGraph: {
+    type: "website",
+    siteName: "TN29 Computers & Multi-Studio Hub",
+    title: "TN29 Computers & Multi-Studio Hub | Technology • Creativity • Memories",
+    description:
+      "Delivering security engineering, tattoo artistry, and museum-grade archival memories in Marandahalli, Tamil Nadu.",
+    url: "/",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1200&q=80",
+        width: 1200,
+        height: 630,
+        alt: "TN29 Computers & Multi-Studio Hub",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TN29 Computers & Multi-Studio Hub",
+    description:
+      "Delivering security engineering, tattoo artistry, and museum-grade archival memories in Marandahalli, Tamil Nadu.",
+  },
 };
 
 export default function RootLayout({
@@ -57,6 +85,44 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body-default text-ink bg-background antialiased selection:bg-brand-orange selection:text-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              name: "TN29 Computers & Multi-Studio Hub",
+              description:
+                "CCTV security surveillance engineering, Impressive Tattoo Studioz by Vijay, and Happy Frame archival photography & framing in Marandahalli, Tamil Nadu.",
+              url: "https://tn29hub.com",
+              telephone: "+916374904387",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "Vellichandai Road, 4-Road Junction",
+                addressLocality: "Marandahalli",
+                addressRegion: "TN",
+                postalCode: "636806",
+                addressCountry: "IN",
+              },
+              openingHoursSpecification: [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday",
+                  ],
+                  opens: "09:00",
+                  closes: "20:30",
+                },
+              ],
+            }),
+          }}
+        />
         {children}
       </body>
     </html>
