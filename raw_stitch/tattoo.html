@@ -1,0 +1,479 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Playfair+Display:wght@600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#410093", "border": "#E5E7EB", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary-fixed": "#eaddff", "on-error-container": "#93000a", "primary": "#9d4300", "tertiary-fixed-dim": "#d2bbff", "secondary": "#0051d5", "brand-yellow": "#FBBF24", "accent-frames": "#CA8A04", "tint-frames": "#FEF9E7", "black": "#0B0B0F", "surface-tint": "#9d4300", "primary-container": "#f97316", "on-secondary": "#ffffff", "background": "#f9f9ff", "on-tertiary": "#ffffff", "status-rec": "#EF4444", "primary-fixed": "#ffdbca", "on-primary": "#ffffff", "secondary-container": "#316bf3", "on-tertiary-fixed-variant": "#5a00c6", "error-container": "#ffdad6", "on-surface-variant": "#584237", "tertiary-container": "#ac84ff", "ink-soft": "#6B7280", "bg-soft": "#F7F7FB", "on-primary-fixed": "#341100", "on-primary-container": "#582200", "surface-dim": "#d3daef", "brand-orange": "#F97316", "inverse-surface": "#293040", "on-background": "#141b2b", "surface-bright": "#f9f9ff", "surface-container-high": "#e1e8fd", "on-tertiary-fixed": "#25005a", "primary-fixed-dim": "#ffb690", "surface-container": "#e9edff", "surface": "#FFFFFF", "inverse-primary": "#ffb690", "error": "#ba1a1a", "surface-variant": "#dce2f7", "ink": "#111827", "on-secondary-fixed": "#00174b", "inverse-on-surface": "#edf0ff", "whatsapp-green": "#25D366", "surface-container-low": "#f1f3ff", "tint-camera": "EFF6FF", "secondary-fixed": "#dbe1ff", "tint-tattoo": "#F5F3FF", "secondary-fixed-dim": "#b4c5ff", "bg-cream": "#FBF6EC", "accent-camera": "#2563EB", "on-primary-fixed-variant": "#783200", "tertiary": "#732ee4", "on-surface": "#141b2b", "on-secondary-container": "#fefcff", "outline": "#8c7164", "lens-blue": "#2563EB", "surface-container-highest": "#dce2f7", "accent-tattoo": "#7C3AED", "bg": "#FFFFFF", "outline-variant": "#e0c0b1", "on-secondary-fixed-variant": "#003ea8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "1rem", "space-md": "1.5rem", "margin-tablet": "2rem", "space-xl": "3rem", "space-section-mobile": "3.5rem", "space-section-desktop": "6rem", "space-lg": "2rem", "margin": "1rem", "gutter-desktop": "2rem", "gutter": "1rem", "space-xs": "0.5rem", "space-2xl": "4rem", "margin-desktop": "4rem" }, "fontFamily": { "hero-h1-mobile": [ "Space Grotesk" ], "body-medium-mobile": [ "Inter" ], "display-editorial": [ "Playfair Display" ], "heading-h2": [ "Space Grotesk" ], "label-caps": [ "Space Grotesk" ], "body-medium": [ "Inter" ], "heading-h2-mobile": [ "Space Grotesk" ], "heading-h3-mobile": [ "Space Grotesk" ], "hero-h1": [ "Space Grotesk" ], "label-code": [ "JetBrains Mono" ], "heading-h3": [ "Space Grotesk" ], "body-default": [ "Inter" ], "body-default-mobile": [ "Inter" ] }, "fontSize": { "hero-h1-mobile": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-medium-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "500" } ], "display-editorial": [ "32px", { "lineHeight": "42px", "letterSpacing": "0em", "fontWeight": "600" } ], "heading-h2": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-caps": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-medium": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "500" } ], "heading-h2-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "heading-h3-mobile": [ "22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "hero-h1": [ "72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "label-code": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "500" } ], "heading-h3": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-default": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "400" } ], "body-default-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-bg-soft text-on-surface font-body-default antialiased selection:bg-brand-orange selection:text-surface"><header class="fixed top-0 left-0 right-0 z-50 px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xs"><div class="h-20 max-w-[1200px] mx-auto rounded-full bg-surface/70 backdrop-blur-xl border border-border shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05),0_8px_10px_-6px_rgba(0,0,0,0.03)] px-space-sm sm:px-space-md flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs sm:gap-space-sm"><div class="bg-white rounded-xl p-1.5 flex items-center justify-center shrink-0 shadow-md border border-border"><img alt="TN29 Computers Brand Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALPs8af7VhSzNEcw0wRtX1mwRQ0Rq5nlUmCk2O9HtwyHoK3xDZMipe_BYpjGg4gVht23C-c6ussWhDWjeat8oRrBzUwLQm3d3QJgOOKzfYfnzB2VzWiuoWbRHG66_0VarirQzJwDfJJsPnmysWOyC9WNwmx-uyOw7vfsXh0VYcdSljMdjfikL1HJ9sSWUDXqufNfvCD42ex8nAk2QgdvfX3XPqVkai1nyuU3c-a8y9EJJ8EOzzZqg1"></div><div class="flex flex-col"><span class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold tracking-tight text-black leading-none">TN29<span class="text-brand-orange">.</span></span><span class="font-label-caps text-label-caps text-ink-soft hidden sm:inline uppercase tracking-widest">Computers Hub</span></div></div><nav class="hidden md:flex items-center gap-1.5 lg:gap-2 px-space-xs py-1 rounded-full bg-surface-container-low/70" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-full"><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="home" href="#">Home</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="camera-business" href="#">Camera Business</a><a aria-current="page" class="px-3.5 py-1.5 transition-all bg-primary-container text-on-primary font-semibold rounded-full" data-path="tattoo-studio" href="#">Tattoo Studio</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="photo-frames" href="#">Photo Frames</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-xs sm:gap-space-sm"><a class="h-12 px-5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-yellow text-ink font-heading-h3 text-sm font-semibold flex items-center justify-center shadow-[0_10px_20px_-5px_rgba(249,115,22,0.3)] hover:scale-105 active:scale-95 transition-all animate-pulse" href="tel:+916374904387">Call Now</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-bg-soft min-h-screen"><div class="flex flex-col w-full overflow-hidden">
+<!-- =========================================================================
+       SECTION 1: HERO (Diagonal Split + Ink Splash + Brutalist Outlined Type)
+       ========================================================================= -->
+<section class="relative w-full overflow-hidden bg-bg-soft pt-space-md pb-space-2xl md:pb-space-section-desktop">
+<!-- Diagonal Dynamic Wedge Graphic -->
+<div aria-hidden="true" class="absolute inset-0 pointer-events-none select-none z-0">
+<div class="w-full h-full bg-tint-tattoo [clip-path:polygon(0_0,100%_0,100%_45%,0_85%)] opacity-85"></div>
+<!-- Subtle dot ink texture -->
+<div class="absolute top-12 right-12 w-64 h-64 bg-accent-tattoo/10 rounded-full blur-3xl"></div>
+</div>
+<!-- Decorative Splatter & Ink Rings -->
+<svg class="absolute top-16 right-8 md:right-28 w-44 h-44 text-accent-tattoo/25 pointer-events-none z-0 animate-pulse duration-1000" fill="currentColor" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="18"></circle>
+<circle cx="28" cy="32" r="6"></circle>
+<circle cx="74" cy="36" r="8"></circle>
+<circle cx="68" cy="72" r="10"></circle>
+<circle cx="34" cy="68" r="7"></circle>
+<circle cx="86" cy="52" r="4"></circle>
+<circle cx="16" cy="52" r="3"></circle>
+</svg>
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Label & Category Monospace -->
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="inline-flex items-center gap-2 px-3 py-1 bg-black text-white font-label-code text-label-code uppercase tracking-widest">
+<span class="w-2 h-2 bg-accent-tattoo"></span>
+          Creative Art Studio
+        </span>
+<span class="font-label-caps text-ink-soft uppercase tracking-wider text-xs hidden sm:inline">
+          Vertical 02 // Marandahalli HQ
+        </span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Text Column -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<div class="relative mb-space-sm select-none">
+<span class="block font-hero-h1 text-4xl sm:text-6xl lg:text-[72px] font-bold text-transparent [-webkit-text-stroke:2px_#7C3AED] uppercase leading-none tracking-tighter">
+              Your Ideas.
+            </span>
+<span class="block font-hero-h1 text-4xl sm:text-6xl lg:text-[72px] font-bold text-black uppercase leading-none tracking-tighter my-1">
+              Our Art.
+            </span>
+<span class="block font-hero-h1 text-4xl sm:text-6xl lg:text-[72px] font-bold text-accent-tattoo uppercase leading-none tracking-tighter">
+              Your Story.
+            </span>
+</div>
+<p class="font-body-default text-ink font-normal text-base sm:text-lg max-w-xl mb-space-lg leading-relaxed">
+            Every tattoo tells a story. At <strong class="font-semibold text-black">Impressive Tattoo Studioz</strong>, creativity meets artistic expression. Discover unique tattoo designs created to reflect your personality, heritage, and style in our sterile studio in Marandahalli.
+          </p>
+<!-- Brutalist CTAs -->
+<div class="flex flex-wrap items-center gap-space-sm w-full sm:w-auto">
+<a class="h-12 px-7 bg-accent-tattoo hover:bg-tertiary text-white font-heading-h3 text-sm font-semibold inline-flex items-center justify-center shadow-[4px_4px_0px_#0B0B0F] active:translate-x-0.5 active:translate-y-0.5 transition-all" href="#services">
+<span>Explore Tattoo Designs</span>
+<span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+</a>
+<a class="h-12 px-7 bg-white hover:bg-tint-tattoo text-black font-heading-h3 text-sm font-semibold inline-flex items-center justify-center shadow-[4px_4px_0px_#7C3AED] active:translate-x-0.5 active:translate-y-0.5 transition-all" href="https://wa.me/916374904387?text=Hi%20Vijay,%20I'd%20like%20to%20consult%20about%20a%20tattoo%20design" rel="noopener noreferrer" target="_blank">
+<span>Contact the Studio</span>
+<span class="material-symbols-outlined ml-2 text-base">chat</span>
+</a>
+</div>
+<!-- Monospace Metric Bar -->
+<div class="mt-space-lg pt-space-sm flex flex-wrap items-center gap-6 sm:gap-10">
+<div>
+<div class="font-heading-h2 text-2xl sm:text-3xl font-bold text-black leading-none">100%</div>
+<div class="font-label-code text-xs text-ink-soft uppercase tracking-wider mt-1">Sterile Safety Protocol</div>
+</div>
+<div>
+<div class="font-heading-h2 text-2xl sm:text-3xl font-bold text-accent-tattoo leading-none">Custom</div>
+<div class="font-label-code text-xs text-ink-soft uppercase tracking-wider mt-1">Artisan Drafts</div>
+</div>
+<div>
+<div class="font-heading-h2 text-2xl sm:text-3xl font-bold text-black leading-none">Skin-Safe</div>
+<div class="font-label-code text-xs text-ink-soft uppercase tracking-wider mt-1">Tested Organic Pigments</div>
+</div>
+</div>
+</div>
+<!-- Visual Hero Media with Hard Offset Frame -->
+<div class="lg:col-span-5 relative mt-space-md lg:mt-0">
+<div class="relative mx-auto max-w-md lg:max-w-none">
+<!-- Background brutalist offset shadow block -->
+<div class="absolute -bottom-4 -right-4 w-full h-full bg-accent-tattoo z-0"></div>
+<div class="absolute -top-3 -left-3 w-16 h-16 bg-black z-20 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl">draw</span>
+</div>
+<!-- Main Imagery Frame -->
+<div class="relative z-10 bg-white overflow-hidden shadow-[8px_8px_0px_#0B0B0F]">
+<img class="w-full h-80 sm:h-96 object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-500" data-alt="Close up dynamic shot of a professional tattoo artist working carefully in a spotless modern studio, precision tattoo machine humming, electric purple studio mood ambient light, dark ink gradients, sterile environment with gloves and sanitised metal surfaces, high contrast, documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-x6CmTibPG1p5L_Gfrv4MrrsK_vZte5Hclc1AIPKUv-JzLn0LukviUHvS0mAQuWllflC5eemr7US1sV8UGbj8TYEZGJqffgfjjMqwfXuUomABsS9kzXmGL-1Yzqsubv5WaUm_n-jGe-28SLU_RP8oUhC8Hy3RlaJwpIzU_ea2ncjfJ6uNx3xVdFPu6wVOa-kj9zC9o4uEIQ2ULtE44P2HDsdBQuKMPggHrgDR0P4">
+<div class="p-space-sm bg-black text-white flex items-center justify-between">
+<div>
+<span class="font-label-code text-label-code text-accent-tattoo uppercase tracking-widest block">Studio Flash #029</span>
+<span class="font-heading-h3 text-sm font-bold">Impressive Studio Sessions</span>
+</div>
+<span class="font-label-caps text-xs px-2 py-1 bg-white/10 uppercase">Live in Marandahalli</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 2: ABOUT OUR STUDIO (Zine / Paper Collage & Tape Strips)
+       ========================================================================= -->
+<section class="relative w-full bg-white py-space-xl md:py-space-section-desktop overflow-hidden">
+<!-- Graph paper background pattern using subtle gradients -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#0B0B0F_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Collage Illustration / Zine composition -->
+<div class="lg:col-span-5 relative">
+<!-- Graphic Tape strip effect -->
+<div class="absolute -top-4 left-1/4 w-32 h-8 bg-brand-yellow/80 rotate-[-5deg] z-20 shadow-sm flex items-center justify-center pointer-events-none">
+<span class="font-label-code text-[10px] tracking-widest text-black uppercase font-bold">ARTISAN MANIFESTO</span>
+</div>
+<div class="relative bg-tint-tattoo p-6 sm:p-8 shadow-[6px_6px_0px_#0B0B0F] rotate-[-1.5deg] hover:rotate-0 transition-transform duration-300">
+<!-- Hand-drawn line flourishes (SVG) -->
+<svg class="absolute -bottom-6 -left-6 w-24 h-24 text-accent-tattoo/40 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 100 100">
+<path d="M10,80 Q30,10 50,70 T90,20" stroke-linecap="round"></path>
+<circle cx="90" cy="20" fill="currentColor" r="3"></circle>
+</svg>
+<div class="bg-white p-6 shadow-sm mb-4">
+<div class="flex items-center justify-between pb-3 mb-3">
+<span class="font-label-caps text-xs text-accent-tattoo font-bold tracking-widest uppercase">ZINE ISSUE #03</span>
+<span class="font-label-code text-[11px] text-ink-soft">EST. MARANDAHALLI</span>
+</div>
+<p class="font-heading-h3 text-xl sm:text-2xl font-bold text-black uppercase tracking-tight leading-snug">
+                "Where human skin transforms into permanent authentic art."
+              </p>
+</div>
+<!-- Quick Snapshot Card -->
+<div class="relative overflow-hidden bg-black text-white p-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-accent-tattoo flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-xl">ink_pen</span>
+</div>
+<div>
+<h4 class="font-heading-h3 text-sm font-bold">100% Bespoke Drafting</h4>
+<p class="font-body-default text-xs text-gray-300">No recycled templates. Every piece is curated uniquely.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Story & Core Pillars -->
+<div class="lg:col-span-7 flex flex-col justify-center">
+<div class="inline-flex items-center gap-2 mb-space-xs">
+<span class="w-3 h-3 bg-accent-tattoo"></span>
+<span class="font-label-caps text-accent-tattoo uppercase tracking-widest text-xs font-bold">About Impressive Tattoo Studioz</span>
+</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 text-black font-bold uppercase tracking-tight mb-space-sm leading-tight">
+            Artistic Detail. Individual Vision. Pure Expression.
+          </h2>
+<p class="font-body-default text-ink text-base sm:text-lg mb-space-md leading-relaxed">
+            Impressive Tattoo Studioz is dedicated to creative tattoo artistry and personalized designs. We focus on bringing individual ideas to life through artistic detail, creativity and attention to every design. Every line is deliberate, sterile, and tailored exclusively to the wearer's anatomy and voice.
+          </p>
+<!-- 4 Feature Zine Blocks -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Block 1 -->
+<div class="p-space-sm bg-bg-soft hover:bg-tint-tattoo transition-colors">
+<div class="flex items-center gap-2 text-accent-tattoo mb-2">
+<span class="material-symbols-outlined text-xl">sanitizer</span>
+<h3 class="font-heading-h3 text-base font-bold text-black uppercase">100% Sterile Tools</h3>
+</div>
+<p class="font-body-default text-xs text-ink-soft leading-normal">Hospital-grade autoclave sterilization, single-use needle cartridges, and strict medical cleanliness.</p>
+</div>
+<!-- Block 2 -->
+<div class="p-space-sm bg-bg-soft hover:bg-tint-tattoo transition-colors">
+<div class="flex items-center gap-2 text-accent-tattoo mb-2">
+<span class="material-symbols-outlined text-xl">forum</span>
+<h3 class="font-heading-h3 text-base font-bold text-black uppercase">Custom Consultations</h3>
+</div>
+<p class="font-body-default text-xs text-ink-soft leading-normal">One-on-one deep discovery sessions to translate personal memories, symbols, and emotions into ink.</p>
+</div>
+<!-- Block 3 -->
+<div class="p-space-sm bg-bg-soft hover:bg-tint-tattoo transition-colors">
+<div class="flex items-center gap-2 text-accent-tattoo mb-2">
+<span class="material-symbols-outlined text-xl">palette</span>
+<h3 class="font-heading-h3 text-base font-bold text-black uppercase">Skin-Safe Organic Inks</h3>
+</div>
+<p class="font-body-default text-xs text-ink-soft leading-normal">Premium vegan and certified non-toxic organic pigment formulations tested for longevity and rich tone.</p>
+</div>
+<!-- Block 4 -->
+<div class="p-space-sm bg-bg-soft hover:bg-tint-tattoo transition-colors">
+<div class="flex items-center gap-2 text-accent-tattoo mb-2">
+<span class="material-symbols-outlined text-xl">health_and_safety</span>
+<h3 class="font-heading-h3 text-base font-bold text-black uppercase">Aftercare Guidance</h3>
+</div>
+<p class="font-body-default text-xs text-ink-soft leading-normal">Comprehensive post-session dressing kits, healing instructions, and check-in support for optimal retention.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 3: OUR SERVICES (Horizontal Bold Numbered Brutalist Panels)
+       ========================================================================= -->
+<section class="relative w-full bg-tint-tattoo py-space-xl md:py-space-section-desktop overflow-hidden" id="services">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg">
+<div>
+<span class="font-label-code text-label-code text-accent-tattoo uppercase tracking-widest block mb-1">
+            CATALOGUE // 04 PILLARS
+          </span>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 text-black font-bold uppercase tracking-tight">
+            Specialized Tattoo Services
+          </h2>
+</div>
+<p class="font-body-default text-ink text-sm sm:text-base max-w-md mt-2 md:mt-0">
+          Crafted with surgical precision and bespoke visual concepts for collectors across Tamil Nadu.
+        </p>
+</div>
+<!-- 4 High-Contrast Horizontal Numbered Panels -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<!-- Panel 01 -->
+<div class="group relative bg-white p-space-md shadow-[4px_4px_0px_#0B0B0F] hover:shadow-[6px_6px_0px_#7C3AED] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-hero-h1 text-5xl font-bold text-transparent [-webkit-text-stroke:2px_#7C3AED] group-hover:text-accent-tattoo transition-colors duration-200">
+                01
+              </span>
+<span class="material-symbols-outlined text-ink-soft group-hover:text-accent-tattoo transition-colors">brush</span>
+</div>
+<h3 class="font-heading-h3 text-xl font-bold text-black uppercase mb-space-xs tracking-tight">
+              Custom Tattoo Designs
+            </h3>
+<p class="font-body-default text-sm text-ink-soft leading-relaxed">
+              Personalized designs inspired by your ideas, personal narratives, cultural motifs, and aesthetic preferences. Tailored from initial pencil sketches to skin.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs font-label-code uppercase tracking-wider text-black">
+<span>Concept to Ink</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</div>
+</div>
+<!-- Panel 02 -->
+<div class="group relative bg-white p-space-md shadow-[4px_4px_0px_#0B0B0F] hover:shadow-[6px_6px_0px_#7C3AED] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-hero-h1 text-5xl font-bold text-transparent [-webkit-text-stroke:2px_#0B0B0F] group-hover:text-black transition-colors duration-200">
+                02
+              </span>
+<span class="material-symbols-outlined text-ink-soft group-hover:text-black transition-colors">tonality</span>
+</div>
+<h3 class="font-heading-h3 text-xl font-bold text-black uppercase mb-space-xs tracking-tight">
+              Black &amp; Grey Tattoos
+            </h3>
+<p class="font-body-default text-sm text-ink-soft leading-relaxed">
+              Artistic black and grey tattoo masterpieces with fine gradient washes, detailed realistic shading, hyper-contrast portraits, and dramatic depth.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs font-label-code uppercase tracking-wider text-black">
+<span>Smooth Shading</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</div>
+</div>
+<!-- Panel 03 -->
+<div class="group relative bg-white p-space-md shadow-[4px_4px_0px_#0B0B0F] hover:shadow-[6px_6px_0px_#7C3AED] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-hero-h1 text-5xl font-bold text-transparent [-webkit-text-stroke:2px_#7C3AED] group-hover:text-accent-tattoo transition-colors duration-200">
+                03
+              </span>
+<span class="material-symbols-outlined text-ink-soft group-hover:text-accent-tattoo transition-colors">palette</span>
+</div>
+<h3 class="font-heading-h3 text-xl font-bold text-black uppercase mb-space-xs tracking-tight">
+              Color Tattoos
+            </h3>
+<p class="font-body-default text-sm text-ink-soft leading-relaxed">
+              Vibrant, creative color-based tattoo artwork that stands out. High-saturation floral work, neotraditional colors, and watercolor accents that endure.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs font-label-code uppercase tracking-wider text-black">
+<span>Vivid Pigments</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</div>
+</div>
+<!-- Panel 04 -->
+<div class="group relative bg-white p-space-md shadow-[4px_4px_0px_#0B0B0F] hover:shadow-[6px_6px_0px_#7C3AED] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-hero-h1 text-5xl font-bold text-transparent [-webkit-text-stroke:2px_#0B0B0F] group-hover:text-black transition-colors duration-200">
+                04
+              </span>
+<span class="material-symbols-outlined text-ink-soft group-hover:text-black transition-colors">gesture</span>
+</div>
+<h3 class="font-heading-h3 text-xl font-bold text-black uppercase mb-space-xs tracking-tight">
+              Minimal &amp; Fine Line
+            </h3>
+<p class="font-body-default text-sm text-ink-soft leading-relaxed">
+              Simple, elegant, discreet, and meaningful geometric tattoo designs. Single-needle precision for microscopic typography, botanicals, and sacred geometries.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs font-label-code uppercase tracking-wider text-black">
+<span>Micro Needle Precision</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 4: MEET THE OWNER (Offset Purple Outline Frame Portrait)
+       ========================================================================= -->
+<section class="relative w-full bg-white py-space-xl md:py-space-section-desktop overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Offset Framed Portrait -->
+<div class="lg:col-span-5 relative order-2 lg:order-1 flex justify-center">
+<div class="relative w-full max-w-sm">
+<!-- Graphic Brutalist Offset Frame with Electric Purple Accent -->
+<div class="absolute -top-4 -left-4 w-full h-full bg-tint-tattoo shadow-[6px_6px_0px_#7C3AED] z-0"></div>
+<!-- Floating Monospace Stamp -->
+<div class="absolute -bottom-4 -right-4 z-20 bg-black text-white px-4 py-2 font-label-code text-xs uppercase tracking-widest shadow-md">
+              Lead Artist // Vijay
+            </div>
+<!-- The Portrait Canvas -->
+<div class="relative z-10 bg-white p-3 shadow-[4px_4px_0px_#0B0B0F]">
+<img class="w-full h-96 sm:h-[420px] object-cover grayscale contrast-125" data-alt="Editorial portrait photograph of Vijay, skilled tattoo artist and studio owner at Impressive Tattoo Studioz in Marandahalli, holding professional tattoo pen equipment, stylish confident gaze, industrial art studio interior, dark apron, purple neon ambient rim lighting, crisp sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGZeGeuOrXDLiNfopIEwJ839ff-r6291vmdopSYgxgh_qCKBpXeFQsAkuqPx-fR_BtiWsT4Nxspeu0EuW-roWCBcsnXtd231ZmstYdmwC7BC9ilq0KZOZCshxhccE10yXOOZPAJBPc-JG8lrpNbwKhGLDIVGmro-44Yg76og93SO7P_Il1otm_DZ8Giacz1vH9du3blBEKz9bHbNGl1H1-lpfxOiwM1YQYLHb9cCI">
+</div>
+</div>
+</div>
+<!-- Bio & Quote -->
+<div class="lg:col-span-7 order-1 lg:order-2 flex flex-col items-start">
+<div class="inline-flex items-center gap-2 mb-space-xs">
+<span class="w-2.5 h-2.5 bg-accent-tattoo"></span>
+<span class="font-label-caps text-ink-soft uppercase tracking-widest text-xs font-semibold">Artist Profile</span>
+</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-black uppercase tracking-tight leading-tight mb-2">
+            Vijay
+          </h2>
+<span class="font-label-code text-accent-tattoo text-sm font-semibold uppercase tracking-widest mb-space-md block">
+            Studio Owner &amp; Tattoo Artist
+          </span>
+<!-- Blockquote with brutalist left highlight bar -->
+<div class="bg-tint-tattoo p-space-md mb-space-md shadow-[4px_4px_0px_#0B0B0F]">
+<p class="font-heading-h3 text-lg sm:text-xl font-medium text-black italic leading-relaxed">
+              “Dedicated to creativity, artistic expression and personalized tattoo designs.”
+            </p>
+</div>
+<p class="font-body-default text-ink text-base sm:text-lg mb-space-md leading-relaxed">
+            With years of experience guiding collectors from their first modest piece to expansive full-sleeve compositions, Vijay blends classical artistic intuition with surgical hygiene standards. Every consultation begins with your story, ensuring your skin carries meaning that lasts a lifetime.
+          </p>
+<!-- Interactive Action Link -->
+<a class="h-12 px-6 bg-black hover:bg-accent-tattoo text-white font-heading-h3 text-sm font-semibold inline-flex items-center justify-center shadow-[4px_4px_0px_#7C3AED] active:translate-x-0.5 active:translate-y-0.5 transition-all" href="https://wa.me/916374904387?text=Hi%20Vijay,%20I'd%20like%20to%20book%20a%20consultation%20for%20a%20tattoo" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined mr-2 text-lg">calendar_month</span>
+<span>Book A Design Session With Vijay</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 5: STUDIO GALLERY (Tilted Masonry Grid)
+       ========================================================================= -->
+<section class="relative w-full bg-bg-soft py-space-xl md:py-space-section-desktop overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Title & Filter Tags -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg">
+<div>
+<span class="font-label-code text-label-code text-accent-tattoo uppercase tracking-widest block mb-1">
+            ARCHIVE // WORK SAMPLES
+          </span>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-black uppercase tracking-tight">
+            Studio Portfolio Gallery
+          </h2>
+</div>
+<div class="flex flex-wrap gap-2 mt-4 md:mt-0 font-label-code text-xs uppercase">
+<span class="px-3 py-1 bg-black text-white">Floral</span>
+<span class="px-3 py-1 bg-white text-black shadow-sm">Geometric</span>
+<span class="px-3 py-1 bg-white text-black shadow-sm">Realism</span>
+<span class="px-3 py-1 bg-white text-black shadow-sm">Script</span>
+</div>
+</div>
+<!-- Tilted Masonry Grid with 1-2 deg Rotations -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-2">
+<!-- Gallery Card 1: Floral (Rotated -1.5deg) -->
+<div class="group relative bg-white p-3 shadow-[4px_4px_0px_#0B0B0F] rotate-[-1.5deg] hover:rotate-0 hover:scale-[1.02] transition-all duration-300">
+<div class="relative overflow-hidden h-72">
+<img class="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-500" data-alt="Intricate black and grey botanical floral tattoo on human forearm featuring blooming peonies and delicate leaves with subtle dot-work shading, studio lighting, sharp focus on skin texture, high visual contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYsyNVg5nxKjPoxqLJtJBp5JDbX4H_wd75ipCg0anJVaLLt1Ux-xtjm93qnI5GlhYVAzw2ycgbM3PctFwQSQV-vvA9iIgjVd0Qcp4IrXeK9vnyg-R10RT8YAJf4Xr4ev8zFq3kwmBvGpwo1Aoc6AlAhKXzLlK8kHMkbABAn96YlXj4znxL1J39lPSmqJD6uR1XxFxLESUIQO2sVYdLsWpBH8LTo7RTIfwCbrkp_6k">
+<div class="absolute bottom-0 inset-x-0 bg-black/80 backdrop-blur-sm p-2.5 text-white flex justify-between items-center">
+<span class="font-heading-h3 text-xs font-semibold uppercase">Floral Peony</span>
+<span class="font-label-code text-[10px] text-accent-tattoo">DOTWORK</span>
+</div>
+</div>
+</div>
+<!-- Gallery Card 2: Geometric (Rotated +1.5deg) -->
+<div class="group relative bg-white p-3 shadow-[4px_4px_0px_#0B0B0F] rotate-[1.5deg] hover:rotate-0 hover:scale-[1.02] transition-all duration-300">
+<div class="relative overflow-hidden h-72">
+<img class="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-500" data-alt="Complex sacred geometry tattoo on shoulder and upper arm with mandala concentric patterns, crisp ultra-fine lines, deep black linework, flawless symmetry, clean skin tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCH-Ukk99cjtxkM0fSw0mW8yrW-6JBUpadqsyrld5BQLLhJhI77M_C9PNj8lCaF_DUxCrryrCSHSyba7qeuxlIXoJFd30VLRczV_0yBtUY8gc7DLMf8_c7YPZZUovlOWJDMX1Mi3nQn6YnqoW-JkEBNWeEylBPwgzm-_6ZXVginLgpnydGRUvTusS7QUfAq3MzG6VYm-6-wv78XRrOZQ7DptZCemukYCY4z7Mtneo">
+<div class="absolute bottom-0 inset-x-0 bg-black/80 backdrop-blur-sm p-2.5 text-white flex justify-between items-center">
+<span class="font-heading-h3 text-xs font-semibold uppercase">Mandala Geometry</span>
+<span class="font-label-code text-[10px] text-accent-tattoo">FINE-LINE</span>
+</div>
+</div>
+</div>
+<!-- Gallery Card 3: Realism (Rotated -1deg) -->
+<div class="group relative bg-white p-3 shadow-[4px_4px_0px_#0B0B0F] rotate-[-1deg] hover:rotate-0 hover:scale-[1.02] transition-all duration-300">
+<div class="relative overflow-hidden h-72">
+<img class="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-500" data-alt="Hyper-realistic animal lion portrait tattoo on bicep with intense expressive eyes, intricate fur textures rendered in soft black and grey gradients, masterful realism artwork." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHwHaFXqmlWDksoRHEi-N1b6b8i6w11Fl32A9sepP2HV1QfLqkMZih_GRf2hUVUwfFW5yQzTk9wW4B49MnM7V0xXZaTbIqLPx06crg75XW8EyOZF8viNTgw147l3Gp5EmlN--vTg9eqJMzwevgl2-aoU6mcTl5IMog1n3k7a_YQxxDl4CV3UiBcYtGHq9Irxn7wYgYClQqIRdIDRnvwZtS47BzAdFPNPJsLQ5eSz8">
+<div class="absolute bottom-0 inset-x-0 bg-black/80 backdrop-blur-sm p-2.5 text-white flex justify-between items-center">
+<span class="font-heading-h3 text-xs font-semibold uppercase">Realistic Portrait</span>
+<span class="font-label-code text-[10px] text-accent-tattoo">SHADING</span>
+</div>
+</div>
+</div>
+<!-- Gallery Card 4: Script & Minimal (Rotated +2deg) -->
+<div class="group relative bg-white p-3 shadow-[4px_4px_0px_#0B0B0F] rotate-[2deg] hover:rotate-0 hover:scale-[1.02] transition-all duration-300">
+<div class="relative overflow-hidden h-72">
+<img class="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-500" data-alt="Delicate custom calligraphy script tattoo along the inner wrist and collarbone, micro typographic precision, elegant razor-sharp strokes in pitch black pigment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_MJnozUASiUuAXWqSCtbi63N_hrBsvMciiuHaipNx_CMdMh-OimvsG-3BIMK6B3Ay94QSxpmEAA8nEFMWDjcLw8MoAMum5TRgGhjItBlgjZDZA4E0_eXtFhllIo4QWTux6sdOt7ridEvz8BuKOxFRoLuDqGg1xMrAQjSXo7Z2kNSovDEHELRSVOivQlivs7nOVrGGlSdiEpucc-_a0SjldWt0d_jarEyhugfNe5w">
+<div class="absolute bottom-0 inset-x-0 bg-black/80 backdrop-blur-sm p-2.5 text-white flex justify-between items-center">
+<span class="font-heading-h3 text-xs font-semibold uppercase">Custom Script</span>
+<span class="font-label-code text-[10px] text-accent-tattoo">MICRO-NEEDLE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Studio Walkthrough Sub-banner -->
+<div class="mt-space-lg p-space-sm bg-black text-white flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 bg-status-rec animate-ping"></span>
+<span class="font-label-code text-xs uppercase tracking-wider">Accepting New Custom Projects • Walk-Ins Welcome Based on Schedule</span>
+</div>
+<a class="text-accent-tattoo hover:underline font-label-code text-xs uppercase tracking-widest flex items-center gap-1" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank">
+<span>View 120+ Posts on Instagram</span>
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 6: CONNECT WITH US (Die-Cut Sticker CTA Badge)
+       ========================================================================= -->
+<section class="relative w-full bg-white py-space-xl md:py-space-section-desktop overflow-hidden">
+<!-- Diagonal background flourish -->
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop relative">
+<!-- Big Die-Cut Sticker Card Container -->
+<div class="relative bg-tint-tattoo p-6 sm:p-12 lg:p-16 shadow-[8px_8px_0px_#0B0B0F] overflow-hidden">
+<!-- Background giant stroke text stamp -->
+<div class="absolute -right-8 -bottom-10 pointer-events-none select-none font-hero-h1 text-[120px] sm:text-[180px] font-bold text-transparent [-webkit-text-stroke:2px_rgba(124,58,237,0.15)] leading-none uppercase">
+          INK
+        </div>
+<div class="relative z-10 max-w-2xl">
+<!-- Stamp Tag -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-black text-white font-label-code text-xs uppercase tracking-widest mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-accent-tattoo text-sm">alternate_email</span>
+<span>@impressive_tattoo_studioz</span>
+</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-black uppercase tracking-tight leading-tight mb-space-sm">
+            Have a tattoo idea? Connect with our studio to discuss your design.
+          </h2>
+<p class="font-body-default text-ink text-base sm:text-lg mb-space-lg leading-relaxed">
+            Send us your reference images, sketches, or abstract thoughts. Vijay will personally review your placement, skin tone, scale, and provide estimated session timings and honest artistic feedback.
+          </p>
+<!-- Action Buttons Group -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="h-12 px-8 bg-accent-tattoo hover:bg-tertiary text-white font-heading-h3 text-sm font-semibold inline-flex items-center justify-center shadow-[4px_4px_0px_#0B0B0F] active:translate-x-0.5 active:translate-y-0.5 transition-all" href="https://wa.me/916374904387?text=Hi%20Vijay,%20I'd%20like%20to%20discuss%20a%20tattoo%20idea" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined mr-2 text-lg">chat</span>
+<span>Start WhatsApp Consultation (+91 6374904387)</span>
+</a>
+<a class="h-12 px-6 bg-white hover:bg-black hover:text-white text-black font-heading-h3 text-sm font-semibold inline-flex items-center justify-center shadow-[4px_4px_0px_#0B0B0F] active:translate-x-0.5 active:translate-y-0.5 transition-all" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined mr-2 text-lg">photo_camera</span>
+<span>Follow on Instagram</span>
+</a>
+</div>
+<!-- Studio Physical Footnote -->
+<div class="mt-space-lg pt-space-sm flex items-center gap-2 text-ink-soft text-xs font-label-code uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm text-accent-tattoo">pin_drop</span>
+<span>Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><div class="fixed bottom-6 right-6 z-50 flex items-center group"><div class="mr-3 px-3 py-1.5 bg-black text-white text-xs font-medium rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-lg whitespace-nowrap">Chat with us</div><a aria-label="Chat on WhatsApp" class="w-[60px] h-[60px] rounded-full bg-whatsapp-green text-white flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all animate-pulse" href="https://wa.me/916374904387" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[32px]">chat</span></a></div><footer class="w-full bg-black text-white relative overflow-hidden mt-space-section-desktop"><div class="w-full h-8 bg-gradient-to-r from-brand-orange via-brand-yellow to-brand-orange relative"><div class="w-full h-full bg-black [clip-path:polygon(0_100%,100%_100%,100%_40%,0_0)]"></div></div><div class="absolute -bottom-10 right-4 pointer-events-none select-none opacity-5 font-hero-h1 text-[180px] font-bold text-transparent [-webkit-text-stroke:2px_#ffffff]">TN29</div><div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg relative z-10"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg pb-space-xl border-b border-white/10"><div><div class="mb-space-sm inline-flex p-2 bg-white rounded-xl shadow-md border border-border"><img alt="TN29 Computers Logo" class="h-20 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9VkmPtPXU3_AM6RAHOMnmspJYq5jBNZaSqt0XlQU8DIe0MC446qkBrQx_e5OFJcEFaOOnda_ZDgWM0viBC3h1QGEB7dvqQIwj9PGc2i3ImxdNthgg2wkdjkhjYMD6WgjwofnI-GlOSlJ1Z_Tfu1ZTcHsKUek01I3V0-xgk92if90hswpLInQflmM37eU_RHFknXmw3x1Q5IB_2CMTLpvso6OKbxNm0QHchiJ9ah9cHrvvx39-3D05"></div><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-status-rec animate-ping"></span><span class="font-label-code text-label-code uppercase tracking-wider text-ink-soft">Marandahalli Hub Online</span></div></div><div><ul class="space-y-2 text-sm font-body-default text-ink-soft"><li><a class="hover:text-brand-orange transition-colors" href="#">Home Showcase</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Camera &amp; Security Tech</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Impressive Tattoo Studioz</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Happy Frame Photography</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Contact &amp; Support</a></li></ul></div><div><p class="text-sm text-ink-soft font-body-default mb-2 leading-relaxed">Near Impressive Tattoo Studio,<br>Vellchandai Road, 4-Road,<br>Marandahalli, Tamil Nadu</p><div class="text-sm font-body-default text-ink-soft space-y-1 mt-space-xs"><div><span class="text-white font-medium">Phone:</span> <a class="hover:text-brand-orange transition-colors" href="tel:+916374904387">+91 6374904387</a></div><div><span class="text-white font-medium">Email:</span> <a class="hover:text-brand-orange transition-colors" href="mailto:tn29computers@gmail.com">tn29computers@gmail.com</a></div></div></div><div><div class="space-y-2.5"><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-brand-yellow transition-colors" href="https://instagram.com/mr_black__soul_" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span><span>@mr_black__soul_</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-tattoo transition-colors" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">draw</span><span>@impressive_tattoo_studioz</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-frames transition-colors" href="https://instagram.com/happy_frame_photography" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">filter_frames</span><span>@happy_frame_photography</span></a></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-xs text-xs text-ink-soft font-body-default"><div>© 2025 TN29 Computers. All rights reserved. Marandahalli, TN.</div><div class="flex items-center gap-space-sm"><span class="hover:text-white cursor-pointer transition-colors">Privacy Policy</span><span class="hover:text-white cursor-pointer transition-colors">Terms of Service</span><span class="hover:text-white cursor-pointer transition-colors">Security Warranty</span></div></div></div></footer>
+
+</body></html>

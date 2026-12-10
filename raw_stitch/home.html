@@ -1,0 +1,452 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Playfair+Display:wght@600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#410093", "border": "#E5E7EB", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary-fixed": "#eaddff", "on-error-container": "#93000a", "primary": "#9d4300", "tertiary-fixed-dim": "#d2bbff", "secondary": "#0051d5", "brand-yellow": "#FBBF24", "accent-frames": "#CA8A04", "tint-frames": "#FEF9E7", "black": "#0B0B0F", "surface-tint": "#9d4300", "primary-container": "#f97316", "on-secondary": "#ffffff", "background": "#f9f9ff", "on-tertiary": "#ffffff", "status-rec": "#EF4444", "primary-fixed": "#ffdbca", "on-primary": "#ffffff", "secondary-container": "#316bf3", "on-tertiary-fixed-variant": "#5a00c6", "error-container": "#ffdad6", "on-surface-variant": "#584237", "tertiary-container": "#ac84ff", "ink-soft": "#6B7280", "bg-soft": "#F7F7FB", "on-primary-fixed": "#341100", "on-primary-container": "#582200", "surface-dim": "#d3daef", "brand-orange": "#F97316", "inverse-surface": "#293040", "on-background": "#141b2b", "surface-bright": "#f9f9ff", "surface-container-high": "#e1e8fd", "on-tertiary-fixed": "#25005a", "primary-fixed-dim": "#ffb690", "surface-container": "#e9edff", "surface": "#FFFFFF", "inverse-primary": "#ffb690", "error": "#ba1a1a", "surface-variant": "#dce2f7", "ink": "#111827", "on-secondary-fixed": "#00174b", "inverse-on-surface": "#edf0ff", "whatsapp-green": "#25D366", "surface-container-low": "#f1f3ff", "tint-camera": "EFF6FF", "secondary-fixed": "#dbe1ff", "tint-tattoo": "#F5F3FF", "secondary-fixed-dim": "#b4c5ff", "bg-cream": "#FBF6EC", "accent-camera": "#2563EB", "on-primary-fixed-variant": "#783200", "tertiary": "#732ee4", "on-surface": "#141b2b", "on-secondary-container": "#fefcff", "outline": "#8c7164", "lens-blue": "#2563EB", "surface-container-highest": "#dce2f7", "accent-tattoo": "#7C3AED", "bg": "#FFFFFF", "outline-variant": "#e0c0b1", "on-secondary-fixed-variant": "#003ea8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "1rem", "space-md": "1.5rem", "margin-tablet": "2rem", "space-xl": "3rem", "space-section-mobile": "3.5rem", "space-section-desktop": "6rem", "space-lg": "2rem", "margin": "1rem", "gutter-desktop": "2rem", "gutter": "1rem", "space-xs": "0.5rem", "space-2xl": "4rem", "margin-desktop": "4rem" }, "fontFamily": { "hero-h1-mobile": [ "Space Grotesk" ], "body-medium-mobile": [ "Inter" ], "display-editorial": [ "Playfair Display" ], "heading-h2": [ "Space Grotesk" ], "label-caps": [ "Space Grotesk" ], "body-medium": [ "Inter" ], "heading-h2-mobile": [ "Space Grotesk" ], "heading-h3-mobile": [ "Space Grotesk" ], "hero-h1": [ "Space Grotesk" ], "label-code": [ "JetBrains Mono" ], "heading-h3": [ "Space Grotesk" ], "body-default": [ "Inter" ], "body-default-mobile": [ "Inter" ] }, "fontSize": { "hero-h1-mobile": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-medium-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "500" } ], "display-editorial": [ "32px", { "lineHeight": "42px", "letterSpacing": "0em", "fontWeight": "600" } ], "heading-h2": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-caps": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" } ], "body-medium": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "500" } ], "heading-h2-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "heading-h3-mobile": [ "22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "hero-h1": [ "72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "label-code": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "500" } ], "heading-h3": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-default": [ "17px", { "lineHeight": "27px", "letterSpacing": "0em", "fontWeight": "400" } ], "body-default-mobile": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-bg-soft text-on-surface font-body-default antialiased selection:bg-brand-orange selection:text-surface"><header class="fixed top-0 left-0 right-0 z-50 px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xs"><div class="h-20 max-w-[1200px] mx-auto rounded-full bg-surface/70 backdrop-blur-xl border border-border shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05),0_8px_10px_-6px_rgba(0,0,0,0.03)] px-space-sm sm:px-space-md flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs sm:gap-space-sm"><div class="bg-white rounded-2xl p-1.5 flex items-center justify-center shrink-0 shadow-md border border-border"><img alt="TN29 Computers Brand Logo" class="h-12 w-auto object-contain rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1vL0RAuwnPcIRqJ3NoLAWA65VYl8IJkjuyKaKQs0wL-eCLVzK48s7HcfaK8RlUZOivL5YeMEc_xNa9_VZv1zphAQZWxiy5VPE7i1-GIkfWfMvbdG3hIBYq-WLPioslVMqT3-ieFbYsRCMerneMhgw782rkGASoo93I2olPgv4B5Hp330J2qCsgXJlcXFzvYZvrqQP6DJnAXATtBlspC6GJXs0eR9L5Yxmd0eWN_-nFT9uJUjaSUvG"></div><div class="flex flex-col"><span class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold tracking-tight text-black leading-none">TN29<span class="text-brand-orange">.</span></span><span class="font-label-caps text-label-caps text-ink-soft hidden sm:inline uppercase tracking-widest">Computers Hub</span></div></div><nav class="hidden md:flex items-center gap-1.5 lg:gap-2 px-space-xs py-1 rounded-full bg-surface-container-low/70" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-full"><a aria-current="page" class="px-3.5 py-1.5 transition-all bg-primary-container text-on-primary font-semibold rounded-full" data-path="home" href="#">Home</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="camera-business" href="#">TN29 Computers</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="tattoo-studio" href="#">Tattoo Studio</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="photo-frames" href="#">Photo Frames</a><a class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-body-medium text-sm transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-xs sm:gap-space-sm"><a class="h-12 px-5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-yellow text-ink font-heading-h3 text-sm font-semibold flex items-center justify-center shadow-[0_10px_20px_-5px_rgba(249,115,22,0.3)] hover:scale-105 active:scale-95 transition-all animate-pulse" href="tel:+916374904387">Call Now</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-bg-soft min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO (Aurora Gradient Style) -->
+<section class="relative w-full overflow-hidden bg-bg py-space-xl sm:py-space-2xl lg:py-space-section-desktop">
+<!-- Moving Aurora Gradient Blobs (CSS animation loop) -->
+<div class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+<div class="absolute -top-[20%] left-1/4 h-[420px] w-[420px] rounded-full bg-brand-orange/20 blur-[110px] animate-[pulse_8s_ease-in-out_infinite]"></div>
+<div class="absolute top-[10%] right-[12%] h-[380px] w-[380px] rounded-full bg-brand-yellow/25 blur-[120px] animate-[pulse_10s_ease-in-out_2s_infinite]"></div>
+<div class="absolute bottom-0 left-[10%] h-[340px] w-[340px] rounded-full bg-lens-blue/15 blur-[100px] animate-[pulse_9s_ease-in-out_1s_infinite]"></div>
+<div class="absolute -bottom-[15%] right-1/3 h-[300px] w-[300px] rounded-full bg-accent-tattoo/10 blur-[90px]"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col items-center text-center">
+<!-- Sub-brand Tag pill -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-low shadow-sm mb-space-md">
+<span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant font-semibold">TN29 Computers • Marandahalli Hub</span>
+</div>
+<!-- Headline with Mask Reveal Rhythm -->
+<h1 class="font-hero-h1 text-hero-h1-mobile sm:text-heading-h2 lg:text-hero-h1 font-bold text-ink max-w-4xl tracking-tight leading-[1.08] mb-space-md">
+<span class="inline-block transform hover:-translate-y-1 transition-transform duration-300">Technology</span>
+<span class="text-brand-orange mx-1 sm:mx-2">•</span>
+<span class="inline-block transform hover:-translate-y-1 transition-transform duration-300">Creativity</span>
+<span class="text-brand-yellow mx-1 sm:mx-2">•</span>
+<span class="inline-block transform hover:-translate-y-1 transition-transform duration-300">Memories</span>
+</h1>
+<!-- Subtext -->
+<p class="font-body-medium text-body-medium-mobile sm:text-body-medium text-ink-soft max-w-2xl mb-space-lg">
+          One destination for CCTV camera solutions, tattoo artistry and beautiful photo frames.
+        </p>
+<!-- CTA Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-space-sm w-full sm:w-auto mb-space-xl">
+<a class="w-full sm:w-auto h-12 px-8 rounded-xl bg-gradient-to-r from-brand-orange to-brand-yellow text-ink font-heading-h3 text-sm font-semibold flex items-center justify-center shadow-lg shadow-brand-orange/20 hover:-translate-y-0.5 active:scale-95 transition-all" href="#businesses-hub">
+<span>Explore Our Services</span>
+<span class="material-symbols-outlined ml-2 text-[18px]">arrow_downward</span>
+</a>
+<a class="w-full sm:w-auto h-12 px-8 rounded-xl bg-surface text-ink font-heading-h3 text-sm font-semibold flex items-center justify-center shadow-sm hover:shadow-md hover:-translate-y-0.5 active:scale-95 transition-all" href="#contact-section">
+<span>Contact Us</span>
+<span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Interactive Stats Counter Chips -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm sm:gap-space-md w-full max-w-3xl">
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-space-sm sm:p-space-md shadow-sm flex items-center justify-center gap-3.5 hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-xl bg-lens-blue/10 flex items-center justify-center shrink-0 text-lens-blue">
+<span class="material-symbols-outlined text-[22px]">domain</span>
+</div>
+<div class="text-left">
+<div class="font-heading-h2 text-heading-h3 sm:text-heading-h3 font-bold text-ink leading-none">3</div>
+<div class="font-label-caps text-label-caps text-ink-soft tracking-wider mt-0.5">Business Pages</div>
+</div>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-space-sm sm:p-space-md shadow-sm flex items-center justify-center gap-3.5 hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-xl bg-accent-tattoo/10 flex items-center justify-center shrink-0 text-accent-tattoo">
+<span class="material-symbols-outlined text-[22px]">groups</span>
+</div>
+<div class="text-left">
+<div class="font-heading-h2 text-heading-h3 sm:text-heading-h3 font-bold text-ink leading-none">4</div>
+<div class="font-label-caps text-label-caps text-ink-soft tracking-wider mt-0.5">Team Members</div>
+</div>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-space-sm sm:p-space-md shadow-sm flex items-center justify-center gap-3.5 hover:shadow-md transition-shadow">
+<div class="w-10 h-10 rounded-xl bg-accent-frames/10 flex items-center justify-center shrink-0 text-accent-frames">
+<span class="material-symbols-outlined text-[22px]">badge</span>
+</div>
+<div class="text-left">
+<div class="font-heading-h2 text-heading-h3 sm:text-heading-h3 font-bold text-ink leading-none">3</div>
+<div class="font-label-caps text-label-caps text-ink-soft tracking-wider mt-0.5">Business Owners</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: THREE BUSINESSES HUB (Claymorphism Tactile Style) -->
+<section class="w-full bg-bg-soft py-space-xl sm:py-space-2xl lg:py-space-section-desktop" id="businesses-hub">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Title & Sub -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-4">
+<div>
+<div class="font-label-caps text-label-caps text-brand-orange uppercase tracking-widest font-semibold mb-2">Our Specialized Portals</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight">Three Studios. Singular Dedication.</h2>
+</div>
+<p class="font-body-default text-ink-soft max-w-md">Discover our distinct ventures engineered for surveillance integrity, bold body art, and museum-grade picture framing.</p>
+</div>
+<!-- Claymorphic Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md lg:gap-space-lg">
+<!-- CARD 1: CAMERA BUSINESS (Blue Tint Clay) -->
+<div class="group relative rounded-[28px] bg-gradient-to-b from-[#F0F6FF] to-[#E5EDFC] p-space-md lg:p-space-lg shadow-[0_20px_35px_-10px_rgba(37,99,235,0.12),inset_0_2px_4px_rgba(255,255,255,0.9),inset_0_-2px_6px_rgba(37,99,235,0.08)] hover:-translate-y-2 hover:shadow-[0_25px_45px_-8px_rgba(37,99,235,0.22),inset_0_2px_4px_rgba(255,255,255,1)] transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<!-- Chunky Clay Icon Badge -->
+<div class="w-14 h-14 rounded-2xl bg-white text-lens-blue flex items-center justify-center shadow-[0_8px_16px_rgba(37,99,235,0.15),inset_0_2px_2px_#fff] group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[30px]">videocam</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-white/80 text-lens-blue font-label-code text-label-code uppercase font-semibold shadow-xs">CCTV Tech</span>
+</div>
+<div class="h-44 rounded-2xl overflow-hidden mb-space-md shadow-inner bg-surface">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High quality modern CCTV surveillance dome cameras, digital video recorder equipment and security monitoring screens installed in a bright technology showroom in Marandahalli Tamil Nadu" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkPAcYIKs6EtN1ZrR7b_UizQWaz6DqH4ko0tF_2EGXqLFwla8iFaZ8GnYSxAJzhCfHj0j7ZrO6_26EnLQpdiUAKiGw1RzB_giAteHlwm_p5JXmAxVyi1FRa1WfogHHTEiD9F19EWegZZ0y0iDc2-_2rRDbmpTDQF4LY3c0YXl82rnq209vYXvab_PXbEZ9J1zawWHRBj_iPMRdsivfuo5msWMIUdXJkoSS8xW1lSo">
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">TN29 Computers</h3>
+<p class="font-body-default text-sm text-ink-soft mb-space-md">Complete CCTV security systems, expert high-definition camera installation, maintenance &amp; DVR accessories for total peace of mind.</p>
+<div class="space-y-1.5 mb-space-md text-xs font-body-medium text-ink-soft">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-lens-blue"></span>
+<span>HD Surveillance &amp; Wireless Cameras</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-lens-blue"></span>
+<span>Rapid On-Site Installation &amp; AMC</span>
+</div>
+</div>
+</div>
+<a class="w-full h-12 rounded-xl bg-lens-blue text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:brightness-110 active:scale-95 transition-all" data-path="camera-business" href="#">
+<span>Explore Security Tech</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- CARD 2: IMPRESSIVE TATTOO STUDIOZ (Purple Tint Clay) -->
+<div class="group relative rounded-[28px] bg-gradient-to-b from-[#F7F2FF] to-[#ECE3FF] p-space-md lg:p-space-lg shadow-[0_20px_35px_-10px_rgba(124,58,237,0.12),inset_0_2px_4px_rgba(255,255,255,0.9),inset_0_-2px_6px_rgba(124,58,237,0.08)] hover:-translate-y-2 hover:shadow-[0_25px_45px_-8px_rgba(124,58,237,0.22),inset_0_2px_4px_rgba(255,255,255,1)] transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<!-- Chunky Clay Icon Badge -->
+<div class="w-14 h-14 rounded-2xl bg-white text-accent-tattoo flex items-center justify-center shadow-[0_8px_16px_rgba(124,58,237,0.15),inset_0_2px_2px_#fff] group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[30px]">draw</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-white/80 text-accent-tattoo font-label-code text-label-code uppercase font-semibold shadow-xs">Ink Craft</span>
+</div>
+<div class="h-44 rounded-2xl overflow-hidden mb-space-md shadow-inner bg-surface">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artistic tattoo parlor setup with sterile rotary machines, fine needle cartridges, deep black ink bottles and custom flash sketchbooks on a pristine workspace in Marandahalli" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb3rghsV_TON-R_tZdIczLfmbnSnZ2zKmiI5pJ99U9nCzZ0apsaWKEvdWoYwgKK9AEhd8DYvZ1LUiEXLuOx2sJReEpt7GE6bociZaC7BdBbAOEu0qk5K-s500EYuwzkU_P6jOJWeLSwQ2eZpZVyVumv8hwfotL0zuhCVInUi8mexZlXRuIeVp9fym2jPFNB-FUidNdCqg3pfG122FN1RcEAlDI-FB2r5AEBqV00Sg">
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Impressive Tattoo Studioz</h3>
+<p class="font-body-default text-sm text-ink-soft mb-space-md">Expressive body artistry, bespoke custom designs, fine-line ink, and hygienic tattooing guided by visionary creative director Vijay.</p>
+<div class="space-y-1.5 mb-space-md text-xs font-body-medium text-ink-soft">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-tattoo"></span>
+<span>Custom Black &amp; Grey Shading</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-tattoo"></span>
+<span>Hygienic Single-Use Needle Standards</span>
+</div>
+</div>
+</div>
+<a class="w-full h-12 rounded-xl bg-accent-tattoo text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:brightness-110 active:scale-95 transition-all" data-path="tattoo-studio" href="#">
+<span>Explore Tattoo Art</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- CARD 3: HAPPY FRAME PHOTOGRAPHY (Gold Tint Clay) -->
+<div class="group relative rounded-[28px] bg-gradient-to-b from-[#FFFDF0] to-[#FDF5DC] p-space-md lg:p-space-lg shadow-[0_20px_35px_-10px_rgba(202,138,4,0.12),inset_0_2px_4px_rgba(255,255,255,0.9),inset_0_-2px_6px_rgba(202,138,4,0.08)] hover:-translate-y-2 hover:shadow-[0_25px_45px_-8px_rgba(202,138,4,0.22),inset_0_2px_4px_rgba(255,255,255,1)] transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<!-- Chunky Clay Icon Badge -->
+<div class="w-14 h-14 rounded-2xl bg-white text-accent-frames flex items-center justify-center shadow-[0_8px_16px_rgba(202,138,4,0.15),inset_0_2px_2px_#fff] group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[30px]">filter_frames</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-white/80 text-accent-frames font-label-code text-label-code uppercase font-semibold shadow-xs">Archival Framing</span>
+</div>
+<div class="h-44 rounded-2xl overflow-hidden mb-space-md shadow-inner bg-surface">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sophisticated gallery wall displaying handcrafted oak, golden gilded and modern minimalist black collage photo frames with portrait photographs bathed in soft warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa78KOK10qU_6KBHwEx0tZPFZwb2AzqF62BjqvUbsYC62lnCXNOhDz6DRo3CROzHhqu3RKPUXZGzRe-XnMCM49L5-5_NbEwc7AJ92Bs9kZVhfLPJU6v87KiVHKFF_6zDHcs5FLvpoLJsg-0OMeOSpuRZPOEya1KO2q-TDg2OxHiT7v5HrMU5rWjuWXmJwVUEvZ78FNJuhpccTfPJRNbGCwc5vFnDkSMJYOoCCUDAc">
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Happy Frame Photography</h3>
+<p class="font-body-default text-sm text-ink-soft mb-space-md">Turning fleeting memories into timeless treasures with customized wall frames, premium portrait printing, and gallery collages.</p>
+<div class="space-y-1.5 mb-space-md text-xs font-body-medium text-ink-soft">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-frames"></span>
+<span>Custom Collage &amp; Acrylic Framing</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-accent-frames"></span>
+<span>Anti-Glare Glass &amp; Archival Mattes</span>
+</div>
+</div>
+</div>
+<a class="w-full h-12 rounded-xl bg-accent-frames text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:brightness-110 active:scale-95 transition-all" data-path="photo-frames" href="#">
+<span>Explore Frames</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: ABOUT TN29 COMPUTERS (Editorial Split Style) -->
+<section class="w-full bg-bg py-space-xl sm:py-space-2xl lg:py-space-section-desktop relative overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-center">
+<!-- Left Editorial Meta & Oversized Pull Marker -->
+<div class="lg:col-span-5 flex flex-col justify-between">
+<div class="flex items-center gap-3 mb-space-sm">
+<span class="font-label-code text-label-code text-brand-orange uppercase font-semibold">01 / ARCHITECTURE</span>
+<span class="h-0.5 w-12 bg-surface-container-high"></span>
+</div>
+<div class="relative py-space-md">
+<!-- Large Editorial Pull Mark 3 • 1 -->
+<div class="font-hero-h1 text-[96px] sm:text-[140px] font-bold tracking-tighter text-surface-container leading-none select-none -z-0 -ml-2">
+              3 • 1
+            </div>
+<div class="relative z-10 -mt-10 sm:-mt-14">
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight mb-space-xs">
+                Three Businesses.<br>One Vision.
+              </h2>
+<div class="font-label-caps text-label-caps text-ink-soft uppercase tracking-widest">
+                Marandahalli Community Center • Dharmapuri Region
+              </div>
+</div>
+</div>
+<div class="mt-space-md pt-space-md border-t border-border flex items-center gap-6">
+<div>
+<div class="font-heading-h3 text-heading-h3 font-bold text-brand-orange">100%</div>
+<div class="font-body-default text-xs text-ink-soft">Satisfaction Aim</div>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div>
+<div class="font-heading-h3 text-heading-h3 font-bold text-lens-blue">24/7</div>
+<div class="font-body-default text-xs text-ink-soft">CCTV Assistance</div>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div>
+<div class="font-heading-h3 text-heading-h3 font-bold text-accent-tattoo">Infinite</div>
+<div class="font-body-default text-xs text-ink-soft">Artistic Ideas</div>
+</div>
+</div>
+</div>
+<!-- Right Editorial Text Flow & Visual Card -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="bg-bg-soft rounded-3xl p-space-md sm:p-space-lg shadow-sm">
+<p class="font-body-default text-base sm:text-lg text-ink leading-relaxed mb-space-md">
+<span class="font-semibold text-brand-orange">TN29 Computers</span> brings together technology, creativity and memories under one roof. Whether you are looking for CCTV security solutions, creative tattoo designs or beautiful photo frames, we aim to provide quality products and services with customer satisfaction at the heart of everything we do.
+            </p>
+<p class="font-body-default text-sm text-ink-soft leading-relaxed">
+              Rooted near Impressive Tattoo Studio on Vellchandai Road in Marandahalli, we are dedicated to our local community with professional-grade electronic solutions, hygienic art standards, and personalized framing precision.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm sm:gap-space-md">
+<div class="bg-tint-camera/50 rounded-2xl p-space-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-lens-blue text-[24px]">verified</span>
+<div>
+<div class="font-heading-h3 text-sm font-semibold text-ink">Tested Technology</div>
+<div class="font-body-default text-xs text-ink-soft">High-grade security hardware</div>
+</div>
+</div>
+<div class="bg-tint-frames/60 rounded-2xl p-space-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-accent-frames text-[24px]">workspace_premium</span>
+<div>
+<div class="font-heading-h3 text-sm font-semibold text-ink">Artisanal Craft</div>
+<div class="font-body-default text-xs text-ink-soft">Enduring framed memories</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: WHY CHOOSE US (Bento Grid Style) -->
+<section class="w-full bg-bg-soft py-space-xl sm:py-space-2xl lg:py-space-section-desktop">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<div class="font-label-caps text-label-caps text-brand-orange uppercase tracking-widest font-semibold mb-2">Our Operational Pillars</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight mb-space-xs">Why Choose TN29 Hub</h2>
+<p class="font-body-default text-ink-soft text-sm sm:text-base">A synthesis of technical competence, artistic passion, and relentless local customer devotion in Marandahalli.</p>
+</div>
+<!-- Bento Grid (Asymmetric) -->
+<div class="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12 gap-space-sm sm:gap-space-md">
+<!-- Tile 1: Multiple services under one roof (Wide Span) -->
+<div class="md:col-span-6 lg:col-span-7 bg-surface rounded-3xl p-space-md sm:p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="w-12 h-12 rounded-2xl bg-tint-camera text-lens-blue flex items-center justify-center group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-[26px]">hub</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft uppercase tracking-wider">PILLAR 01</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Multiple Services Under One Roof</h3>
+<p class="font-body-default text-ink-soft text-sm sm:text-base max-w-md">No need to coordinate across disjointed vendors. Handle commercial CCTV installations, personalized tattoo appointments, and family framing orders at one accessible location.</p>
+</div>
+<div class="mt-space-md flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-xs font-medium text-ink">CCTV Surveillance</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-xs font-medium text-ink">Custom Ink</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-xs font-medium text-ink">Photo Frames</span>
+</div>
+</div>
+<!-- Tile 2: Dedicated business owners and team -->
+<div class="md:col-span-6 lg:col-span-5 bg-surface rounded-3xl p-space-md sm:p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="w-12 h-12 rounded-2xl bg-tint-tattoo text-accent-tattoo flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[26px]">shield_person</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft uppercase tracking-wider">PILLAR 02</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Dedicated Owners &amp; Expert Team</h3>
+<p class="font-body-default text-ink-soft text-sm">Led by Barath M and Vijay with experienced on-ground installation specialists (Praveen, Sivanasan, Thilak, Rishi) delivering true care.</p>
+</div>
+<div class="mt-space-md flex items-center gap-2 pt-space-xs text-xs font-body-medium text-accent-tattoo">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>4 Specialized Technicians on Call</span>
+</div>
+</div>
+<!-- Tile 3: Quality-focused products and services -->
+<div class="md:col-span-6 lg:col-span-4 bg-surface rounded-3xl p-space-md sm:p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="w-12 h-12 rounded-2xl bg-tint-frames text-accent-frames flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[26px]">high_quality</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft uppercase tracking-wider">PILLAR 03</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Quality-Focused Hardware &amp; Art</h3>
+<p class="font-body-default text-ink-soft text-sm">High definition CCTV sensors, sterile surgical tattooing equipment, and solid timber framing stocks with rich archival preservation.</p>
+</div>
+<div class="mt-space-md h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-accent-frames w-11/12 rounded-full"></div>
+</div>
+</div>
+<!-- Tile 4: Customer-friendly support -->
+<div class="md:col-span-6 lg:col-span-4 bg-surface rounded-3xl p-space-md sm:p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary-fixed/40 text-brand-orange flex items-center justify-center group-hover:-translate-y-1 transition-transform">
+<span class="material-symbols-outlined text-[26px]">support_agent</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft uppercase tracking-wider">PILLAR 04</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Customer-Friendly Support</h3>
+<p class="font-body-default text-ink-soft text-sm">Fast turnaround times and direct mobile support across Marandahalli and neighbouring towns with transparent pricing.</p>
+</div>
+<div class="mt-space-md flex items-center gap-2 text-xs font-body-medium text-brand-orange">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>Direct WhatsApp &amp; Telephonic Access</span>
+</div>
+</div>
+<!-- Tile 5: Creative and personalized solutions -->
+<div class="md:col-span-12 lg:col-span-4 bg-surface rounded-3xl p-space-md sm:p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="w-12 h-12 rounded-2xl bg-tint-tattoo text-accent-tattoo flex items-center justify-center group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-[26px]">palette</span>
+</div>
+<span class="font-label-code text-label-code text-ink-soft uppercase tracking-wider">PILLAR 05</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-2">Creative &amp; Bespoke Tailoring</h3>
+<p class="font-body-default text-ink-soft text-sm">No cookie-cutter templates. Freehand custom tattoo designs alongside bespoke multi-portrait photo collages crafted to your story.</p>
+</div>
+<div class="mt-space-md flex items-center gap-2 text-xs font-body-medium text-ink-soft">
+<span class="material-symbols-outlined text-[16px] text-accent-tattoo">brush</span>
+<span>Handmade mockups before execution</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: CONTACT & LOCATION (Split Map + Floating Overlapping Card Style) -->
+<section class="w-full bg-bg py-space-xl sm:py-space-2xl lg:py-space-section-desktop relative" id="contact-section">
+<div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col mb-space-lg">
+<div class="font-label-caps text-label-caps text-brand-orange uppercase tracking-widest font-semibold mb-2">Connect Directly</div>
+<h2 class="font-heading-h2 text-heading-h2-mobile sm:text-heading-h2 font-bold text-ink tracking-tight">Visit Our Marandahalli Studio Hub</h2>
+</div>
+<!-- Split Map Container with Floating Card Overlap -->
+<div class="relative w-full rounded-3xl overflow-hidden shadow-lg bg-surface min-h-[580px] flex flex-col lg:flex-row">
+<!-- Interactive Map Preview Element -->
+<div class="w-full lg:w-2/3 h-[320px] lg:h-auto relative bg-surface-container-high overflow-hidden" data-location="Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli, Tamil Nadu">
+<!-- Stylized map background visual representation -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Satellite and road architectural map rendering of Vellchandai Road, 4-Road intersection in Marandahalli Tamil Nadu, with clean roads, gentle teal landscape and pinpoint navigation markers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALhUWb0oe0XQmBM7U_WI1btL-1go6LZXa76PEoGFpzE0fZBID9iALnglyEWD0K6jUHbJeqxJj8oGnZ2D9aEd--TM_dZPFGgI4CnM4gN2EzXXP_39WhCnC05c5GhDNwUJ2ruoCvXGo0AjqQOG24F_Mxhku_Q80ztkhH_Xi8wbaNI0eUFbSsmknhanPcM8JSX2G_NiFbpxzMlUQVLg6951YirFpRl4165a3SzoDdAmY')">
+</div>
+<!-- Map Overlay Details -->
+<div class="absolute top-4 left-4 z-10 bg-white/90 backdrop-blur-md px-4 py-2 rounded-xl shadow-sm flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-status-rec animate-ping"></span>
+<span class="font-label-code text-label-code uppercase text-ink font-semibold">TN29 Physical Coordinates</span>
+</div>
+<!-- Pulsing Pin Marker -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 flex flex-col items-center">
+<div class="px-3 py-1 rounded-full bg-black text-white text-xs font-semibold shadow-xl mb-1 whitespace-nowrap">
+              TN29 Computers Hub
+            </div>
+<div class="w-10 h-10 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-2xl animate-bounce">
+<span class="material-symbols-outlined text-[24px]">location_on</span>
+</div>
+</div>
+</div>
+<!-- Overlapping Elevated White Contact Card -->
+<div class="w-full lg:w-1/3 bg-surface p-space-md sm:p-space-lg flex flex-col justify-between z-20 shadow-xl lg:-ml-12 lg:my-8 lg:mr-8 lg:rounded-2xl border-t lg:border-t-0 border-border">
+<div>
+<div class="flex items-center gap-2 mb-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-whatsapp-green"></div>
+<span class="font-label-caps text-label-caps uppercase text-ink-soft tracking-wider font-semibold">Hub Open • Walk-ins Welcome</span>
+</div>
+<h3 class="font-heading-h3 text-heading-h3-mobile sm:text-heading-h3 font-bold text-ink mb-space-xs">TN29 Computers</h3>
+<p class="font-body-default text-xs sm:text-sm text-ink-soft mb-space-md">Your premier destination for CCTV solutions, tattoo artistry and fine photo frames.</p>
+<!-- Location Telemetry -->
+<div class="space-y-4 mb-space-md">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-brand-orange text-[20px] shrink-0 mt-0.5">pin_drop</span>
+<div class="text-xs sm:text-sm font-body-default text-ink">
+                  Near Impressive Tattoo Studio,<br>Vellchandai Road, 4-Road,<br>Marandahalli, Tamil Nadu
+                </div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-lens-blue text-[20px] shrink-0">call</span>
+<a class="text-xs sm:text-sm font-body-medium text-ink hover:text-brand-orange transition-colors" href="tel:+916374904387">
+                  +91 6374904387
+                </a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-tattoo text-[20px] shrink-0">mail</span>
+<a class="text-xs sm:text-sm font-body-medium text-ink hover:text-brand-orange transition-colors truncate" href="mailto:tn29computers@gmail.com">
+                  tn29computers@gmail.com
+                </a>
+</div>
+</div>
+<!-- Three Instagram Portals Pills -->
+<div class="pt-space-sm border-t border-border mb-space-md">
+<div class="font-label-caps text-label-caps uppercase tracking-wider text-ink-soft font-semibold mb-2.5">Official Instagram Handles</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center justify-between px-3 py-2 rounded-xl bg-tint-camera text-lens-blue text-xs font-semibold hover:bg-lens-blue hover:text-white transition-all" href="https://instagram.com/mr_black__soul_" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>@mr_black__soul_</span>
+</div>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl bg-tint-tattoo text-accent-tattoo text-xs font-semibold hover:bg-accent-tattoo hover:text-white transition-all" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">draw</span>
+<span>@impressive_tattoo_studioz</span>
+</div>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl bg-tint-frames text-accent-frames text-xs font-semibold hover:bg-accent-frames hover:text-white transition-all" href="https://instagram.com/happy_frame_photography" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">filter_frames</span>
+<span>@happy_frame_photography</span>
+</div>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Button Action inside Floating Card -->
+<a class="w-full h-12 rounded-xl bg-whatsapp-green text-white font-heading-h3 text-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:brightness-105 active:scale-95 transition-all" href="https://wa.me/916374904387" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>WhatsApp Inquiry</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</div></main><div class="fixed bottom-6 right-6 z-50 flex items-center group"><div class="mr-3 px-3 py-1.5 bg-black text-white text-xs font-medium rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-lg whitespace-nowrap">Chat with us</div><a aria-label="Chat on WhatsApp" class="w-[60px] h-[60px] rounded-full bg-whatsapp-green text-white flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all animate-pulse" href="https://wa.me/916374904387" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[32px]">chat</span></a></div><footer class="w-full bg-black text-white relative overflow-hidden mt-space-section-desktop"><div class="w-full h-8 bg-gradient-to-r from-brand-orange via-brand-yellow to-brand-orange relative"><div class="w-full h-full bg-black [clip-path:polygon(0_100%,100%_100%,100%_40%,0_0)]"></div></div><div class="absolute -bottom-10 right-4 pointer-events-none select-none opacity-5 font-hero-h1 text-[180px] font-bold text-transparent [-webkit-text-stroke:2px_#ffffff]">TN29</div><div class="max-w-[1200px] mx-auto px-margin sm:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg relative z-10"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg pb-space-xl border-b border-white/10"><div><div class="mb-space-sm inline-block bg-white p-2.5 rounded-2xl shadow-lg border border-border"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9VkmPtPXU3_AM6RAHOMnmspJYq5jBNZaSqt0XlQU8DIe0MC446qkBrQx_e5OFJcEFaOOnda_ZDgWM0viBC3h1QGEB7dvqQIwj9PGc2i3ImxdNthgg2wkdjkhjYMD6WgjwofnI-GlOSlJ1Z_Tfu1ZTcHsKUek01I3V0-xgk92if90hswpLInQflmM37eU_RHFknXmw3x1Q5IB_2CMTLpvso6OKbxNm0QHchiJ9ah9cHrvvx39-3D05" alt="TN29 Computers Logo" class="h-20 w-auto object-contain rounded-xl"></div><p class="font-body-default text-sm text-ink-soft mb-space-sm">Technology • Creativity • Memories. Delivering security engineering, tattoo artistry, and museum-grade archival memories in Marandahalli.</p><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-status-rec animate-ping"></span><span class="font-label-code text-label-code uppercase tracking-wider text-ink-soft">Marandahalli Hub Online</span></div></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Quick Navigation</h4><ul class="space-y-2 text-sm font-body-default text-ink-soft"><li><a class="hover:text-brand-orange transition-colors" href="#">Home Showcase</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">TN29 Computers (CCTV Solutions)</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Impressive Tattoo Studioz</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Happy Frame Photography</a></li><li><a class="hover:text-brand-orange transition-colors" href="#">Contact &amp; Support</a></li></ul></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Studio Coordinates</h4><p class="text-sm text-ink-soft font-body-default mb-2 leading-relaxed">Near Impressive Tattoo Studio,<br>Vellchandai Road, 4-Road,<br>Marandahalli, Tamil Nadu</p><div class="text-sm font-body-default text-ink-soft space-y-1 mt-space-xs"><div><span class="text-white font-medium">Phone:</span> <a class="hover:text-brand-orange transition-colors" href="tel:+916374904387">+91 6374904387</a></div><div><span class="text-white font-medium">Email:</span> <a class="hover:text-brand-orange transition-colors" href="mailto:tn29computers@gmail.com">tn29computers@gmail.com</a></div></div></div><div><h4 class="font-heading-h3 text-base font-semibold text-white mb-space-sm uppercase tracking-wider">Instagram Portals</h4><div class="space-y-2.5"><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-brand-yellow transition-colors" href="https://instagram.com/mr_black__soul_" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span><span>@mr_black__soul_</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-tattoo transition-colors" href="https://instagram.com/impressive_tattoo_studioz" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">draw</span><span>@impressive_tattoo_studioz</span></a><a class="flex items-center gap-2 text-sm text-ink-soft hover:text-accent-frames transition-colors" href="https://instagram.com/happy_frame_photography" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">filter_frames</span><span>@happy_frame_photography</span></a></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-xs text-xs text-ink-soft font-body-default"><div>© 2025 TN29 Computers. All rights reserved. Marandahalli, TN.</div><div class="flex items-center gap-space-sm"><span class="hover:text-white cursor-pointer transition-colors">Privacy Policy</span><span class="hover:text-white cursor-pointer transition-colors">Terms of Service</span><span class="hover:text-white cursor-pointer transition-colors">Security Warranty</span></div></div></div></footer>
+
+</body></html>
