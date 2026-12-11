@@ -1,11 +1,11 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, type TargetAndTransition } from "framer-motion";
 import type { ReactNode } from "react";
 
 type Direction = "top" | "bottom" | "left" | "right" | "scale";
 
-const variants: Record<Direction, { initial: object; animate: object }> = {
+const variants: Record<Direction, { initial: TargetAndTransition; animate: TargetAndTransition }> = {
   top: { initial: { opacity: 0, y: -32 }, animate: { opacity: 1, y: 0 } },
   bottom: { initial: { opacity: 0, y: 32 }, animate: { opacity: 1, y: 0 } },
   left: { initial: { opacity: 0, x: -36 }, animate: { opacity: 1, x: 0 } },
