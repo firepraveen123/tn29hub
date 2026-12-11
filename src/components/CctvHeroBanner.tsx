@@ -7,7 +7,7 @@ import { ChevronLeft, ChevronRight, ShieldCheck, Video, Phone, Send, Eye, Radio,
 
 export default function CctvHeroBanner() {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const [selectedCamType, setSelectedCamType] = useState<string | null>(null);
+  const [selectedCamType, setSelectedCamType] = useState<string | null>("Solar Camera");
   const [nightVision, setNightVision] = useState(false);
 
   const camTypeImages: Record<string, string> = {
@@ -77,6 +77,18 @@ export default function CctvHeroBanner() {
     }, 7000);
     return () => clearInterval(timer);
   }, [slides.length]);
+
+  // Auto-slide through all 9 camera types every 3 seconds
+  useEffect(() => {
+    const camKeys = Object.keys(camTypeImages);
+    const camTimer = setInterval(() => {
+      setSelectedCamType((prev) => {
+        const idx = prev ? camKeys.indexOf(prev) : -1;
+        return camKeys[(idx + 1) % camKeys.length];
+      });
+    }, 3000);
+    return () => clearInterval(camTimer);
+  }, []);
 
   // Digital clock
   useEffect(() => {

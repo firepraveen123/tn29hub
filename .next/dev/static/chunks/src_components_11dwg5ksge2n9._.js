@@ -5368,9 +5368,9 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/phone.mjs [app-client] (ecmascript) <export default as Phone>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$mail$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Mail$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/mail.mjs [app-client] (ecmascript) <export default as Mail>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$clock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Clock$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/clock.mjs [app-client] (ecmascript) <export default as Clock>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$square$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageSquare$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/message-square.mjs [app-client] (ecmascript) <export default as MessageSquare>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$navigation$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Navigation$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/navigation.mjs [app-client] (ecmascript) <export default as Navigation>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$camera$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Camera$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/camera.mjs [app-client] (ecmascript) <export default as Camera>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/message-circle.mjs [app-client] (ecmascript) <export default as MessageCircle>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/external-link.mjs [app-client] (ecmascript) <export default as ExternalLink>");
 "use client";
 ;
 ;
@@ -5382,20 +5382,20 @@ function InteractiveLocationMap() {
             className: "w-full max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 relative z-10",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "text-center max-w-2xl mx-auto mb-12",
+                    className: "max-w-2xl mb-10 sm:mb-12",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-orange/10 text-brand-orange text-xs font-label-code uppercase tracking-wider font-semibold mb-3",
+                            className: "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-label-code font-bold uppercase tracking-wider text-neutral-700 mb-3 shadow-2xs",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__["MapPin"], {
-                                    className: "w-3.5 h-3.5"
+                                    className: "w-3.5 h-3.5 text-brand-orange"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                     lineNumber: 12,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    children: "Physical Coordinates"
+                                    children: "Visit Our Studio"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                     lineNumber: 13,
@@ -5408,16 +5408,16 @@ function InteractiveLocationMap() {
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                            className: "font-heading-h2 text-3xl sm:text-5xl font-bold text-ink tracking-tight mb-4",
-                            children: "Visit Our Marandahalli Studios"
+                            className: "font-heading-h2 text-2xl sm:text-4xl font-extrabold text-neutral-900 tracking-tight",
+                            children: "Studio Headquarters & Contact"
                         }, void 0, false, {
                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                             lineNumber: 15,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "font-body-default text-ink-soft text-sm sm:text-base leading-relaxed",
-                            children: "Conveniently situated at the central Vellchandai 4-Road junction. Visit us in person or reach out through our dedicated vertical channels."
+                            className: "text-sm sm:text-base text-neutral-600 mt-2",
+                            children: "Walk in at Vellichandai Road, 4-Road Junction, Marandahalli, or reach our team directly by phone or WhatsApp."
                         }, void 0, false, {
                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                             lineNumber: 18,
@@ -5430,50 +5430,37 @@ function InteractiveLocationMap() {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch rounded-3xl bg-surface border border-border shadow-xl overflow-hidden p-6 sm:p-10",
+                    className: "grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 bg-white rounded-3xl border border-slate-200/90 shadow-lg p-4 sm:p-6 lg:p-8",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "lg:col-span-7 relative min-h-[380px] sm:min-h-[440px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-inner flex flex-col justify-between p-6",
+                            className: "lg:col-span-7 relative rounded-2xl overflow-hidden border border-slate-200 min-h-[320px] sm:min-h-[420px] bg-slate-100",
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuALhUWb0oe0XQmBM7U_WI1btL-1go6LZXa76PEoGFpzE0fZBID9iALnglyEWD0K6jUHbJeqxJj8oGnZ2D9aEd--TM_dZPFGgI4CnM4gN2EzXXP_39WhCnC05c5GhDNwUJ2ruoCvXGo0AjqQOG24F_Mxhku_Q80ztkhH_Xi8wbaNI0eUFbSsmknhanPcM8JSX2G_NiFbpxzMlUQVLg6951YirFpRl4165a3SzoDdAmY",
-                                    alt: "Map of Marandahalli Hub",
-                                    className: "absolute inset-0 w-full h-full object-cover opacity-60"
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("iframe", {
+                                    title: "TN29 Computers & Multi-Studio Hub Location",
+                                    src: "https://maps.google.com/maps?q=Marandahalli,Dharmapuri,Tamil+Nadu+636806&t=&z=15&ie=UTF8&iwloc=&output=embed",
+                                    className: "w-full h-full min-h-[320px] sm:min-h-[420px] border-0",
+                                    loading: "lazy",
+                                    referrerPolicy: "no-referrer-when-downgrade"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 28,
+                                    lineNumber: 27,
                                     columnNumber: 13
                                 }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "relative z-10 flex items-center justify-between text-xs font-label-code",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                    href: "https://maps.google.com/?q=Marandahalli,Dharmapuri,Tamil+Nadu+636806",
+                                    target: "_blank",
+                                    rel: "noopener noreferrer",
+                                    className: "absolute bottom-4 left-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-900 hover:bg-brand-orange text-white text-xs font-label-code font-bold shadow-lg transition-colors",
                                     children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-200 text-slate-900 shadow-sm flex items-center gap-2",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 37,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "font-bold text-emerald-600",
-                                                    children: "STUDIOS ONLINE"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 38,
-                                                    columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$navigation$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Navigation$3e$__["Navigation"], {
+                                            className: "w-3.5 h-3.5"
+                                        }, void 0, false, {
                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 36,
+                                            lineNumber: 40,
                                             columnNumber: 15
                                         }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-200 text-slate-800 shadow-sm font-semibold",
-                                            children: "12.24° N, 78.00° E"
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            children: "Open in Google Maps"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                             lineNumber: 41,
@@ -5482,285 +5469,279 @@ function InteractiveLocationMap() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 35,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "relative z-10 self-center flex flex-col items-center",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "relative flex items-center justify-center",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "animate-ping absolute inline-flex h-16 w-16 rounded-full bg-brand-orange opacity-40"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 49,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "w-12 h-12 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-2xl border-2 border-white",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__["MapPin"], {
-                                                        className: "w-6 h-6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                        lineNumber: 51,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 50,
-                                                    columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 48,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mt-3 bg-white/95 backdrop-blur-md text-slate-900 font-heading-h3 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-xl border border-slate-200 shadow-xl",
-                                            children: "TN29 Computers & Studios"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 54,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "text-[11px] font-label-code text-brand-orange font-bold mt-1 bg-white/90 px-2.5 py-0.5 rounded shadow-xs",
-                                            children: "Near Impressive Tattoo, 4-Road"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 57,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 47,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "relative z-10 flex items-center justify-between",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                            href: "https://maps.google.com/?q=Marandahalli+Tamil+Nadu",
-                                            target: "_blank",
-                                            rel: "noopener noreferrer",
-                                            className: "inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white text-ink text-xs font-heading-h3 font-bold hover:bg-slate-100 transition-colors shadow-md",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$navigation$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Navigation$3e$__["Navigation"], {
-                                                    className: "w-3.5 h-3.5 text-brand-orange"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 70,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    children: "Open in Google Maps"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 71,
-                                                    columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 64,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "text-[11px] font-label-code text-slate-800 font-semibold bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-slate-200 shadow-sm",
-                                            children: "Marandahalli, Dharmapuri Dt."
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 74,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 63,
+                                    lineNumber: 34,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                            lineNumber: 27,
+                            lineNumber: 26,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "lg:col-span-5 flex flex-col justify-between space-y-6",
+                            className: "lg:col-span-5 flex flex-col justify-between gap-6",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "space-y-4",
                                     children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                            className: "font-heading-h3 text-2xl font-bold text-ink mb-2",
-                                            children: "Studio Headquarters"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 83,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "text-sm font-body-default text-ink-soft mb-6 leading-relaxed",
-                                            children: "Near Impressive Tattoo Studio, Vellchandai Road, 4-Road Junction, Marandahalli, Dharmapuri District, Tamil Nadu 636806."
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 86,
-                                            columnNumber: 15
-                                        }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-4 rounded-2xl bg-surface-container-low border border-border mb-6 flex items-start gap-3",
+                                            className: "rounded-2xl bg-slate-50 border border-slate-200/80 p-4 sm:p-5 space-y-3",
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$clock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Clock$3e$__["Clock"], {
-                                                    className: "w-5 h-5 text-brand-orange shrink-0 mt-0.5"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 92,
-                                                    columnNumber: 17
-                                                }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "text-sm",
+                                                    className: "flex items-start gap-3",
                                                     children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "font-heading-h3 font-bold text-ink",
-                                                            children: "Operating Schedule"
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__["MapPin"], {
+                                                            className: "w-5 h-5 text-brand-orange shrink-0 mt-0.5"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 94,
+                                                            lineNumber: 51,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "text-xs text-ink-soft mt-0.5",
-                                                            children: "Monday – Sunday: 9:30 AM – 9:00 PM"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 95,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "text-[11px] text-emerald-600 font-semibold mt-1",
-                                                            children: "Open 7 Days a Week"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 96,
-                                                            columnNumber: 19
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 93,
-                                                    columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 91,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "space-y-3",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "tel:+916374904387",
-                                                    className: "flex items-center justify-between p-3.5 rounded-2xl bg-surface border border-border hover:border-lens-blue hover:bg-blue-50/30 transition-all group",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "flex items-center gap-3",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "w-10 h-10 rounded-xl bg-blue-100 text-lens-blue flex items-center justify-center",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"], {
-                                                                        className: "w-5 h-5"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                        lineNumber: 109,
-                                                                        columnNumber: 23
-                                                                    }, this)
+                                                                    className: "text-xs font-label-code font-bold uppercase tracking-wider text-neutral-500",
+                                                                    children: "Address"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 108,
+                                                                    lineNumber: 53,
                                                                     columnNumber: 21
                                                                 }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "text-xs font-label-code text-ink-soft uppercase",
-                                                                            children: "CCTV Surveillance (Barath M)"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 112,
-                                                                            columnNumber: 23
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "font-heading-h3 font-bold text-ink group-hover:text-lens-blue transition-colors",
-                                                                            children: "+91 6374904387"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 113,
-                                                                            columnNumber: 23
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-sm font-semibold text-neutral-900 mt-0.5",
+                                                                    children: "Near Impressive Tattoo Studio, Vellichandai Road, 4-Road Junction, Marandahalli, Dharmapuri Dt., Tamil Nadu – 636806"
+                                                                }, void 0, false, {
                                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 111,
+                                                                    lineNumber: 56,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 107,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-xs font-semibold text-lens-blue group-hover:translate-x-1 transition-transform",
-                                                            children: "Call →"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 116,
+                                                            lineNumber: 52,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 103,
+                                                    lineNumber: 50,
                                                     columnNumber: 17
                                                 }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "flex items-start gap-3 pt-2 border-t border-slate-200/70",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$clock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Clock$3e$__["Clock"], {
+                                                            className: "w-5 h-5 text-emerald-600 shrink-0 mt-0.5"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 62,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "text-xs font-label-code font-bold uppercase tracking-wider text-neutral-500",
+                                                                    children: "Operating Hours"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 64,
+                                                                    columnNumber: 21
+                                                                }, this),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-sm font-semibold text-neutral-900 mt-0.5",
+                                                                    children: "Monday – Sunday: 9:00 AM – 8:30 PM"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 67,
+                                                                    columnNumber: 21
+                                                                }, this)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 63,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                    lineNumber: 61,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                            lineNumber: 49,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "space-y-2.5",
+                                            children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "tel:+918760661182",
-                                                    className: "flex items-center justify-between p-3.5 rounded-2xl bg-surface border border-border hover:border-accent-tattoo hover:bg-purple-50/30 transition-all group",
+                                                    href: "tel:+916374904387",
+                                                    className: "flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-brand-orange/50 hover:bg-orange-50/40 transition-all group",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "flex items-center gap-3",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "w-10 h-10 rounded-xl bg-purple-100 text-accent-tattoo flex items-center justify-center",
+                                                                    className: "w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0",
                                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"], {
-                                                                        className: "w-5 h-5"
+                                                                        className: "w-4 h-4"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                        lineNumber: 126,
+                                                                        lineNumber: 82,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 125,
+                                                                    lineNumber: 81,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "text-xs font-label-code text-ink-soft uppercase",
-                                                                            children: "Tattoo & Photo Studio (Vijay)"
+                                                                            className: "text-[11px] font-label-code font-bold uppercase text-neutral-500",
+                                                                            children: "CCTV Surveillance (Barath M)"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 129,
+                                                                            lineNumber: 85,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "font-heading-h3 font-bold text-ink group-hover:text-accent-tattoo transition-colors",
-                                                                            children: "+91 8760661182"
+                                                                            className: "text-sm font-bold text-neutral-900",
+                                                                            children: "+91 63749 04387"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                            lineNumber: 88,
+                                                                            columnNumber: 23
+                                                                        }, this)
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 84,
+                                                                    columnNumber: 21
+                                                                }, this)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 80,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: "text-xs font-label-code font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform",
+                                                            children: "Call →"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 91,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                    lineNumber: 76,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: "tel:+918760661182",
+                                                    className: "flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-purple-400/50 hover:bg-purple-50/40 transition-all group",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex items-center gap-3",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"], {
+                                                                        className: "w-4 h-4"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                        lineNumber: 102,
+                                                                        columnNumber: 23
+                                                                    }, this)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 101,
+                                                                    columnNumber: 21
+                                                                }, this),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "text-[11px] font-label-code font-bold uppercase text-neutral-500",
+                                                                            children: "Tattoo & Photo Studio (Vijay)"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                            lineNumber: 105,
+                                                                            columnNumber: 23
+                                                                        }, this),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "text-sm font-bold text-neutral-900",
+                                                                            children: "+91 87606 61182"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                            lineNumber: 108,
+                                                                            columnNumber: 23
+                                                                        }, this)
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 104,
+                                                                    columnNumber: 21
+                                                                }, this)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 100,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            className: "text-xs font-label-code font-bold text-purple-600 group-hover:translate-x-0.5 transition-transform",
+                                                            children: "Call →"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                            lineNumber: 111,
+                                                            columnNumber: 19
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                    lineNumber: 96,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: "https://wa.me/916374904387",
+                                                    target: "_blank",
+                                                    rel: "noopener noreferrer",
+                                                    className: "flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-emerald-400/60 hover:bg-emerald-50/40 transition-all group",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex items-center gap-3",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    className: "w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$square$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageSquare$3e$__["MessageSquare"], {
+                                                                        className: "w-4 h-4"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                        lineNumber: 124,
+                                                                        columnNumber: 23
+                                                                    }, this)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                    lineNumber: 123,
+                                                                    columnNumber: 21
+                                                                }, this),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                    children: [
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "text-[11px] font-label-code font-bold uppercase text-neutral-500",
+                                                                            children: "WhatsApp Official"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                                            lineNumber: 127,
+                                                                            columnNumber: 23
+                                                                        }, this),
+                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "text-sm font-bold text-neutral-900",
+                                                                            children: "Instant Chat & Booking"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                                                             lineNumber: 130,
@@ -5769,18 +5750,18 @@ function InteractiveLocationMap() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 128,
+                                                                    lineNumber: 126,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 124,
+                                                            lineNumber: 122,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-xs font-semibold text-accent-tattoo group-hover:translate-x-1 transition-transform",
-                                                            children: "Call →"
+                                                            className: "text-xs font-label-code font-bold text-emerald-600 group-hover:translate-x-0.5 transition-transform",
+                                                            children: "Chat →"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                                             lineNumber: 133,
@@ -5789,22 +5770,20 @@ function InteractiveLocationMap() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 120,
+                                                    lineNumber: 116,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "https://wa.me/916374904387",
-                                                    target: "_blank",
-                                                    rel: "noopener noreferrer",
-                                                    className: "flex items-center justify-between p-3.5 rounded-2xl bg-surface border border-border hover:border-emerald-500 hover:bg-emerald-50/30 transition-all group",
+                                                    href: "mailto:tn29computers@gmail.com",
+                                                    className: "flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-slate-400 hover:bg-slate-50 transition-all group",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "flex items-center gap-3",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
-                                                                        className: "w-5 h-5"
+                                                                    className: "w-10 h-10 rounded-xl bg-slate-100 text-neutral-700 flex items-center justify-center shrink-0",
+                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$mail$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Mail$3e$__["Mail"], {
+                                                                        className: "w-4 h-4"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                                                         lineNumber: 144,
@@ -5818,19 +5797,19 @@ function InteractiveLocationMap() {
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "text-xs font-label-code text-ink-soft uppercase",
-                                                                            children: "WhatsApp Official"
+                                                                            className: "text-[11px] font-label-code font-bold uppercase text-neutral-500",
+                                                                            children: "Official Email"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
                                                                             lineNumber: 147,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "font-heading-h3 font-bold text-ink group-hover:text-emerald-600 transition-colors",
-                                                                            children: "Instant Chat & Booking"
+                                                                            className: "text-sm font-bold text-neutral-900",
+                                                                            children: "tn29computers@gmail.com"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 148,
+                                                                            lineNumber: 150,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
@@ -5846,204 +5825,98 @@ function InteractiveLocationMap() {
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-xs font-semibold text-emerald-600 group-hover:translate-x-1 transition-transform",
-                                                            children: "Chat →"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 151,
-                                                            columnNumber: 19
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 136,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "mailto:tn29computers@gmail.com",
-                                                    className: "flex items-center justify-between p-3.5 rounded-2xl bg-surface border border-border hover:border-blue-500 hover:bg-blue-50/30 transition-all group",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "flex items-center gap-3",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "w-10 h-10 rounded-xl bg-blue-100 text-lens-blue flex items-center justify-center",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$mail$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Mail$3e$__["Mail"], {
-                                                                        className: "w-5 h-5"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                        lineNumber: 160,
-                                                                        columnNumber: 23
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 159,
-                                                                    columnNumber: 21
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "text-xs font-label-code text-ink-soft uppercase",
-                                                                            children: "Official Email"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 163,
-                                                                            columnNumber: 23
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "font-heading-h3 font-bold text-ink group-hover:text-lens-blue transition-colors",
-                                                                            children: "tn29computers@gmail.com"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                            lineNumber: 164,
-                                                                            columnNumber: 23
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                                    lineNumber: 162,
-                                                                    columnNumber: 21
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 158,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-xs font-semibold text-lens-blue group-hover:translate-x-1 transition-transform",
+                                                            className: "text-xs font-label-code font-bold text-neutral-700 group-hover:translate-x-0.5 transition-transform",
                                                             children: "Email →"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 167,
+                                                            lineNumber: 153,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 154,
+                                                    lineNumber: 138,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 101,
+                                            lineNumber: 75,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 82,
+                                    lineNumber: 47,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "pt-4 border-t border-border",
+                                    className: "pt-4 border-t border-slate-100",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "text-xs font-label-code text-ink-soft uppercase font-bold mb-2",
-                                            children: "Connect on Instagram"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 174,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "flex flex-wrap gap-2 text-xs",
+                                            className: "text-[11px] font-label-code font-bold uppercase tracking-wider text-neutral-500 mb-2.5 flex items-center gap-1.5",
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "https://instagram.com/mr_black__soul_",
-                                                    target: "_blank",
-                                                    rel: "noopener noreferrer",
-                                                    className: "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-50 text-lens-blue font-semibold hover:bg-blue-100 transition-colors",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$camera$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Camera$3e$__["Camera"], {
-                                                            className: "w-3.5 h-3.5"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 182,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            children: "@mr_black__soul_"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 183,
-                                                            columnNumber: 19
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
+                                                    className: "w-3.5 h-3.5 text-pink-600"
+                                                }, void 0, false, {
                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 176,
+                                                    lineNumber: 163,
                                                     columnNumber: 17
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "https://instagram.com/impressive_tattoo_studioz",
-                                                    target: "_blank",
-                                                    rel: "noopener noreferrer",
-                                                    className: "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-50 text-accent-tattoo font-semibold hover:bg-purple-100 transition-colors",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$camera$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Camera$3e$__["Camera"], {
-                                                            className: "w-3.5 h-3.5"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 192,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            children: "@impressive_tattoo_studioz"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 193,
-                                                            columnNumber: 19
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    children: "Connect on Instagram"
+                                                }, void 0, false, {
                                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 186,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    href: "https://instagram.com/happy_frame_photography",
-                                                    target: "_blank",
-                                                    rel: "noopener noreferrer",
-                                                    className: "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 text-accent-frames font-semibold hover:bg-amber-100 transition-colors",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$camera$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Camera$3e$__["Camera"], {
-                                                            className: "w-3.5 h-3.5"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 202,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            children: "@happy_frame_photography"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                            lineNumber: 203,
-                                                            columnNumber: 19
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                                    lineNumber: 196,
+                                                    lineNumber: 164,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                            lineNumber: 175,
+                                            lineNumber: 162,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "flex flex-wrap gap-2",
+                                            children: [
+                                                {
+                                                    handle: "@mr_black__soul_",
+                                                    url: "https://instagram.com/mr_black__soul_"
+                                                },
+                                                {
+                                                    handle: "@impressive_tattoo_studioz",
+                                                    url: "https://instagram.com/impressive_tattoo_studioz"
+                                                },
+                                                {
+                                                    handle: "@happy_frame_photography",
+                                                    url: "https://instagram.com/happy_frame_photography"
+                                                }
+                                            ].map((ig)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: ig.url,
+                                                    target: "_blank",
+                                                    rel: "noopener noreferrer",
+                                                    className: "px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-pink-50 text-xs font-label-code font-semibold text-neutral-800 hover:text-pink-700 transition-colors",
+                                                    children: ig.handle
+                                                }, ig.handle, false, {
+                                                    fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                                    lineNumber: 172,
+                                                    columnNumber: 19
+                                                }, this))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/InteractiveLocationMap.tsx",
+                                            lineNumber: 166,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                                    lineNumber: 173,
+                                    lineNumber: 161,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/InteractiveLocationMap.tsx",
-                            lineNumber: 81,
+                            lineNumber: 46,
                             columnNumber: 11
                         }, this)
                     ]
@@ -6749,27 +6622,12 @@ function StudioExplorer() {
                                                         lineNumber: 155,
                                                         columnNumber: 19
                                                     }, this),
-                                                    motionBox && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "absolute top-1/3 left-1/4 w-36 h-28 border-2 border-emerald-500 bg-emerald-500/20 rounded flex items-start justify-end p-1 animate-pulse",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-[9px] font-label-code bg-emerald-600 text-white px-1.5 py-0.5 rounded font-bold",
-                                                            children: "MOTION 98%"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                            lineNumber: 162,
-                                                            columnNumber: 23
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 161,
-                                                        columnNumber: 21
-                                                    }, this),
                                                     nightVision && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "absolute bottom-3 left-3 bg-white/95 text-emerald-700 text-[10px] font-label-code px-2.5 py-1 rounded-lg border border-emerald-300 font-bold shadow-sm",
                                                         children: "INFRARED NIGHT SENSOR: ENGAGED"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 169,
+                                                        lineNumber: 160,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
@@ -6789,7 +6647,7 @@ function StudioExplorer() {
                                                                 children: feed.name
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 187,
+                                                                lineNumber: 178,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6797,18 +6655,18 @@ function StudioExplorer() {
                                                                 children: feed.fps
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 188,
+                                                                lineNumber: 179,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, feed.id, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 178,
+                                                        lineNumber: 169,
                                                         columnNumber: 21
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 176,
+                                                lineNumber: 167,
                                                 columnNumber: 17
                                             }, this)
                                         ]
@@ -6832,7 +6690,7 @@ function StudioExplorer() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 197,
+                                                        lineNumber: 188,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -6844,13 +6702,13 @@ function StudioExplorer() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 208,
+                                                        lineNumber: 199,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 196,
+                                                lineNumber: 187,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6858,13 +6716,13 @@ function StudioExplorer() {
                                                 children: "Simulated live telemetry feed from Marandahalli hub"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 220,
+                                                lineNumber: 211,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 195,
+                                        lineNumber: 186,
                                         columnNumber: 15
                                     }, this)
                                 ]
@@ -6883,7 +6741,7 @@ function StudioExplorer() {
                                                 children: "Security Engineering"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 229,
+                                                lineNumber: 220,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -6891,7 +6749,7 @@ function StudioExplorer() {
                                                 children: "TN29 Computers Surveillance Hub"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 232,
+                                                lineNumber: 223,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6899,7 +6757,7 @@ function StudioExplorer() {
                                                 children: "We design, install, and service complete CCTV networks with crystal-clear 4K imaging, night vision, mobile phone live-streaming, and local DVR storage."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 235,
+                                                lineNumber: 226,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6912,7 +6770,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-lens-blue shrink-0 mt-0.5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 241,
+                                                                lineNumber: 232,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6922,7 +6780,7 @@ function StudioExplorer() {
                                                                         children: "Free On-Site Survey"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 243,
+                                                                        lineNumber: 234,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6930,19 +6788,19 @@ function StudioExplorer() {
                                                                         children: "We inspect your home, shop, or farm in Dharmapuri & provide custom camera layout."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 244,
+                                                                        lineNumber: 235,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 242,
+                                                                lineNumber: 233,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 240,
+                                                        lineNumber: 231,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6952,7 +6810,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-lens-blue shrink-0 mt-0.5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 249,
+                                                                lineNumber: 240,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6962,7 +6820,7 @@ function StudioExplorer() {
                                                                         children: "Mobile Live Streaming"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 251,
+                                                                        lineNumber: 242,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6970,19 +6828,19 @@ function StudioExplorer() {
                                                                         children: "Watch your property anywhere in real time on Android or iPhone with alert notifications."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 252,
+                                                                        lineNumber: 243,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 250,
+                                                                lineNumber: 241,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 248,
+                                                        lineNumber: 239,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6992,7 +6850,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-lens-blue shrink-0 mt-0.5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 257,
+                                                                lineNumber: 248,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7002,7 +6860,7 @@ function StudioExplorer() {
                                                                         children: "Annual AMC & Repair"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 259,
+                                                                        lineNumber: 250,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7010,31 +6868,31 @@ function StudioExplorer() {
                                                                         children: "Same-day technician visits for camera replacement, power supply fix, and cable repairs."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 260,
+                                                                        lineNumber: 251,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 258,
+                                                                lineNumber: 249,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 256,
+                                                        lineNumber: 247,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 239,
+                                                lineNumber: 230,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 228,
+                                        lineNumber: 219,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7048,20 +6906,20 @@ function StudioExplorer() {
                                                         children: "View Full Camera Packages"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 271,
+                                                        lineNumber: 262,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                                         className: "w-4 h-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 272,
+                                                        lineNumber: 263,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 267,
+                                                lineNumber: 258,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -7071,24 +6929,24 @@ function StudioExplorer() {
                                                     children: "Call Technician: +91 6374904387"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                    lineNumber: 279,
+                                                    lineNumber: 270,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 275,
+                                                lineNumber: 266,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 266,
+                                        lineNumber: 257,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                lineNumber: 227,
+                                lineNumber: 218,
                                 columnNumber: 13
                             }, this)
                         ]
@@ -7115,7 +6973,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-accent-tattoo"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 294,
+                                                                lineNumber: 285,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7123,13 +6981,13 @@ function StudioExplorer() {
                                                                 children: "IMPRESSIVE TATTOO STUDIOZ"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 295,
+                                                                lineNumber: 286,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 293,
+                                                        lineNumber: 284,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7137,13 +6995,13 @@ function StudioExplorer() {
                                                         children: "FOUNDED BY VIJAY"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 297,
+                                                        lineNumber: 288,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 292,
+                                                lineNumber: 283,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7160,12 +7018,12 @@ function StudioExplorer() {
                                                                     className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                    lineNumber: 306,
+                                                                    lineNumber: 297,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 305,
+                                                                lineNumber: 296,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7176,7 +7034,7 @@ function StudioExplorer() {
                                                                         children: "Detailed Portrait & Realism"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 313,
+                                                                        lineNumber: 304,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7184,19 +7042,19 @@ function StudioExplorer() {
                                                                         children: "BLACK & GREY"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 314,
+                                                                        lineNumber: 305,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 312,
+                                                                lineNumber: 303,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 304,
+                                                        lineNumber: 295,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7210,12 +7068,12 @@ function StudioExplorer() {
                                                                     className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                    lineNumber: 321,
+                                                                    lineNumber: 312,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 320,
+                                                                lineNumber: 311,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7226,7 +7084,7 @@ function StudioExplorer() {
                                                                         children: "Custom Sleeve & Script"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 328,
+                                                                        lineNumber: 319,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7234,25 +7092,25 @@ function StudioExplorer() {
                                                                         children: "FINE-LINE"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 329,
+                                                                        lineNumber: 320,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 327,
+                                                                lineNumber: 318,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 319,
+                                                        lineNumber: 310,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 302,
+                                                lineNumber: 293,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7265,20 +7123,20 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 text-emerald-600"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 337,
+                                                                lineNumber: 328,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Sealed Needles"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 338,
+                                                                lineNumber: 329,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 336,
+                                                        lineNumber: 327,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7288,20 +7146,20 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 text-emerald-600"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 341,
+                                                                lineNumber: 332,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Autoclave Sterile"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 342,
+                                                                lineNumber: 333,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 340,
+                                                        lineNumber: 331,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7311,32 +7169,32 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 text-emerald-600"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 345,
+                                                                lineNumber: 336,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Custom Stenciling"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 346,
+                                                                lineNumber: 337,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 344,
+                                                        lineNumber: 335,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 335,
+                                                lineNumber: 326,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 291,
+                                        lineNumber: 282,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7347,7 +7205,7 @@ function StudioExplorer() {
                                                 children: "Over 120+ unique tattoo flash references available in our Marandahalli studio."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 352,
+                                                lineNumber: 343,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -7360,32 +7218,32 @@ function StudioExplorer() {
                                                         children: "@impressive_tattoo_studioz"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 361,
+                                                        lineNumber: 352,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
                                                         className: "w-3.5 h-3.5"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 362,
+                                                        lineNumber: 353,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 355,
+                                                lineNumber: 346,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 351,
+                                        lineNumber: 342,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                lineNumber: 290,
+                                lineNumber: 281,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7398,7 +7256,7 @@ function StudioExplorer() {
                                                 children: "Custom Body Art Studio"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 370,
+                                                lineNumber: 361,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7406,7 +7264,7 @@ function StudioExplorer() {
                                                 children: "Consultation & Tattoo Booking"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 373,
+                                                lineNumber: 364,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7414,7 +7272,7 @@ function StudioExplorer() {
                                                 children: "Whether it is your very first minimal tattoo or a large custom chest/sleeve piece, Vijay provides a private, 100% sterile consultation and custom stencil design."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 376,
+                                                lineNumber: 367,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7425,7 +7283,7 @@ function StudioExplorer() {
                                                         children: "Artist In Residence"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 381,
+                                                        lineNumber: 372,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7433,7 +7291,7 @@ function StudioExplorer() {
                                                         children: "Vijay"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 382,
+                                                        lineNumber: 373,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7441,19 +7299,19 @@ function StudioExplorer() {
                                                         children: "Celebrated local tattoo artist in Marandahalli known for smooth shading, crisp script lettering, and cover-up designs."
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 383,
+                                                        lineNumber: 374,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 380,
+                                                lineNumber: 371,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 369,
+                                        lineNumber: 360,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7467,20 +7325,20 @@ function StudioExplorer() {
                                                         children: "Explore Full Tattoo Portfolio"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 394,
+                                                        lineNumber: 385,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                                         className: "w-4 h-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 395,
+                                                        lineNumber: 386,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 390,
+                                                lineNumber: 381,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -7492,30 +7350,30 @@ function StudioExplorer() {
                                                     children: "Book Consultation with Vijay (+91 8760661182)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                    lineNumber: 404,
+                                                    lineNumber: 395,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 398,
+                                                lineNumber: 389,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 389,
+                                        lineNumber: 380,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                lineNumber: 368,
+                                lineNumber: 359,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                        lineNumber: 288,
+                        lineNumber: 279,
                         columnNumber: 11
                     }, this),
                     activeTab === "photo" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7536,7 +7394,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 419,
+                                                                lineNumber: 410,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7544,13 +7402,13 @@ function StudioExplorer() {
                                                                 children: "LIVE FRAME FINISH SELECTOR"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 420,
+                                                                lineNumber: 411,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 418,
+                                                        lineNumber: 409,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7558,13 +7416,13 @@ function StudioExplorer() {
                                                         children: "CLICK STYLES BELOW"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 422,
+                                                        lineNumber: 413,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 417,
+                                                lineNumber: 408,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7578,7 +7436,7 @@ function StudioExplorer() {
                                                             className: "w-full h-full object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                            lineNumber: 430,
+                                                            lineNumber: 421,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7589,18 +7447,18 @@ function StudioExplorer() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                            lineNumber: 435,
+                                                            lineNumber: 426,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                    lineNumber: 429,
+                                                    lineNumber: 420,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 428,
+                                                lineNumber: 419,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7614,14 +7472,14 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 rounded-full bg-[#D4AF37] mb-1.5 shadow-xs"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 451,
+                                                                lineNumber: 442,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: "Royal Gold Leaf"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 452,
+                                                                lineNumber: 443,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7629,13 +7487,13 @@ function StudioExplorer() {
                                                                 children: "Archival wedding style"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 453,
+                                                                lineNumber: 444,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 443,
+                                                        lineNumber: 434,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7646,14 +7504,14 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 rounded-full bg-[#854d0e] mb-1.5 shadow-xs"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 464,
+                                                                lineNumber: 455,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: "Vintage Teak Wood"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 465,
+                                                                lineNumber: 456,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7661,13 +7519,13 @@ function StudioExplorer() {
                                                                 children: "Warm natural grain"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 466,
+                                                                lineNumber: 457,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 456,
+                                                        lineNumber: 447,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7678,14 +7536,14 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 rounded-full bg-[#18181b] mb-1.5 shadow-xs"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 477,
+                                                                lineNumber: 468,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: "Shadowbox Matte"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 478,
+                                                                lineNumber: 469,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7693,13 +7551,13 @@ function StudioExplorer() {
                                                                 children: "Modern depth float"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 479,
+                                                                lineNumber: 470,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 469,
+                                                        lineNumber: 460,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7710,14 +7568,14 @@ function StudioExplorer() {
                                                                 className: "w-4 h-4 rounded-full bg-[#94a3b8] mb-1.5 shadow-xs"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 490,
+                                                                lineNumber: 481,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: "Champagne Silver"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 491,
+                                                                lineNumber: 482,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7725,25 +7583,25 @@ function StudioExplorer() {
                                                                 children: "Subtle clean shine"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 492,
+                                                                lineNumber: 483,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 482,
+                                                        lineNumber: 473,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 442,
+                                                lineNumber: 433,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 416,
+                                        lineNumber: 407,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7751,13 +7609,13 @@ function StudioExplorer() {
                                         children: "All frames built in Marandahalli using UV-filtering glass and acid-free archival matboards."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 497,
+                                        lineNumber: 488,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                lineNumber: 415,
+                                lineNumber: 406,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7770,7 +7628,7 @@ function StudioExplorer() {
                                                 children: "Preservation Artistry"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 505,
+                                                lineNumber: 496,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7778,7 +7636,7 @@ function StudioExplorer() {
                                                 children: "Happy Frame Photography"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 508,
+                                                lineNumber: 499,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7786,7 +7644,7 @@ function StudioExplorer() {
                                                 children: "Turn your treasured family moments, wedding portraits, and vintage photos into timeless physical wall art engineered to resist fading for decades."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 511,
+                                                lineNumber: 502,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7799,7 +7657,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-accent-frames shrink-0"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 517,
+                                                                lineNumber: 508,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7809,7 +7667,7 @@ function StudioExplorer() {
                                                                         children: "Custom Dimensions"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 519,
+                                                                        lineNumber: 510,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7817,19 +7675,19 @@ function StudioExplorer() {
                                                                         children: "From 6×8 wallet keepsakes to 36×48 statement wedding frames."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 520,
+                                                                        lineNumber: 511,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 518,
+                                                                lineNumber: 509,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 516,
+                                                        lineNumber: 507,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7839,7 +7697,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-accent-frames shrink-0"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 525,
+                                                                lineNumber: 516,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7849,7 +7707,7 @@ function StudioExplorer() {
                                                                         children: "Scratch & Moisture Sealed"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 527,
+                                                                        lineNumber: 518,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7857,19 +7715,19 @@ function StudioExplorer() {
                                                                         children: "Hermetically sealed backing protects photos from humidity & dust."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 528,
+                                                                        lineNumber: 519,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 526,
+                                                                lineNumber: 517,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 524,
+                                                        lineNumber: 515,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7879,7 +7737,7 @@ function StudioExplorer() {
                                                                 className: "w-5 h-5 text-accent-frames shrink-0"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 533,
+                                                                lineNumber: 524,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7889,7 +7747,7 @@ function StudioExplorer() {
                                                                         children: "Old Photo Restoration"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 535,
+                                                                        lineNumber: 526,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7897,31 +7755,31 @@ function StudioExplorer() {
                                                                         children: "Digital repair of torn, creased or faded vintage photos before framing."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                        lineNumber: 536,
+                                                                        lineNumber: 527,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                                lineNumber: 534,
+                                                                lineNumber: 525,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 532,
+                                                        lineNumber: 523,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 515,
+                                                lineNumber: 506,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 504,
+                                        lineNumber: 495,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7935,20 +7793,20 @@ function StudioExplorer() {
                                                         children: "Explore Interactive Framing Studio"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 547,
+                                                        lineNumber: 538,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
                                                         className: "w-4 h-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                        lineNumber: 548,
+                                                        lineNumber: 539,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 543,
+                                                lineNumber: 534,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -7960,30 +7818,30 @@ function StudioExplorer() {
                                                     children: "WhatsApp Frame Order: +91 8760661182"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                    lineNumber: 557,
+                                                    lineNumber: 548,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                                lineNumber: 551,
+                                                lineNumber: 542,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                                        lineNumber: 542,
+                                        lineNumber: 533,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/StudioExplorer.tsx",
-                                lineNumber: 503,
+                                lineNumber: 494,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/StudioExplorer.tsx",
-                        lineNumber: 413,
+                        lineNumber: 404,
                         columnNumber: 11
                     }, this)
                 ]

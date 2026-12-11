@@ -484,12 +484,12 @@ export default function TattooPage() {
             {/*  Diagonal background flourish  */}
             <div className="w-full max-w-[1440px] 2xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 relative">
               {/*  Big Die-Cut Sticker Card Container  */}
-              <div className="relative bg-tint-tattoo p-6 sm:p-12 lg:p-16 shadow-xl rounded-3xl border border-purple-200 overflow-hidden">
+              <div className="relative bg-tint-tattoo p-6 sm:p-12 lg:p-16 shadow-xl rounded-3xl border border-purple-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 {/*  Background giant stroke text stamp  */}
                 <div className="absolute -right-8 -bottom-10 pointer-events-none select-none font-hero-h1 text-[120px] sm:text-[180px] font-bold text-transparent [-webkit-text-stroke:2px_rgba(124,58,237,0.15)] leading-none uppercase">
                   INK
                 </div>
-                <div className="relative z-10 max-w-2xl">
+                <div className="relative z-10 lg:col-span-7">
                   {/*  Stamp Tag  */}
                   <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-accent-tattoo text-white font-label-code text-xs uppercase tracking-widest mb-space-sm shadow-sm rounded-lg">
                     <span className="material-symbols-outlined text-purple-200 text-sm">alternate_email</span>
@@ -516,6 +516,16 @@ export default function TattooPage() {
                 <div className="mt-space-lg pt-space-sm flex items-center gap-2 text-ink-soft text-xs font-label-code uppercase tracking-wider">
                   <span className="material-symbols-outlined text-sm text-accent-tattoo">pin_drop</span>
                   <span>Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli</span>
+                </div>
+              </div>
+              <div className="relative z-10 lg:col-span-5">
+                <div className="rounded-2xl overflow-hidden border-4 border-white shadow-xl aspect-[4/3] bg-purple-100">
+                  <img
+                    src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=900&q=80"
+                    alt="Tattoo Studio and Tattoo Artwork"
+                    loading="lazy"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
             </div>

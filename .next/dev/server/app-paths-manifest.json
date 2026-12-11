@@ -1,7 +1,5 @@
 {
   "/camera/page": "app/camera/page.js",
-  "/contact/page": "app/contact/page.js",
   "/page": "app/page.js",
-  "/photography/page": "app/photography/page.js",
   "/tattoo/page": "app/tattoo/page.js"
 }
