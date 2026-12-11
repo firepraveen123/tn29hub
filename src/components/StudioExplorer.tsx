@@ -156,15 +156,6 @@ export default function StudioExplorer() {
                     FPS: {camFeeds[activeCam - 1].fps} • {camFeeds[activeCam - 1].bitrate}
                   </div>
 
-                  {/* Motion Detection Box Indicator */}
-                  {motionBox && (
-                    <div className="absolute top-1/3 left-1/4 w-36 h-28 border-2 border-emerald-500 bg-emerald-500/20 rounded flex items-start justify-end p-1 animate-pulse">
-                      <span className="text-[9px] font-label-code bg-emerald-600 text-white px-1.5 py-0.5 rounded font-bold">
-                        MOTION 98%
-                      </span>
-                    </div>
-                  )}
-
                   {nightVision && (
                     <div className="absolute bottom-3 left-3 bg-white/95 text-emerald-700 text-[10px] font-label-code px-2.5 py-1 rounded-lg border border-emerald-300 font-bold shadow-sm">
                       INFRARED NIGHT SENSOR: ENGAGED
