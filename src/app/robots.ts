@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://tn29hub.com/sitemap.xml",
+    sitemap: "https://tn29hub.vercel.app/sitemap.xml",
   };
 }
 

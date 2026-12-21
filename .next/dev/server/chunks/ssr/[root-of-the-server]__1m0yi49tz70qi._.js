@@ -167,7 +167,7 @@ var __TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$p
 ;
 ;
 const metadata = {
-    metadataBase: new URL("https://tn29hub.com"),
+    metadataBase: new URL("https://tn29hub.vercel.app"),
     icons: {
         icon: "/favicon.ico",
         shortcut: "/favicon.ico",
@@ -183,7 +183,7 @@ const metadata = {
         url: "/",
         images: [
             {
-                url: "https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1200&q=80",
+                url: "https://images.openai.com/static-rsc-4/SMbhe8UEu7DCzm24UhAODMcazLSMy1_VZiSGJUq91b3Zd0qcl8LxOpKIEkcRVxpXwJQtuZ5g_TwVouC1K32C8H375BpFpJPFXGGqI2JcJmfqYFaA4yAdl7KHcGGooO-HrdyTUpW22m-wqtmjCkbM4cRItG8Ypvf2MmOSLxgTIvw?purpose=inline",
                 width: 1200,
                 height: 630,
                 alt: "TN29 Computers & Multi-Studio Hub"

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     url: "/photography",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1513519245088-02929401502f?auto=format&fit=crop&w=1200&q=80",
+        url: "https://images.openai.com/static-rsc-4/Mi-NFXEzFdkO-Eppae4tzJZ6ephBOFK7D5t7yrFKaJsiY0RVCyU1tpAkaV1lEepRJ53yWgzPamOxgm6WSHW5XVw1QmWV4yye3R9ATRNmLME0eDp0VkKiwR5jPPS0soOBOsRYg5IO6COuZW6BCtu3VMKpPzCnBl0sp7J7tUlfJ9A?purpose=inline",
         width: 1200,
         height: 630,
         alt: "Happy Frame Photography & Custom Framing",

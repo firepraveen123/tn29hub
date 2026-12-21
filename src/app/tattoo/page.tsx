@@ -5,25 +5,28 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
-  title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
+  title: "Impressive Tattoo Studioz | TN29 Hub",
+  alternates: {
+    canonical: "/tattoo",
+  },
   description:
-    "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+    "Looking for the best tattoo studio in Marandahalli, Dharmapuri? Visit Impressive Tattoo Studioz by Vijay for custom tattoos, portrait ink, cover-ups & sterile piercings.",
   keywords: [
+    "Best Tattoo Studio in Marandahalli Dharmapuri",
     "Best Tattoo Studio in Marandahalli",
+    "Tattoo Studio in Dharmapuri",
     "Tattoo Artist in Marandahalli",
     "Tattoo Shop in Marandahalli",
-    "Custom Tattoo Design",
+    "Custom Tattoo Design Marandahalli",
     "Tattoo Studio Near Me",
-    "Professional Tattoo Studio",
-    "Best Tattoo Artist in Marandahalli",
-    "Tattoo Design Services",
+    "Impressive Tattoo Studioz Marandahalli",
   ],
   openGraph: {
     type: "website",
     siteName: "TN29 Computers & Multi-Studio Hub",
-    title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
+    title: "Impressive Tattoo Studioz | TN29 Hub",
     description:
-      "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+      "Looking for the best tattoo studio in Marandahalli, Dharmapuri? Visit Impressive Tattoo Studioz by Vijay for custom tattoos, portrait ink, cover-ups & sterile piercings.",
     url: "/tattoo",
     images: [
       {
@@ -40,6 +43,28 @@ export default function TattooPage() {
   return (
     <>
       <Navbar />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "TattooParlor",
+            name: "Impressive Tattoo Studioz - Best Tattoo Studio in Marandahalli, Dharmapuri",
+            description:
+              "Best tattoo studio in Marandahalli, Dharmapuri District. Custom tattoos, portrait tattoos, cover-ups, and sterile body piercings by artist Vijay.",
+            telephone: "+918760661182",
+            areaServed: ["Marandahalli", "Dharmapuri", "Palacode", "Pennagaram"],
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Vellichandai Road, 4-Road Junction",
+              addressLocality: "Marandahalli",
+              addressRegion: "Dharmapuri, Tamil Nadu",
+              postalCode: "636806",
+              addressCountry: "IN",
+            },
+          }),
+        }}
+      />
       <main className="w-full pt-20 bg-[#000000] text-white min-h-screen">
         <div className="flex flex-col w-full overflow-hidden">
           {/*  =========================================================================
@@ -513,10 +538,15 @@ export default function TattooPage() {
                     </a>
                   </div>
                 {/*  Studio Physical Footnote  */}
-                <div className="mt-space-lg pt-space-sm flex items-center gap-2 text-ink-soft text-xs font-label-code uppercase tracking-wider">
+                <a
+                  href="https://share.google/I35DIlkBCUuEYmqlB"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-space-lg pt-space-sm inline-flex items-center gap-2 text-ink-soft hover:text-accent-tattoo text-xs font-label-code uppercase tracking-wider transition-colors"
+                >
                   <span className="material-symbols-outlined text-sm text-accent-tattoo">pin_drop</span>
-                  <span>Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli</span>
-                </div>
+                  <span className="underline underline-offset-4">Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli (Open Map)</span>
+                </a>
               </div>
               <div className="relative z-10 lg:col-span-5">
                 <div className="rounded-2xl overflow-hidden border-4 border-white shadow-xl aspect-[4/3] bg-purple-100">
