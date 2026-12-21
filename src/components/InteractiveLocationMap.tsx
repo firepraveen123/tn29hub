@@ -32,7 +32,7 @@ export default function InteractiveLocationMap() {
               referrerPolicy="no-referrer-when-downgrade"
             />
             <a
-              href="https://maps.google.com/?q=Marandahalli,Dharmapuri,Tamil+Nadu+636806"
+              href="https://share.google/e7XKUzGreGCtEYd5Y"
               target="_blank"
               rel="noopener noreferrer"
               className="absolute bottom-4 left-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-900 hover:bg-brand-orange text-white text-xs font-label-code font-bold shadow-lg transition-colors"

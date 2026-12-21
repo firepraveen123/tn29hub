@@ -9,30 +9,30 @@ import FaqSection from "@/components/FaqSection";
 import CctvAllServicesSector from "@/components/CctvAllServicesSector";
 
 export const metadata: Metadata = {
-  title: "Best Camera Services in Marandahalli | CCTV & Photography",
+  title: "Best Camera & CCTV Service in Marandahalli, Dharmapuri & Palacode | TN29",
   description:
-    "Looking for camera services in Marandahalli? Get CCTV installation, solar cameras, camera repair, wedding photography, pre-wedding shoots and photo frames.",
+    "Best camera & CCTV service in Marandahalli, Dharmapuri, and Palacode. 4K CCTV installation, Solar 4G cameras, repair, AMC & wedding photography by TN29.",
   keywords: [
     "Best Camera Service in Marandahalli",
+    "Best Camera Service in Dharmapuri",
+    "Best Camera Service in Palacode",
     "CCTV Installation in Marandahalli",
+    "CCTV Installation in Dharmapuri",
+    "CCTV Installation in Palacode",
     "CCTV Repair in Marandahalli",
-    "Camera Shop in Marandahalli",
-    "Solar Camera Installation",
-    "CCTV Camera Shop Near Me",
-    "Best Photographer in Marandahalli",
-    "Wedding Photography Marandahalli",
-    "Camera Rental in Marandahalli",
+    "Solar Camera Installation Dharmapuri",
+    "Camera Shop Near Me",
   ],
   openGraph: {
     type: "website",
     siteName: "TN29 Computers & Multi-Studio Hub",
-    title: "Best Camera Services in Marandahalli | CCTV & Photography",
+    title: "Best Camera & CCTV Service in Marandahalli, Dharmapuri & Palacode | TN29",
     description:
-      "Looking for camera services in Marandahalli? Get CCTV installation, solar cameras, camera repair, wedding photography, pre-wedding shoots and photo frames.",
+      "Best camera & CCTV service in Marandahalli, Dharmapuri, and Palacode. 4K CCTV installation, Solar 4G cameras, repair, AMC & wedding photography by TN29.",
     url: "/camera",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1200&q=80",
+        url: "https://images.openai.com/static-rsc-4/SMbhe8UEu7DCzm24UhAODMcazLSMy1_VZiSGJUq91b3Zd0qcl8LxOpKIEkcRVxpXwJQtuZ5g_TwVouC1K32C8H375BpFpJPFXGGqI2JcJmfqYFaA4yAdl7KHcGGooO-HrdyTUpW22m-wqtmjCkbM4cRItG8Ypvf2MmOSLxgTIvw?purpose=inline",
         width: 1200,
         height: 630,
         alt: "TN29 Computers CCTV Solutions",

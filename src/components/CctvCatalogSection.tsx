@@ -270,6 +270,66 @@ export default function CctvCatalogSection() {
             ))}
           </div>
         </div>
+
+        {/* 4. Local SEO Coverage: Dharmapuri, Palacode & Marandahalli */}
+        <div className="rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-8 space-y-6">
+          <div>
+            <h2 className="font-heading-h2 text-xl sm:text-3xl font-extrabold text-neutral-900 tracking-tight">
+              CCTV Camera Sales &amp; Installation in Dharmapuri, Palacode &amp; Marandahalli
+            </h2>
+            <p className="text-sm sm:text-base text-neutral-600 mt-2 max-w-3xl">
+              Looking for the best CCTV camera solutions in Dharmapuri district? TN29 Computers provides CCTV camera sales, professional installation, repair and maintenance services for homes, shops, offices, commercial buildings and agricultural properties.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="rounded-2xl bg-white border border-slate-200 p-5">
+              <h3 className="font-heading-h3 text-base font-bold text-neutral-900 mb-1.5">
+                CCTV Camera Services in Marandahalli
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Get CCTV camera sales, installation, mobile viewing setup and same-day maintenance support in Marandahalli.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white border border-slate-200 p-5">
+              <h3 className="font-heading-h3 text-base font-bold text-neutral-900 mb-1.5">
+                CCTV Camera Services in Palacode
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Explore security camera solutions for homes, shops, offices and agricultural properties in Palacode.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white border border-slate-200 p-5">
+              <h3 className="font-heading-h3 text-base font-bold text-neutral-900 mb-1.5">
+                CCTV Camera Services in Dharmapuri
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Choose suitable CCTV camera systems with installation and technical support for residential and commercial properties in Dharmapuri.
+              </p>
+            </div>
+          </div>
+
+          <div className="pt-4 border-t border-slate-200">
+            <h3 className="font-heading-h3 text-base font-bold text-neutral-900 mb-3">
+              Why Choose TN29 Computers?
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+              {[
+                "Multiple CCTV camera options",
+                "Indoor and outdoor camera solutions",
+                "Mobile phone live viewing setup",
+                "DVR and NVR installation",
+                "CCTV repair and maintenance",
+                "Customer support and installation assistance",
+              ].map((point) => (
+                <div key={point} className="flex items-center gap-2 text-xs sm:text-sm text-neutral-700">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <span>{point}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

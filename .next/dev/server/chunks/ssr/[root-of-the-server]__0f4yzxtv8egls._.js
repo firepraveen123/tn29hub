@@ -43,23 +43,26 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$WhatsAp
 ;
 ;
 const metadata = {
-    title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
-    description: "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+    title: "Impressive Tattoo Studioz | TN29 Hub",
+    alternates: {
+        canonical: "/tattoo"
+    },
+    description: "Looking for the best tattoo studio in Marandahalli, Dharmapuri? Visit Impressive Tattoo Studioz by Vijay for custom tattoos, portrait ink, cover-ups & sterile piercings.",
     keywords: [
+        "Best Tattoo Studio in Marandahalli Dharmapuri",
         "Best Tattoo Studio in Marandahalli",
+        "Tattoo Studio in Dharmapuri",
         "Tattoo Artist in Marandahalli",
         "Tattoo Shop in Marandahalli",
-        "Custom Tattoo Design",
+        "Custom Tattoo Design Marandahalli",
         "Tattoo Studio Near Me",
-        "Professional Tattoo Studio",
-        "Best Tattoo Artist in Marandahalli",
-        "Tattoo Design Services"
+        "Impressive Tattoo Studioz Marandahalli"
     ],
     openGraph: {
         type: "website",
         siteName: "TN29 Computers & Multi-Studio Hub",
-        title: "Best Tattoo Studio in Marandahalli | Professional Tattoo Artist",
-        description: "Looking for a tattoo studio in Marandahalli? Explore tattoo designs, custom artwork and professional tattoo services. Contact us for enquiries.",
+        title: "Impressive Tattoo Studioz | TN29 Hub",
+        description: "Looking for the best tattoo studio in Marandahalli, Dharmapuri? Visit Impressive Tattoo Studioz by Vijay for custom tattoos, portrait ink, cover-ups & sterile piercings.",
         url: "/tattoo",
         images: [
             {
@@ -76,7 +79,37 @@ function TattooPage() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Navbar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/tattoo/page.tsx",
-                lineNumber: 42,
+                lineNumber: 45,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
+                type: "application/ld+json",
+                dangerouslySetInnerHTML: {
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "TattooParlor",
+                        name: "Impressive Tattoo Studioz - Best Tattoo Studio in Marandahalli, Dharmapuri",
+                        description: "Best tattoo studio in Marandahalli, Dharmapuri District. Custom tattoos, portrait tattoos, cover-ups, and sterile body piercings by artist Vijay.",
+                        telephone: "+918760661182",
+                        areaServed: [
+                            "Marandahalli",
+                            "Dharmapuri",
+                            "Palacode",
+                            "Pennagaram"
+                        ],
+                        address: {
+                            "@type": "PostalAddress",
+                            streetAddress: "Vellichandai Road, 4-Road Junction",
+                            addressLocality: "Marandahalli",
+                            addressRegion: "Dharmapuri, Tamil Nadu",
+                            postalCode: "636806",
+                            addressCountry: "IN"
+                        }
+                    })
+                }
+            }, void 0, false, {
+                fileName: "[project]/src/app/tattoo/page.tsx",
+                lineNumber: 46,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -97,34 +130,34 @@ function TattooPage() {
                                             className: "w-full h-full object-cover opacity-55 filter contrast-125 saturate-125 animate-[pulse_12s_ease-in-out_infinite] scale-105"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 51,
+                                            lineNumber: 76,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "absolute inset-0 bg-gradient-to-r from-[#000000]/80 via-[#000000]/50 to-[#000000]/75"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 56,
+                                            lineNumber: 81,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "absolute -top-24 -left-24 w-96 h-96 bg-[#00A3FE]/20 rounded-full blur-3xl"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 57,
+                                            lineNumber: 82,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "absolute top-20 right-12 w-96 h-96 bg-[#FC1D95]/20 rounded-full blur-3xl"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 58,
+                                            lineNumber: 83,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 50,
+                                    lineNumber: 75,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -138,7 +171,7 @@ function TattooPage() {
                                             r: "18"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 62,
+                                            lineNumber: 87,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -147,7 +180,7 @@ function TattooPage() {
                                             r: "6"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 63,
+                                            lineNumber: 88,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -156,7 +189,7 @@ function TattooPage() {
                                             r: "8"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 64,
+                                            lineNumber: 89,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -165,7 +198,7 @@ function TattooPage() {
                                             r: "10"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 65,
+                                            lineNumber: 90,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -174,7 +207,7 @@ function TattooPage() {
                                             r: "7"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 66,
+                                            lineNumber: 91,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -183,7 +216,7 @@ function TattooPage() {
                                             r: "4"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 67,
+                                            lineNumber: 92,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -192,13 +225,13 @@ function TattooPage() {
                                             r: "3"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 68,
+                                            lineNumber: 93,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 61,
+                                    lineNumber: 86,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -214,14 +247,14 @@ function TattooPage() {
                                                             className: "w-2 h-2 bg-white"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 74,
+                                                            lineNumber: 99,
                                                             columnNumber: 19
                                                         }, this),
                                                         "Creative Art Studio"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 73,
+                                                    lineNumber: 98,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -229,13 +262,13 @@ function TattooPage() {
                                                     children: "Vertical 02 // Marandahalli HQ"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 77,
+                                                    lineNumber: 102,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 72,
+                                            lineNumber: 97,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -252,7 +285,7 @@ function TattooPage() {
                                                                     children: "Your Ideas."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 85,
+                                                                    lineNumber: 110,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -260,7 +293,7 @@ function TattooPage() {
                                                                     children: "Our Art."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 88,
+                                                                    lineNumber: 113,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -268,13 +301,13 @@ function TattooPage() {
                                                                     children: "Your Story."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 91,
+                                                                    lineNumber: 116,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 84,
+                                                            lineNumber: 109,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -286,14 +319,14 @@ function TattooPage() {
                                                                     children: "Impressive Tattoo Studioz"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 96,
+                                                                    lineNumber: 121,
                                                                     columnNumber: 52
                                                                 }, this),
                                                                 ", creativity meets artistic expression. Discover unique tattoo designs created to reflect your personality, heritage, and style in our sterile studio in Marandahalli."
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 95,
+                                                            lineNumber: 120,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -307,7 +340,7 @@ function TattooPage() {
                                                                             children: "Explore Tattoo Designs"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 101,
+                                                                            lineNumber: 126,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -315,13 +348,13 @@ function TattooPage() {
                                                                             children: "arrow_forward"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 102,
+                                                                            lineNumber: 127,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 100,
+                                                                    lineNumber: 125,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -334,7 +367,7 @@ function TattooPage() {
                                                                             children: "Contact the Studio"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 105,
+                                                                            lineNumber: 130,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -342,19 +375,19 @@ function TattooPage() {
                                                                             children: "chat"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 106,
+                                                                            lineNumber: 131,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 104,
+                                                                    lineNumber: 129,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 99,
+                                                            lineNumber: 124,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -367,7 +400,7 @@ function TattooPage() {
                                                                             children: "100%"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 112,
+                                                                            lineNumber: 137,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -375,13 +408,13 @@ function TattooPage() {
                                                                             children: "Sterile Safety Protocol"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 113,
+                                                                            lineNumber: 138,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 111,
+                                                                    lineNumber: 136,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -391,7 +424,7 @@ function TattooPage() {
                                                                             children: "Custom"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 116,
+                                                                            lineNumber: 141,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -399,13 +432,13 @@ function TattooPage() {
                                                                             children: "Artisan Drafts"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 117,
+                                                                            lineNumber: 142,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 115,
+                                                                    lineNumber: 140,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -415,7 +448,7 @@ function TattooPage() {
                                                                             children: "Skin-Safe"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 120,
+                                                                            lineNumber: 145,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -423,25 +456,25 @@ function TattooPage() {
                                                                             children: "Tested Organic Pigments"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 121,
+                                                                            lineNumber: 146,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 119,
+                                                                    lineNumber: 144,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 110,
+                                                            lineNumber: 135,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 83,
+                                                    lineNumber: 108,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -453,7 +486,7 @@ function TattooPage() {
                                                                 className: "absolute -bottom-4 -right-4 w-full h-full bg-accent-tattoo/20 z-0 rounded-2xl"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 129,
+                                                                lineNumber: 154,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -463,12 +496,12 @@ function TattooPage() {
                                                                     children: "draw"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 131,
+                                                                    lineNumber: 156,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 130,
+                                                                lineNumber: 155,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -480,7 +513,7 @@ function TattooPage() {
                                                                         src: "/images/tattoo-logo.jpg"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 135,
+                                                                        lineNumber: 160,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -493,7 +526,7 @@ function TattooPage() {
                                                                                         children: "Official Studio Emblem"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                        lineNumber: 138,
+                                                                                        lineNumber: 163,
                                                                                         columnNumber: 27
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -501,13 +534,13 @@ function TattooPage() {
                                                                                         children: "Impressive Tattoo Studioz"
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                        lineNumber: 139,
+                                                                                        lineNumber: 164,
                                                                                         columnNumber: 27
                                                                                     }, this)
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 137,
+                                                                                lineNumber: 162,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -515,48 +548,48 @@ function TattooPage() {
                                                                                 children: "Live in Marandahalli"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 141,
+                                                                                lineNumber: 166,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 136,
+                                                                        lineNumber: 161,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 134,
+                                                                lineNumber: 159,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 127,
+                                                        lineNumber: 152,
                                                         columnNumber: 19
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 126,
+                                                    lineNumber: 151,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 81,
+                                            lineNumber: 106,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 70,
+                                    lineNumber: 95,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 48,
+                            lineNumber: 73,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -566,7 +599,7 @@ function TattooPage() {
                                     className: "absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#0B0B0F_1px,transparent_1px)] [background-size:16px_16px]"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 154,
+                                    lineNumber: 179,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -584,12 +617,12 @@ function TattooPage() {
                                                             children: "ARTISAN MANIFESTO"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 161,
+                                                            lineNumber: 186,
                                                             columnNumber: 21
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 160,
+                                                        lineNumber: 185,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -607,7 +640,7 @@ function TattooPage() {
                                                                         strokeLinecap: "round"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 166,
+                                                                        lineNumber: 191,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -617,13 +650,13 @@ function TattooPage() {
                                                                         r: "3"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 167,
+                                                                        lineNumber: 192,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 165,
+                                                                lineNumber: 190,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -637,7 +670,7 @@ function TattooPage() {
                                                                                 children: "ZINE ISSUE #03"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 171,
+                                                                                lineNumber: 196,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -645,13 +678,13 @@ function TattooPage() {
                                                                                 children: "EST. MARANDAHALLI"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 172,
+                                                                                lineNumber: 197,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 170,
+                                                                        lineNumber: 195,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -659,13 +692,13 @@ function TattooPage() {
                                                                         children: '"Where human skin transforms into permanent authentic art."'
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 174,
+                                                                        lineNumber: 199,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 169,
+                                                                lineNumber: 194,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -680,12 +713,12 @@ function TattooPage() {
                                                                                 children: "ink_pen"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 182,
+                                                                                lineNumber: 207,
                                                                                 columnNumber: 27
                                                                             }, this)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 181,
+                                                                            lineNumber: 206,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -695,7 +728,7 @@ function TattooPage() {
                                                                                     children: "100% Bespoke Drafting"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                    lineNumber: 185,
+                                                                                    lineNumber: 210,
                                                                                     columnNumber: 27
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -703,36 +736,36 @@ function TattooPage() {
                                                                                     children: "No recycled templates. Every piece is curated uniquely."
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                    lineNumber: 186,
+                                                                                    lineNumber: 211,
                                                                                     columnNumber: 27
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                            lineNumber: 184,
+                                                                            lineNumber: 209,
                                                                             columnNumber: 25
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 180,
+                                                                    lineNumber: 205,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 179,
+                                                                lineNumber: 204,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 163,
+                                                        lineNumber: 188,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 158,
+                                                lineNumber: 183,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -745,7 +778,7 @@ function TattooPage() {
                                                                 className: "w-3 h-3 bg-accent-tattoo"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 195,
+                                                                lineNumber: 220,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -753,13 +786,13 @@ function TattooPage() {
                                                                 children: "About Impressive Tattoo Studioz"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 196,
+                                                                lineNumber: 221,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 194,
+                                                        lineNumber: 219,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -767,7 +800,7 @@ function TattooPage() {
                                                         children: "Artistic Detail. Individual Vision. Pure Expression."
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 198,
+                                                        lineNumber: 223,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -775,7 +808,7 @@ function TattooPage() {
                                                         children: "Impressive Tattoo Studioz is dedicated to creative tattoo artistry and personalized designs. We focus on bringing individual ideas to life through artistic detail, creativity and attention to every design. Every line is deliberate, sterile, and tailored exclusively to the wearer's anatomy and voice."
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 201,
+                                                        lineNumber: 226,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -792,7 +825,7 @@ function TattooPage() {
                                                                                 children: "sanitizer"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 209,
+                                                                                lineNumber: 234,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -800,13 +833,13 @@ function TattooPage() {
                                                                                 children: "100% Sterile Tools"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 210,
+                                                                                lineNumber: 235,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 208,
+                                                                        lineNumber: 233,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -814,13 +847,13 @@ function TattooPage() {
                                                                         children: "Hospital-grade autoclave sterilization, single-use needle cartridges, and strict medical cleanliness."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 212,
+                                                                        lineNumber: 237,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 207,
+                                                                lineNumber: 232,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -834,7 +867,7 @@ function TattooPage() {
                                                                                 children: "forum"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 217,
+                                                                                lineNumber: 242,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -842,13 +875,13 @@ function TattooPage() {
                                                                                 children: "Custom Consultations"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 218,
+                                                                                lineNumber: 243,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 216,
+                                                                        lineNumber: 241,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -856,13 +889,13 @@ function TattooPage() {
                                                                         children: "One-on-one deep discovery sessions to translate personal memories, symbols, and emotions into ink."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 220,
+                                                                        lineNumber: 245,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 215,
+                                                                lineNumber: 240,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -876,7 +909,7 @@ function TattooPage() {
                                                                                 children: "palette"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 225,
+                                                                                lineNumber: 250,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -884,13 +917,13 @@ function TattooPage() {
                                                                                 children: "Skin-Safe Organic Inks"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 226,
+                                                                                lineNumber: 251,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 224,
+                                                                        lineNumber: 249,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -898,13 +931,13 @@ function TattooPage() {
                                                                         children: "Premium vegan and certified non-toxic organic pigment formulations tested for longevity and rich tone."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 228,
+                                                                        lineNumber: 253,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 223,
+                                                                lineNumber: 248,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -918,7 +951,7 @@ function TattooPage() {
                                                                                 children: "health_and_safety"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 233,
+                                                                                lineNumber: 258,
                                                                                 columnNumber: 25
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -926,13 +959,13 @@ function TattooPage() {
                                                                                 children: "Aftercare Guidance"
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                                lineNumber: 234,
+                                                                                lineNumber: 259,
                                                                                 columnNumber: 25
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 232,
+                                                                        lineNumber: 257,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -940,42 +973,42 @@ function TattooPage() {
                                                                         children: "Comprehensive post-session dressing kits, healing instructions, and check-in support for optimal retention."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 236,
+                                                                        lineNumber: 261,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 231,
+                                                                lineNumber: 256,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 205,
+                                                        lineNumber: 230,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 193,
+                                                lineNumber: 218,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 156,
+                                        lineNumber: 181,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 155,
+                                    lineNumber: 180,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 152,
+                            lineNumber: 177,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -994,7 +1027,7 @@ function TattooPage() {
                                                         children: "CATALOGUE // 04 PILLARS"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 251,
+                                                        lineNumber: 276,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1002,13 +1035,13 @@ function TattooPage() {
                                                         children: "Specialized Tattoo Services"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 254,
+                                                        lineNumber: 279,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 250,
+                                                lineNumber: 275,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1016,13 +1049,13 @@ function TattooPage() {
                                                 children: "Crafted with surgical precision and bespoke visual concepts for collectors across Tamil Nadu."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 258,
+                                                lineNumber: 283,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 249,
+                                        lineNumber: 274,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1041,7 +1074,7 @@ function TattooPage() {
                                                                         children: "01"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 268,
+                                                                        lineNumber: 293,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1049,13 +1082,13 @@ function TattooPage() {
                                                                         children: "brush"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 271,
+                                                                        lineNumber: 296,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 267,
+                                                                lineNumber: 292,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1063,7 +1096,7 @@ function TattooPage() {
                                                                 children: "Custom Tattoo Designs"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 273,
+                                                                lineNumber: 298,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1071,13 +1104,13 @@ function TattooPage() {
                                                                 children: "Personalized designs inspired by your ideas, personal narratives, cultural motifs, and aesthetic preferences. Tailored from initial pencil sketches to skin."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 276,
+                                                                lineNumber: 301,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 266,
+                                                        lineNumber: 291,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1087,7 +1120,7 @@ function TattooPage() {
                                                                 children: "Concept to Ink"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 281,
+                                                                lineNumber: 306,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1095,19 +1128,19 @@ function TattooPage() {
                                                                 children: "arrow_right_alt"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 282,
+                                                                lineNumber: 307,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 280,
+                                                        lineNumber: 305,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 265,
+                                                lineNumber: 290,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1123,7 +1156,7 @@ function TattooPage() {
                                                                         children: "02"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 289,
+                                                                        lineNumber: 314,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1131,13 +1164,13 @@ function TattooPage() {
                                                                         children: "tonality"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 292,
+                                                                        lineNumber: 317,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 288,
+                                                                lineNumber: 313,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1145,7 +1178,7 @@ function TattooPage() {
                                                                 children: "Black & Grey Tattoos"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 294,
+                                                                lineNumber: 319,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1153,13 +1186,13 @@ function TattooPage() {
                                                                 children: "Artistic black and grey tattoo masterpieces with fine gradient washes, detailed realistic shading, hyper-contrast portraits, and dramatic depth."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 297,
+                                                                lineNumber: 322,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 287,
+                                                        lineNumber: 312,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1169,7 +1202,7 @@ function TattooPage() {
                                                                 children: "Smooth Shading"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 302,
+                                                                lineNumber: 327,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1177,19 +1210,19 @@ function TattooPage() {
                                                                 children: "arrow_right_alt"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 303,
+                                                                lineNumber: 328,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 301,
+                                                        lineNumber: 326,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 286,
+                                                lineNumber: 311,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1205,7 +1238,7 @@ function TattooPage() {
                                                                         children: "03"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 310,
+                                                                        lineNumber: 335,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1213,13 +1246,13 @@ function TattooPage() {
                                                                         children: "palette"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 313,
+                                                                        lineNumber: 338,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 309,
+                                                                lineNumber: 334,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1227,7 +1260,7 @@ function TattooPage() {
                                                                 children: "Color Tattoos"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 315,
+                                                                lineNumber: 340,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1235,13 +1268,13 @@ function TattooPage() {
                                                                 children: "Vibrant, creative color-based tattoo artwork that stands out. High-saturation floral work, neotraditional colors, and watercolor accents that endure."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 318,
+                                                                lineNumber: 343,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 308,
+                                                        lineNumber: 333,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1251,7 +1284,7 @@ function TattooPage() {
                                                                 children: "Vivid Pigments"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 323,
+                                                                lineNumber: 348,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1259,19 +1292,19 @@ function TattooPage() {
                                                                 children: "arrow_right_alt"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 324,
+                                                                lineNumber: 349,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 322,
+                                                        lineNumber: 347,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 307,
+                                                lineNumber: 332,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1287,7 +1320,7 @@ function TattooPage() {
                                                                         children: "04"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 331,
+                                                                        lineNumber: 356,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1295,13 +1328,13 @@ function TattooPage() {
                                                                         children: "gesture"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                        lineNumber: 334,
+                                                                        lineNumber: 359,
                                                                         columnNumber: 23
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 330,
+                                                                lineNumber: 355,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1309,7 +1342,7 @@ function TattooPage() {
                                                                 children: "Minimal & Fine Line"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 336,
+                                                                lineNumber: 361,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1317,13 +1350,13 @@ function TattooPage() {
                                                                 children: "Simple, elegant, discreet, and meaningful geometric tattoo designs. Single-needle precision for microscopic typography, botanicals, and sacred geometries."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 339,
+                                                                lineNumber: 364,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 329,
+                                                        lineNumber: 354,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1333,7 +1366,7 @@ function TattooPage() {
                                                                 children: "Micro Needle Precision"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 344,
+                                                                lineNumber: 369,
                                                                 columnNumber: 21
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1341,36 +1374,36 @@ function TattooPage() {
                                                                 children: "arrow_right_alt"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                lineNumber: 345,
+                                                                lineNumber: 370,
                                                                 columnNumber: 21
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 343,
+                                                        lineNumber: 368,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 328,
+                                                lineNumber: 353,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 263,
+                                        lineNumber: 288,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                lineNumber: 247,
+                                lineNumber: 272,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 246,
+                            lineNumber: 271,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1389,7 +1422,7 @@ function TattooPage() {
                                                         className: "absolute -top-4 -left-4 w-full h-full bg-tint-tattoo shadow-[6px_6px_0px_#7C3AED] z-0 rounded-2xl"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 361,
+                                                        lineNumber: 386,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1397,7 +1430,7 @@ function TattooPage() {
                                                         children: "Lead Artist // Vijay"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 363,
+                                                        lineNumber: 388,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1408,23 +1441,23 @@ function TattooPage() {
                                                             src: "/images/tattoo-logo.jpg"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 368,
+                                                            lineNumber: 393,
                                                             columnNumber: 23
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 367,
+                                                        lineNumber: 392,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 359,
+                                                lineNumber: 384,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 358,
+                                            lineNumber: 383,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1437,7 +1470,7 @@ function TattooPage() {
                                                             className: "w-2.5 h-2.5 bg-accent-tattoo"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 375,
+                                                            lineNumber: 400,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1445,13 +1478,13 @@ function TattooPage() {
                                                             children: "Artist Profile"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 376,
+                                                            lineNumber: 401,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 374,
+                                                    lineNumber: 399,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1459,7 +1492,7 @@ function TattooPage() {
                                                     children: "Vijay"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 378,
+                                                    lineNumber: 403,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1467,7 +1500,7 @@ function TattooPage() {
                                                     children: "Studio Owner & Tattoo Artist"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 381,
+                                                    lineNumber: 406,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1477,12 +1510,12 @@ function TattooPage() {
                                                         children: "“Dedicated to creativity, artistic expression and personalized tattoo designs.”"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 386,
+                                                        lineNumber: 411,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 385,
+                                                    lineNumber: 410,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1490,7 +1523,7 @@ function TattooPage() {
                                                     children: "With years of experience guiding collectors from their first modest piece to expansive full-sleeve compositions, Vijay blends classical artistic intuition with surgical hygiene standards. Every consultation begins with your story, ensuring your skin carries meaning that lasts a lifetime."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 390,
+                                                    lineNumber: 415,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1504,42 +1537,42 @@ function TattooPage() {
                                                             children: "calendar_month"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 395,
+                                                            lineNumber: 420,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: "Book A Design Session With Vijay"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 396,
+                                                            lineNumber: 421,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 394,
+                                                    lineNumber: 419,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 373,
+                                            lineNumber: 398,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 356,
+                                    lineNumber: 381,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                lineNumber: 355,
+                                lineNumber: 380,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 354,
+                            lineNumber: 379,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1557,7 +1590,7 @@ function TattooPage() {
                                                         children: "ARCHIVE // WORK SAMPLES"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 410,
+                                                        lineNumber: 435,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1565,13 +1598,13 @@ function TattooPage() {
                                                         children: "Studio Portfolio Gallery"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 413,
+                                                        lineNumber: 438,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 409,
+                                                lineNumber: 434,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1582,7 +1615,7 @@ function TattooPage() {
                                                         children: "Floral"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 418,
+                                                        lineNumber: 443,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1590,7 +1623,7 @@ function TattooPage() {
                                                         children: "Geometric"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 419,
+                                                        lineNumber: 444,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1598,7 +1631,7 @@ function TattooPage() {
                                                         children: "Realism"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 420,
+                                                        lineNumber: 445,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1606,19 +1639,19 @@ function TattooPage() {
                                                         children: "Script"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 421,
+                                                        lineNumber: 446,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 417,
+                                                lineNumber: 442,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 408,
+                                        lineNumber: 433,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1635,7 +1668,7 @@ function TattooPage() {
                                                             src: "https://lh3.googleusercontent.com/aida-public/AB6AXuAYsyNVg5nxKjPoxqLJtJBp5JDbX4H_wd75ipCg0anJVaLLt1Ux-xtjm93qnI5GlhYVAzw2ycgbM3PctFwQSQV-vvA9iIgjVd0Qcp4IrXeK9vnyg-R10RT8YAJf4Xr4ev8zFq3kwmBvGpwo1Aoc6AlAhKXzLlK8kHMkbABAn96YlXj4znxL1J39lPSmqJD6uR1XxFxLESUIQO2sVYdLsWpBH8LTo7RTIfwCbrkp_6k"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 429,
+                                                            lineNumber: 454,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1646,7 +1679,7 @@ function TattooPage() {
                                                                     children: "Floral Peony"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 431,
+                                                                    lineNumber: 456,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1654,24 +1687,24 @@ function TattooPage() {
                                                                     children: "DOTWORK"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 432,
+                                                                    lineNumber: 457,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 430,
+                                                            lineNumber: 455,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 428,
+                                                    lineNumber: 453,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 427,
+                                                lineNumber: 452,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1685,7 +1718,7 @@ function TattooPage() {
                                                             src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCCH-Ukk99cjtxkM0fSw0mW8yrW-6JBUpadqsyrld5BQLLhJhI77M_C9PNj8lCaF_DUxCrryrCSHSyba7qeuxlIXoJFd30VLRczV_0yBtUY8gc7DLMf8_c7YPZZUovlOWJDMX1Mi3nQn6YnqoW-JkEBNWeEylBPwgzm-_6ZXVginLgpnydGRUvTusS7QUfAq3MzG6VYm-6-wv78XRrOZQ7DptZCemukYCY4z7Mtneo"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 439,
+                                                            lineNumber: 464,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1696,7 +1729,7 @@ function TattooPage() {
                                                                     children: "Mandala Geometry"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 441,
+                                                                    lineNumber: 466,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1704,24 +1737,24 @@ function TattooPage() {
                                                                     children: "FINE-LINE"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 442,
+                                                                    lineNumber: 467,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 440,
+                                                            lineNumber: 465,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 438,
+                                                    lineNumber: 463,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 437,
+                                                lineNumber: 462,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1735,7 +1768,7 @@ function TattooPage() {
                                                             src: "https://lh3.googleusercontent.com/aida-public/AB6AXuAHwHaFXqmlWDksoRHEi-N1b6b8i6w11Fl32A9sepP2HV1QfLqkMZih_GRf2hUVUwfFW5yQzTk9wW4B49MnM7V0xXZaTbIqLPx06crg75XW8EyOZF8viNTgw147l3Gp5EmlN--vTg9eqJMzwevgl2-aoU6mcTl5IMog1n3k7a_YQxxDl4CV3UiBcYtGHq9Irxn7wYgYClQqIRdIDRnvwZtS47BzAdFPNPJsLQ5eSz8"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 449,
+                                                            lineNumber: 474,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1746,7 +1779,7 @@ function TattooPage() {
                                                                     children: "Realistic Portrait"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 451,
+                                                                    lineNumber: 476,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1754,24 +1787,24 @@ function TattooPage() {
                                                                     children: "SHADING"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 452,
+                                                                    lineNumber: 477,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 450,
+                                                            lineNumber: 475,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 448,
+                                                    lineNumber: 473,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 447,
+                                                lineNumber: 472,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1785,7 +1818,7 @@ function TattooPage() {
                                                             src: "https://lh3.googleusercontent.com/aida-public/AB6AXuD_MJnozUASiUuAXWqSCtbi63N_hrBsvMciiuHaipNx_CMdMh-OimvsG-3BIMK6B3Ay94QSxpmEAA8nEFMWDjcLw8MoAMum5TRgGhjItBlgjZDZA4E0_eXtFhllIo4QWTux6sdOt7ridEvz8BuKOxFRoLuDqGg1xMrAQjSXo7Z2kNSovDEHELRSVOivQlivs7nOVrGGlSdiEpucc-_a0SjldWt0d_jarEyhugfNe5w"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 459,
+                                                            lineNumber: 484,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1796,7 +1829,7 @@ function TattooPage() {
                                                                     children: "Custom Script"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 461,
+                                                                    lineNumber: 486,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1804,30 +1837,30 @@ function TattooPage() {
                                                                     children: "MICRO-NEEDLE"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 462,
+                                                                    lineNumber: 487,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 460,
+                                                            lineNumber: 485,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 458,
+                                                    lineNumber: 483,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 457,
+                                                lineNumber: 482,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 425,
+                                        lineNumber: 450,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1840,7 +1873,7 @@ function TattooPage() {
                                                         className: "w-3 h-3 bg-emerald-400 rounded-full animate-ping"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 470,
+                                                        lineNumber: 495,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1848,13 +1881,13 @@ function TattooPage() {
                                                         children: "Accepting New Custom Projects • Walk-Ins Welcome Based on Schedule"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 471,
+                                                        lineNumber: 496,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 469,
+                                                lineNumber: 494,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1867,7 +1900,7 @@ function TattooPage() {
                                                         children: "View 120+ Posts on Instagram"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 474,
+                                                        lineNumber: 499,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1875,30 +1908,30 @@ function TattooPage() {
                                                         children: "open_in_new"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                                        lineNumber: 475,
+                                                        lineNumber: 500,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 473,
+                                                lineNumber: 498,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/tattoo/page.tsx",
-                                        lineNumber: 468,
+                                        lineNumber: 493,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                lineNumber: 406,
+                                lineNumber: 431,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 405,
+                            lineNumber: 430,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1913,7 +1946,7 @@ function TattooPage() {
                                             children: "INK"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 489,
+                                            lineNumber: 514,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1927,20 +1960,20 @@ function TattooPage() {
                                                             children: "alternate_email"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 495,
+                                                            lineNumber: 520,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: "@impressive_tattoo_studioz"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 496,
+                                                            lineNumber: 521,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 494,
+                                                    lineNumber: 519,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1948,7 +1981,7 @@ function TattooPage() {
                                                     children: "Have a tattoo idea? Connect with our studio to discuss your design."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 498,
+                                                    lineNumber: 523,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1956,7 +1989,7 @@ function TattooPage() {
                                                     children: "Send us your reference images, sketches, or abstract thoughts. Vijay will personally review your placement, skin tone, scale, and provide estimated session timings and honest artistic feedback."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 501,
+                                                    lineNumber: 526,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1973,20 +2006,20 @@ function TattooPage() {
                                                                     children: "chat"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 507,
+                                                                    lineNumber: 532,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     children: "Start WhatsApp Consultation (+91 8760661182)"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 508,
+                                                                    lineNumber: 533,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 506,
+                                                            lineNumber: 531,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -2000,56 +2033,60 @@ function TattooPage() {
                                                                     children: "photo_camera"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 511,
+                                                                    lineNumber: 536,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     children: "Follow on Instagram"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                                    lineNumber: 512,
+                                                                    lineNumber: 537,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 510,
+                                                            lineNumber: 535,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 505,
+                                                    lineNumber: 530,
                                                     columnNumber: 19
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "mt-space-lg pt-space-sm flex items-center gap-2 text-ink-soft text-xs font-label-code uppercase tracking-wider",
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    href: "https://share.google/I35DIlkBCUuEYmqlB",
+                                                    target: "_blank",
+                                                    rel: "noopener noreferrer",
+                                                    className: "mt-space-lg pt-space-sm inline-flex items-center gap-2 text-ink-soft hover:text-accent-tattoo text-xs font-label-code uppercase tracking-wider transition-colors",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "material-symbols-outlined text-sm text-accent-tattoo",
                                                             children: "pin_drop"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 517,
+                                                            lineNumber: 547,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            children: "Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli"
+                                                            className: "underline underline-offset-4",
+                                                            children: "Near Impressive Tattoo Studio, Vellchandai Road, 4-Road, Marandahalli (Open Map)"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 518,
+                                                            lineNumber: 548,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 516,
+                                                    lineNumber: 541,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 492,
+                                            lineNumber: 517,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2063,33 +2100,33 @@ function TattooPage() {
                                                     className: "w-full h-full object-cover"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 523,
+                                                    lineNumber: 553,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 522,
+                                                lineNumber: 552,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 521,
+                                            lineNumber: 551,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 487,
+                                    lineNumber: 512,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                lineNumber: 485,
+                                lineNumber: 510,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 483,
+                            lineNumber: 508,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2106,12 +2143,12 @@ function TattooPage() {
                                                 children: "Safety • Quality • Transparency"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                                lineNumber: 540,
+                                                lineNumber: 570,
                                                 columnNumber: 15
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 539,
+                                            lineNumber: 569,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2119,7 +2156,7 @@ function TattooPage() {
                                             children: "Tattoo Design & Customer Consent"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 542,
+                                            lineNumber: 572,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2127,7 +2164,7 @@ function TattooPage() {
                                             children: "We offer a wide range of tattoo designs and styles, including traditional, modern, custom and personalized tattoos."
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 545,
+                                            lineNumber: 575,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2135,7 +2172,7 @@ function TattooPage() {
                                             children: "Customers can browse our tattoo designs, select their preferred artwork, and discuss any modifications with our tattoo artist."
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 548,
+                                            lineNumber: 578,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -2143,7 +2180,7 @@ function TattooPage() {
                                             children: "Customer Approval Process"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 552,
+                                            lineNumber: 582,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2165,7 +2202,7 @@ function TattooPage() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 567,
+                                                            lineNumber: 597,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2173,18 +2210,18 @@ function TattooPage() {
                                                             children: step
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 570,
+                                                            lineNumber: 600,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, idx, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 563,
+                                                    lineNumber: 593,
                                                     columnNumber: 17
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 555,
+                                            lineNumber: 585,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2198,14 +2235,14 @@ function TattooPage() {
                                                             children: "Important:"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                                            lineNumber: 577,
+                                                            lineNumber: 607,
                                                             columnNumber: 17
                                                         }, this),
                                                         "We will not proceed with tattooing until the customer has reviewed and approved the final design."
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 576,
+                                                    lineNumber: 606,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2213,29 +2250,29 @@ function TattooPage() {
                                                     children: "Customer satisfaction, safety & quality first"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                                    lineNumber: 580,
+                                                    lineNumber: 610,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/tattoo/page.tsx",
-                                            lineNumber: 575,
+                                            lineNumber: 605,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/tattoo/page.tsx",
-                                    lineNumber: 538,
+                                    lineNumber: 568,
                                     columnNumber: 11
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/tattoo/page.tsx",
-                                lineNumber: 537,
+                                lineNumber: 567,
                                 columnNumber: 9
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 536,
+                            lineNumber: 566,
                             columnNumber: 7
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$FaqSection$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -2277,34 +2314,34 @@ function TattooPage() {
                             ]
                         }, void 0, false, {
                             fileName: "[project]/src/app/tattoo/page.tsx",
-                            lineNumber: 588,
+                            lineNumber: 618,
                             columnNumber: 7
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/tattoo/page.tsx",
-                    lineNumber: 44,
+                    lineNumber: 69,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/tattoo/page.tsx",
-                lineNumber: 43,
+                lineNumber: 68,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$WhatsAppButton$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/tattoo/page.tsx",
-                lineNumber: 628,
+                lineNumber: 658,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Footer$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/tattoo/page.tsx",
-                lineNumber: 629,
+                lineNumber: 659,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/tattoo/page.tsx",
-        lineNumber: 41,
+        lineNumber: 44,
         columnNumber: 5
     }, this);
 }
